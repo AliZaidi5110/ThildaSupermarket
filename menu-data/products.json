@@ -1,0 +1,3842 @@
+[
+  {
+    "name": "GHANA NOODLE CHICKEN 10001",
+    "price": 10.5,
+    "barcode": "32083208",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "ONION CHICKEN NOODLES",
+    "price": 10.5,
+    "barcode": "32093209",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "ONIONS",
+    "price": 5.5,
+    "barcode": "32123212",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "HECH&MAX FOODS CRAYFISH",
+    "price": 4.99,
+    "barcode": "32483248",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "HECH&MAX FOODS CRAYFISH",
+    "price": 8.5,
+    "barcode": "32493249",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "QUEENJAY CHIN-CHIN",
+    "price": 2.8,
+    "barcode": "32503250",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "PEPPER CHICKEN NOODLES",
+    "price": 11.5,
+    "barcode": "32753275",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Khadus Cashew Nut",
+    "price": 6.2,
+    "barcode": "32943294",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "ijebu garri jako 10kg",
+    "price": 2.5,
+    "barcode": "33043304",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "SCHWEPPES PACK",
+    "price": 17,
+    "barcode": "33053305",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Lagos Braid Expression",
+    "price": 3.99,
+    "barcode": "33153315",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "ULTRA BRAID EXPRESSION",
+    "price": 4.99,
+    "barcode": "33183318",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Lagos Braid Expression 2x pre stre...",
+    "price": 4.99,
+    "barcode": "33203320",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Lagos Braid Expression 3X pre stre...",
+    "price": 5.99,
+    "barcode": "33213321",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Hamkaze Ijebu Garri 2.5kg",
+    "price": 5.3,
+    "barcode": "33303330",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Hamkaze ventures Yellow Garri",
+    "price": 3.99,
+    "barcode": "33313331",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "prestine bread",
+    "price": 2.05,
+    "barcode": "33323332",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "10kg garri ORI SMALL",
+    "price": 3.5,
+    "barcode": "33353335",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "10kg garri ORI BEE",
+    "price": 3.8,
+    "barcode": "33363336",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "10kg garri STO SMALL",
+    "price": 2.6,
+    "barcode": "33373337",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "MALTA GUINESS CAN BOX",
+    "price": 17,
+    "barcode": "33403340",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "HONEY BEANS 1.5KG",
+    "price": 6.99,
+    "barcode": "33463346",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "FAYROUZ half pack",
+    "price": 8.99,
+    "barcode": "33473347",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "HONEY BEANS 3kg",
+    "price": 12.2,
+    "barcode": "33483348",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "SCHWEPPES 6 PACKS",
+    "price": 4.99,
+    "barcode": "33493349",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "DRIED SHAWA FISH 1KG",
+    "price": 5.5,
+    "barcode": "33933393",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Hamkaze white Garri 3kg",
+    "price": 7.99,
+    "barcode": "33943394",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "dry hake fish",
+    "price": 4.99,
+    "barcode": "33973397",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Abacha",
+    "price": 4.99,
+    "barcode": "34073407",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "OLU OLU PLANTAIN CHIPS SWEET YELLOW",
+    "price": 17.99,
+    "barcode": "34083408",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "COCACOLA",
+    "price": 1.4,
+    "barcode": "34153415",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "brown beans 4KG5060694280008",
+    "price": 17.99,
+    "barcode": "34163416",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TURA SOAP",
+    "price": 1.49,
+    "barcode": "34173417",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "malt half",
+    "price": 8.5,
+    "barcode": "34213421",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "malt pack of 6",
+    "price": 4.5,
+    "barcode": "34223422",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "fayrous pack of 6",
+    "price": 4.99,
+    "barcode": "34233423",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "deogab palm oil",
+    "price": 15.99,
+    "barcode": "34283428",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "honey beans 4kg unbrand",
+    "price": 15,
+    "barcode": "34293429",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "dutch pepper box",
+    "price": 26,
+    "barcode": "34323432",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "cerelac box",
+    "price": 101.99,
+    "barcode": "34333433",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "smoke dry catfish",
+    "price": 15,
+    "barcode": "34343434",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "tasty palm oil 1ltre",
+    "price": 4.5,
+    "barcode": "34353435",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "tasty palm oil 2ltre",
+    "price": 8.5,
+    "barcode": "34363436",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "BLACKEYED BEANS 1.5KG UNBRAND",
+    "price": 3.99,
+    "barcode": "34403440",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "BLACKEYED BEANS 3KG UNBRAND",
+    "price": 6.99,
+    "barcode": "34413441",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "OSOMBEST BROWN BEANS",
+    "price": 15.5,
+    "barcode": "34623462",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "ONION CHICKEN NOODLES half",
+    "price": 5,
+    "barcode": "34643464",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "CLOSE UP",
+    "price": 2.99,
+    "barcode": "34993499",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "10kg garri ORI BIG",
+    "price": 12.99,
+    "barcode": "35023502",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "hamkaze Ventures ijebu garri 3kg",
+    "price": 7.5,
+    "barcode": "64666466",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "BROWN B 1.5KG",
+    "price": 5.99,
+    "barcode": "341334143",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "RELAXER",
+    "price": 8.5,
+    "barcode": "349134591",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Hamkaze kulikuli chip Spicy and Cr...",
+    "price": 4.5,
+    "barcode": "7477945902",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Hamkaze ventures Ijebu Gari 1.5kg",
+    "price": 3.99,
+    "barcode": "7477945902",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Hamkaze Yellow Garri 2.5kg",
+    "price": 6,
+    "barcode": "7477945903",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "UNIFRESH PALM SOUP BIG",
+    "price": 3.99,
+    "barcode": "34000296686",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "MAMA FINEST GARI",
+    "price": 4.99,
+    "barcode": "60143355566",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "KILISHI",
+    "price": 4.5,
+    "barcode": "76817395530",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "bayleaf",
+    "price": 1.2,
+    "barcode": "502978819518",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AF UZIZA LEAVES",
+    "price": 1.65,
+    "barcode": "507986000654",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Accentric Peanuts",
+    "price": 5.5,
+    "barcode": "604565932532",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "OLAOLA 2.267KG",
+    "price": 19,
+    "barcode": "650655244856",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "LADY B CUSTARD POWDER",
+    "price": 6,
+    "barcode": "710154847436",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Lady B Custard",
+    "price": 1.5,
+    "barcode": "710154847443",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "BANANA CUSTARD",
+    "price": 8.99,
+    "barcode": "714084852690",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Checkers Milk Custard",
+    "price": 9.77,
+    "barcode": "714084860084",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "MR CHEF FRIED RICE SEASONING",
+    "price": 1.5,
+    "barcode": "714084873022",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "MR CHEF JOLLOF RICE SEASONING",
+    "price": 1.99,
+    "barcode": "714084873077",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "HENKO WHOLE HARD CHICKEN",
+    "price": 4.99,
+    "barcode": "715706380010",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "HENKO WHOLE HARD CHICKEN",
+    "price": 5.5,
+    "barcode": "715706380027",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Goat bone Cube",
+    "price": 9,
+    "barcode": "715706380065",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Goat boneless meat",
+    "price": 12.5,
+    "barcode": "715706380072",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "GRANDIOS Y PAP",
+    "price": 3.3,
+    "barcode": "718117784699",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "GRANDIOS PAP",
+    "price": 3.3,
+    "barcode": "718117784705",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "khadus peanut",
+    "price": 3.5,
+    "barcode": "725272230706",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "HONEY BEANS",
+    "price": 8,
+    "barcode": "739601507655",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "HONEY BEANS 4KG",
+    "price": 16,
+    "barcode": "739601507662",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "POUNDO IYAN",
+    "price": 5.99,
+    "barcode": "739601507679",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "POUNDO YAN",
+    "price": 14.99,
+    "barcode": "739601507686",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "ijebu garri 4kg",
+    "price": 10.99,
+    "barcode": "739601507761",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Y GARI",
+    "price": 4.5,
+    "barcode": "739601507945",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "YELLOW GARI 4kg",
+    "price": 10.99,
+    "barcode": "739601507952",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "IJEBU GARI 1.5kg",
+    "price": 3.99,
+    "barcode": "739601507969",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "G GARI",
+    "price": 3.99,
+    "barcode": "739601507976",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "IJEBU GARI",
+    "price": 9.99,
+    "barcode": "739601508003",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "A M PALM OIL 5LTRS",
+    "price": 16,
+    "barcode": "739601508065",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "brown beans 1.5kg",
+    "price": 7,
+    "barcode": "739601508331",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "ghana garri",
+    "price": 9.99,
+    "barcode": "739602507982",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "G EGUSI",
+    "price": 2.3,
+    "barcode": "742776397037",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "OAT POUNDO 1.5kg",
+    "price": 4.99,
+    "barcode": "754680522559",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "OAT POUNDO 4kg",
+    "price": 12.99,
+    "barcode": "754680522573",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "UGBA AFRICAN OIL BEAN SEED",
+    "price": 3.8,
+    "barcode": "768173955311",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Suya spice angels",
+    "price": 1.99,
+    "barcode": "768173955915",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "IK PEPPER SOUP SPICE",
+    "price": 2.99,
+    "barcode": "768173955939",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "CHECKER CUSTERD VANNILA",
+    "price": 6.8,
+    "barcode": "782706100122",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Checkers Custard Powder",
+    "price": 6.8,
+    "barcode": "782706100139",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TILAPIA BIG",
+    "price": 7.99,
+    "barcode": "826504719534",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "dried thyme",
+    "price": 1,
+    "barcode": "3275920039158",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "DUCROS CURRY POWDER 25G",
+    "price": 0.7,
+    "barcode": "3275920039165",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "kuli kuli 100g",
+    "price": 1.99,
+    "barcode": "3343114142073",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "KNOW AROMAT SEASONING",
+    "price": 1.85,
+    "barcode": "5000184221241",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "fayrous box",
+    "price": 16.99,
+    "barcode": "5000213011355",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "SAXA SALT TABLE DRUM5010024111069",
+    "price": 2,
+    "barcode": "5010024111069",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "OVALTINE",
+    "price": 9.4,
+    "barcode": "5010051017914",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "T LYLE GRANULATED SUGAR",
+    "price": 1.5,
+    "barcode": "5010115910014",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TL SUGAR",
+    "price": 0.99,
+    "barcode": "5010115913336",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "MALTA GUINNESS",
+    "price": 1,
+    "barcode": "5010162000164",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "PEACOCK",
+    "price": 10.5,
+    "barcode": "5010225002111",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "LION CURRY POWDER",
+    "price": 0.7,
+    "barcode": "5010285115226",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "LION DRIED THYME",
+    "price": 0.7,
+    "barcode": "5010285157394",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "CORNED BEEF",
+    "price": 4.2,
+    "barcode": "5010436500017",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TILDA RICE 5KG",
+    "price": 11,
+    "barcode": "5011157020402",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TILDA RICE 10KG",
+    "price": 14.99,
+    "barcode": "5011157020501",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TILDA RICE 20KG",
+    "price": 28.99,
+    "barcode": "5011157020600",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TILDA ECOOK LGRAIN RICE",
+    "price": 1,
+    "barcode": "5011157620114",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TILDA ECOOK LGRAIN RICE",
+    "price": 2.1,
+    "barcode": "5011157620220",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TILDA RICE",
+    "price": 3.99,
+    "barcode": "5011157620336",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "DR EVERYDAY SEASON",
+    "price": 1.4,
+    "barcode": "5012389670021",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "DR BEEF & STEAK SEASON",
+    "price": 1.8,
+    "barcode": "5012389674586",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "KTC PURE COCONUT OIL",
+    "price": 3.5,
+    "barcode": "5013635101818",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "KTC VEG OIL",
+    "price": 2.3,
+    "barcode": "5013635106028",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "KTC CHOPPED TOMATOES IN JUICE",
+    "price": 0.95,
+    "barcode": "5013635312108",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TOMO PLUM",
+    "price": 0.99,
+    "barcode": "5013635312146",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "KTC COCONUT MILK",
+    "price": 1.5,
+    "barcode": "5013635330010",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "KTC PURE SUNFLOWER OIL",
+    "price": 2.5,
+    "barcode": "5013635606108",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TOLY BOY EASY COOK",
+    "price": 18,
+    "barcode": "5015821121662",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TOLLY BOY RICE",
+    "price": 9.5,
+    "barcode": "5015821123789",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "THAI HOM MALI FRAGRANTRICE 5KG",
+    "price": 10.99,
+    "barcode": "5015821143350",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "EASY COOK RICE 5KG",
+    "price": 9,
+    "barcode": "5020580050023",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "IS EASYCOOCK RICE 10KG",
+    "price": 18.99,
+    "barcode": "5020580071059",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "ABUJA SWEET BREAD SLICE",
+    "price": 2.1,
+    "barcode": "5024112821501",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AMSTEL MALT",
+    "price": 1,
+    "barcode": "5025866000082",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "MALTINA CAN",
+    "price": 1,
+    "barcode": "5025866000181",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "FAYROUS",
+    "price": 1,
+    "barcode": "5025866001652",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "super maize meal",
+    "price": 3.5,
+    "barcode": "5025971207154",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "IWISA MAIZE MEAL",
+    "price": 16.5,
+    "barcode": "5025971207215",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "MILD CURRY",
+    "price": 1.5,
+    "barcode": "5029788100226",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "CARIBBEAN HOT CURRY",
+    "price": 1.5,
+    "barcode": "5029788100233",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TROPICAL SUN CHICKEN SEASONING 100G",
+    "price": 1.39,
+    "barcode": "5029788100257",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS EVERYDAY SEASONING 100G",
+    "price": 1.5,
+    "barcode": "5029788100332",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "ALL PURPOSE SEASONING",
+    "price": 1.3,
+    "barcode": "5029788100363",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "T S GARLIC POWDER 550G",
+    "price": 6.6,
+    "barcode": "5029788152874",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "T S SMOKED BBQ SEASONING 600G",
+    "price": 5.3,
+    "barcode": "5029788153116",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "GHANA BEST PALM FRUIT 400G",
+    "price": 1.99,
+    "barcode": "5029788153710",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS PALM OIL",
+    "price": 2.5,
+    "barcode": "5029788154687",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "PALM OIL",
+    "price": 4.5,
+    "barcode": "5029788154694",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "YELLOW GARI",
+    "price": 4.09,
+    "barcode": "5029788156209",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "CASSAVA DOUGH",
+    "price": 4.99,
+    "barcode": "5029788157381",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "CORN DOUGH",
+    "price": 4.99,
+    "barcode": "5029788157404",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AFRICAN BITTER LEAVES 25G",
+    "price": 1.5,
+    "barcode": "5029788157480",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AFRICAN SUN GROUND HOT PEPPER",
+    "price": 1.75,
+    "barcode": "5029788157510",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AF GROUND OGBONO",
+    "price": 1.97,
+    "barcode": "5029788157527",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AF DRIED OKAZI LEAVES",
+    "price": 1.39,
+    "barcode": "5029788157558",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TSUN BEAN FLOUR 15KG",
+    "price": 4.99,
+    "barcode": "5029788158524",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AS PEPPER SOUP MIX",
+    "price": 1.99,
+    "barcode": "5029788159736",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "CORN DOUGH",
+    "price": 2.99,
+    "barcode": "5029788160480",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TROPICAL SUN PENCOCO 330GMS",
+    "price": 3.3,
+    "barcode": "5029788160664",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS BLACKEYE BEANS",
+    "price": 14.5,
+    "barcode": "5029788160909",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "PEGASUS TABLE SALT 750G",
+    "price": 1.5,
+    "barcode": "5029788161074",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "GARI",
+    "price": 10.38,
+    "barcode": "5029788161678",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS CASSAVA FLR 3KG",
+    "price": 7.99,
+    "barcode": "5029788161906",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS PALM OIL",
+    "price": 16,
+    "barcode": "5029788162279",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AS WHOLE OGBONO",
+    "price": 2.3,
+    "barcode": "5029788162637",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "EASY COOK",
+    "price": 1,
+    "barcode": "5029788163863",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS COCK FLAVOURED SEASONING 100G",
+    "price": 1.45,
+    "barcode": "5029788164006",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS CURRY GOAT SEASONING 100G",
+    "price": 1.59,
+    "barcode": "5029788164044",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "BASMATI RICE",
+    "price": 4.99,
+    "barcode": "5029788164211",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS GOLDEN SELLA BASMATI 5KG",
+    "price": 10.99,
+    "barcode": "5029788164235",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "PEANUT BUTTER SMOTH",
+    "price": 2.5,
+    "barcode": "5029788164662",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS PREMIUM COCONUT MILK",
+    "price": 0.99,
+    "barcode": "5029788165126",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS LAMB SEASONING 500G",
+    "price": 5.33,
+    "barcode": "5029788165843",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TROPICAL SUN SELLA BASMATI RICE 10...",
+    "price": 20.5,
+    "barcode": "5029788166475",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS CINNAMON STICKS 30G",
+    "price": 1.99,
+    "barcode": "5029788166604",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS IJEBU GARI 15",
+    "price": 3.39,
+    "barcode": "5029788167021",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS IJEBU Gari",
+    "price": 10.99,
+    "barcode": "5029788167069",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Dried Efirin Scent Leaf",
+    "price": 1.7,
+    "barcode": "5029788167090",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AFRICAN SUN GROUND CRAYFISH",
+    "price": 2.3,
+    "barcode": "5029788167113",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AS WHOLE CRAY FISH",
+    "price": 1.99,
+    "barcode": "5029788167236",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TSUN COCONUT PEANUT5029788167441",
+    "price": 2.3,
+    "barcode": "5029788167441",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "A F PURE PALM OIL 2LTR",
+    "price": 8.99,
+    "barcode": "5029788168837",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AF PURE PALM OIL 1L",
+    "price": 4.5,
+    "barcode": "5029788168851",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AF PALM OIL",
+    "price": 2.29,
+    "barcode": "5029788168875",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "ZOMI PALM OIL",
+    "price": 4.5,
+    "barcode": "5029788168936",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "ZOMI PALM OIL",
+    "price": 2.5,
+    "barcode": "5029788168950",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "ACHI",
+    "price": 1.99,
+    "barcode": "5029788169421",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AFRICA FINEST DRIED ANCHOVIES 80G",
+    "price": 1.9,
+    "barcode": "5029788169469",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "SMOKED CAT FISH FILLET",
+    "price": 3.49,
+    "barcode": "5029788169568",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "WHOLE CRAYFISH",
+    "price": 3.29,
+    "barcode": "5029788169629",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "GROUND CRAYFISH",
+    "price": 2.99,
+    "barcode": "5029788169643",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "GROUND CRAYFISH",
+    "price": 1.99,
+    "barcode": "5029788169667",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AF GROUND EGUSI 100G",
+    "price": 1.99,
+    "barcode": "5029788169704",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "GROUND EGUSI",
+    "price": 5.99,
+    "barcode": "5029788169742",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "GROUND OKRA",
+    "price": 1.99,
+    "barcode": "5029788169766",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AF G PRAWN",
+    "price": 2.7,
+    "barcode": "5029788169803",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AF GROUND HOT PEPPER",
+    "price": 1.75,
+    "barcode": "5029788169889",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AF GROUND OGBONO 80G",
+    "price": 2.15,
+    "barcode": "5029788169940",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "OKASI LEAF",
+    "price": 1.2,
+    "barcode": "5029788169988",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Utazi Leafs",
+    "price": 1.39,
+    "barcode": "5029788170007",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "PEPER SOUP MIX",
+    "price": 1.69,
+    "barcode": "5029788170021",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AFRICA FINEST WHOLE SMOKED PRAWN",
+    "price": 2.79,
+    "barcode": "5029788170069",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AF STOCK FISH TUSK",
+    "price": 3.99,
+    "barcode": "5029788170120",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AF STOCK FISH COD",
+    "price": 3.99,
+    "barcode": "5029788170182",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AF STOCK FISH FILLET",
+    "price": 3.99,
+    "barcode": "5029788170229",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "SMOKED TILAPIA FILLET",
+    "price": 3.49,
+    "barcode": "5029788170267",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "DRY UGWU",
+    "price": 1.5,
+    "barcode": "5029788170281",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "WHOLE EGUSI",
+    "price": 2.3,
+    "barcode": "5029788170328",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "WHOLEHOTPEPPER",
+    "price": 1.75,
+    "barcode": "5029788170380",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AF GROUND OGBONO",
+    "price": 1.97,
+    "barcode": "5029788170519",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS HONEY",
+    "price": 3.99,
+    "barcode": "5029788171462",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "JAMAICAN CURRY",
+    "price": 1.5,
+    "barcode": "5029788172100",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TSUN JAMAICAN CURRY POWER",
+    "price": 5.85,
+    "barcode": "5029788172209",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "SMOKED CATFISH FILLET",
+    "price": 3.49,
+    "barcode": "5029788172667",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "BONGA FILLET ( SHAWA)",
+    "price": 3.09,
+    "barcode": "5029788172681",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS CHILLI POWDER",
+    "price": 1.5,
+    "barcode": "5029788172803",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "T.P VEGETABLE OIL",
+    "price": 2.3,
+    "barcode": "5029788174180",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS SUNFLOWER OIL",
+    "price": 3.6,
+    "barcode": "5029788174227",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS VEGETABLE OIL",
+    "price": 3.5,
+    "barcode": "5029788174241",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS VEGETABLE OIL 5 LITRE",
+    "price": 8.5,
+    "barcode": "5029788174364",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "10L VEG OIL",
+    "price": 15.99,
+    "barcode": "5029788174937",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS COCONUT OIL",
+    "price": 3.5,
+    "barcode": "5029788175552",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "GARI",
+    "price": 9.99,
+    "barcode": "5029788178430",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "DRIED IRU 100G",
+    "price": 1.99,
+    "barcode": "5029788178980",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AS CRUSHED CHILLI 100G",
+    "price": 1.75,
+    "barcode": "5029788179000",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "GROUND NUT 200G",
+    "price": 2.69,
+    "barcode": "5029788179048",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "STOCKFISH TRIMMING",
+    "price": 6.99,
+    "barcode": "5029788179086",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AS Stock fish Head -Cod",
+    "price": 6.99,
+    "barcode": "5029788179123",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "JOLLOF SEASONING",
+    "price": 1.5,
+    "barcode": "5029788179925",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS SQUEEZY HONEY",
+    "price": 3.6,
+    "barcode": "5029788180303",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS golden sella basmati rice",
+    "price": 39.99,
+    "barcode": "5029788180990",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "RS TOMATO PUREE",
+    "price": 1.4,
+    "barcode": "5029788181034",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AF CRUNCHY ROASTED PEANUTS 150G",
+    "price": 1.99,
+    "barcode": "5029788181973",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AF JOLLOF SEASONING",
+    "price": 6.5,
+    "barcode": "5029788183328",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS CURRY GOAT SEASONING 500G",
+    "price": 5.99,
+    "barcode": "5029788185025",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AROMATIC ALL PURPOSE SEASONING",
+    "price": 1.6,
+    "barcode": "5029788185193",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AF CHIN CHIN 500G",
+    "price": 3.99,
+    "barcode": "5029788186985",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "CHOW MEIN SEASONING 100G",
+    "price": 1.59,
+    "barcode": "5029788187272",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AF BANGA SOUP",
+    "price": 3.8,
+    "barcode": "5029788188156",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS COARSE BLACK PEPPER",
+    "price": 1.99,
+    "barcode": "5029788189122",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AF CHIN CHIN 250G",
+    "price": 1.99,
+    "barcode": "5029788189405",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "PEANUT",
+    "price": 0.99,
+    "barcode": "5029788189672",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS Cinnamon Sugar",
+    "price": 1.89,
+    "barcode": "5029788192009",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Chilli Lemon Seasoning",
+    "price": 1.4,
+    "barcode": "5029788192795",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "HOT AND SPICY SEASONING",
+    "price": 1.5,
+    "barcode": "5029788192801",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS EVAPORATED MILK",
+    "price": 1.99,
+    "barcode": "5029788192986",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "T S FISH SEASONING 700ge",
+    "price": 4.33,
+    "barcode": "5029788193181",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "CRUNCHY BBQ PEANUTS",
+    "price": 2.3,
+    "barcode": "5029788193495",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "aani bay leaves",
+    "price": 1.2,
+    "barcode": "5029788195178",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "BEVELINI PASTA",
+    "price": 1.5,
+    "barcode": "5029788195482",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "BASIL 30G",
+    "price": 1.2,
+    "barcode": "5029788196168",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "PEELED BEANS",
+    "price": 12.5,
+    "barcode": "5029788202777",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Tropical Sun Milk Pounder",
+    "price": 4.39,
+    "barcode": "5029788203385",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TROPICAL SUN POWDERED MILK",
+    "price": 23.99,
+    "barcode": "5029788204726",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "EASY COOK RICE 1KG",
+    "price": 1.49,
+    "barcode": "5029788205280",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "VILLAGE EASY COOK 5KG",
+    "price": 6.49,
+    "barcode": "5029788205303",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "village pride easy cook 10kg",
+    "price": 11.99,
+    "barcode": "5029788205310",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS PLANTAIN CHIPS LIGHTLY SALTED",
+    "price": 4.5,
+    "barcode": "5029788206195",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "ts chips",
+    "price": 4.5,
+    "barcode": "5029788206201",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS PLANTAIN CHIPS SWEET CHILLI",
+    "price": 4.5,
+    "barcode": "5029788206218",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "PLANTAIN CHIBS BOTTLE",
+    "price": 4.5,
+    "barcode": "5029788208755",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "ZOBO",
+    "price": 0.99,
+    "barcode": "5029788209653",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "GROUND CRAYFISH",
+    "price": 4.5,
+    "barcode": "5029788210703",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "GROUND CRAYFISH",
+    "price": 7.99,
+    "barcode": "5029788210727",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TROPICAL SUN USA EASY COOK RICE 10...",
+    "price": 19.99,
+    "barcode": "5029788600665",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "EASY COOK RICE 5KG",
+    "price": 7.99,
+    "barcode": "5029788600672",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "VEGETABLE SEASONING",
+    "price": 1.5,
+    "barcode": "5029788602720",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS GARI",
+    "price": 3.39,
+    "barcode": "5029788603000",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS USA EASY COOK 2KG",
+    "price": 3.99,
+    "barcode": "5029788603178",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TROPICAL SUN BLACKEYE BEANS 2KG",
+    "price": 5,
+    "barcode": "5029788603192",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS MILD CURRY POWDER",
+    "price": 4.5,
+    "barcode": "5029788603642",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "CARIBBEAN HOT CURRY POWDER",
+    "price": 4.5,
+    "barcode": "5029788603659",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS CHICKEN SEASONING 600G",
+    "price": 4.69,
+    "barcode": "5029788603673",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "EVERYDAY SEASON",
+    "price": 4.3,
+    "barcode": "5029788603758",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TS DRIED THYME 250G",
+    "price": 4.5,
+    "barcode": "5029788603765",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "ALL PURPOSE SEASONING",
+    "price": 4.5,
+    "barcode": "5029788603789",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "GINGER TEA",
+    "price": 5.5,
+    "barcode": "5060051927171",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Frozen iru",
+    "price": 3,
+    "barcode": "5060110131426",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "PRAWN",
+    "price": 5.5,
+    "barcode": "5060128100353",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "CASERA APPLE",
+    "price": 1.65,
+    "barcode": "5060626030008",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Puff Puff Mix",
+    "price": 5.5,
+    "barcode": "5060694280008",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "FF BUNS MIX",
+    "price": 5.1,
+    "barcode": "5060694280015",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "JUSTAFRICA POUNDO IYAN",
+    "price": 5.49,
+    "barcode": "5061082870245",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Just African Poundo Yam",
+    "price": 13.99,
+    "barcode": "5061082870252",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Just African Plantain Fufu",
+    "price": 4.99,
+    "barcode": "5061082870269",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Just African Plantain fufu",
+    "price": 12.99,
+    "barcode": "5061082870276",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "ground egusi 200g",
+    "price": 2.99,
+    "barcode": "5061082871068",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "ground egusi 400g",
+    "price": 5.79,
+    "barcode": "5061082871075",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "DAWN GROUND PRAWN",
+    "price": 4.29,
+    "barcode": "5061082871112",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "JS WHOLE EGUSI",
+    "price": 1.8,
+    "barcode": "5061082871297",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "JS GROUND EGUSI",
+    "price": 3.2,
+    "barcode": "5061082871303",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "setara Golden Sella Rice",
+    "price": 11.5,
+    "barcode": "5186771373033",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "SCHWEPPES BITTYER LEMON",
+    "price": 1.16,
+    "barcode": "5449000064110",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "SCHWEPPES half",
+    "price": 8.5,
+    "barcode": "5449000171351",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "SCHWEPPES",
+    "price": 1.16,
+    "barcode": "5449000268686",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "OLU OLU PLANTAIN CHIPS GREEN",
+    "price": 0.85,
+    "barcode": "6006502100150",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "OLU OLU PLANTAIN CHIPS SWEETV YELL...",
+    "price": 0.85,
+    "barcode": "6006502200157",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "OLU-OLU PLANTAIN CHIPS SPICY YELOW...",
+    "price": 0.85,
+    "barcode": "6006502300154",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "OLUOLU PALM OIL",
+    "price": 4.8,
+    "barcode": "6006506000777",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "PALM OIL",
+    "price": 9,
+    "barcode": "6006506000869",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "OLU OLU PALM OIL",
+    "price": 16.99,
+    "barcode": "6006506000951",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "ONGA CUBE",
+    "price": 1.5,
+    "barcode": "6008155009187",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "ONGA CLASSIC",
+    "price": 1.99,
+    "barcode": "6008155014167",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TETMOSOL MEDICATED SOAP",
+    "price": 5.2,
+    "barcode": "6009826820018",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "MILO",
+    "price": 5.5,
+    "barcode": "6033000085658",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "GOLDERN MORN 600G",
+    "price": 3.6,
+    "barcode": "6033000680310",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "GOLDEN MORN",
+    "price": 3.6,
+    "barcode": "6033000681478",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "GOLDEN MORN",
+    "price": 5.5,
+    "barcode": "6033000681515",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "NKULENUS PALM SOUP BASE",
+    "price": 1.99,
+    "barcode": "6034000022001",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "NKUL PALM SOUP BASE BIG",
+    "price": 3.99,
+    "barcode": "6034000022018",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "PALMSOUP UNI FRESH",
+    "price": 3.99,
+    "barcode": "6034000296686",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "BLUEBAND SPREAD",
+    "price": 3.5,
+    "barcode": "6034000482492",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "BLUE BAND SPREAD",
+    "price": 3.5,
+    "barcode": "6034000482607",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "SARDINES",
+    "price": 1.6,
+    "barcode": "6111022102017",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TITUS SARDINE IN VEGI OIL",
+    "price": 1.99,
+    "barcode": "6111239500026",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AYOOLA POUNDO",
+    "price": 3.45,
+    "barcode": "6151100001023",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AYOOLA 1.8KG",
+    "price": 6.8,
+    "barcode": "6151100001061",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AYOOLA POUNDO YAM FLOUR",
+    "price": 30,
+    "barcode": "6151100001092",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "AYOOLA POUNDO",
+    "price": 15,
+    "barcode": "6151100001191",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "NIG MILO 400G",
+    "price": 4.99,
+    "barcode": "6151100034847",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "MILO REFILL 800g",
+    "price": 9,
+    "barcode": "6151100034861",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "magi star BIG",
+    "price": 1.9,
+    "barcode": "6151100037817",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "MAGGI STAR SMALLN",
+    "price": 1.2,
+    "barcode": "6151100038289",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "ELEX PEANUTS",
+    "price": 3.5,
+    "barcode": "6152110057178",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "BANGA PALM OIL 4LTR",
+    "price": 15.55,
+    "barcode": "6152110062714",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "BANGA",
+    "price": 8.99,
+    "barcode": "6152110062721",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "custard VANILLA",
+    "price": 8.99,
+    "barcode": "6152110065968",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "knorr",
+    "price": 2.5,
+    "barcode": "6154000011130",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "knorr chicken",
+    "price": 3,
+    "barcode": "6154000011291",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "White Ogi",
+    "price": 3.5,
+    "barcode": "6156000007236",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "OGI YELL MAIZE POWDER",
+    "price": 3.5,
+    "barcode": "6156000007564",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "HONEYWELL SEMOLINA",
+    "price": 9.99,
+    "barcode": "6156000022543",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "COCKTAIL PEANUTS",
+    "price": 3.5,
+    "barcode": "6156000034249",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "DUDU OSUN PER ONE",
+    "price": 3.5,
+    "barcode": "6156000043708",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "ABONIKI BALM",
+    "price": 1.2,
+    "barcode": "6156000046105",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "semovita",
+    "price": 9.99,
+    "barcode": "6156000051147",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "GOLDEN SEMOVITA",
+    "price": 4.5,
+    "barcode": "6156000051154",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Spicity Stew Jollof",
+    "price": 1.99,
+    "barcode": "6156000169910",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "spicity Fried",
+    "price": 1.99,
+    "barcode": "6156000169958",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "HONEYWELL SEMOLINA",
+    "price": 4.5,
+    "barcode": "6156000265100",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "WHOLE WHEAT",
+    "price": 3.99,
+    "barcode": "6156000265124",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "KHADUS PEANUTS BIG",
+    "price": 5.5,
+    "barcode": "6156005586705",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "PEPPERMINT",
+    "price": 2.99,
+    "barcode": "6712670000283",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "CINNAMON PEPPERMINT HERBAL TEA",
+    "price": 2.99,
+    "barcode": "6712670000603",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "CAMOMILE LEMONGRASS TEA",
+    "price": 2.29,
+    "barcode": "6712670000610",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "green tea",
+    "price": 2.99,
+    "barcode": "6712670000634",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "MORINGA",
+    "price": 2.99,
+    "barcode": "6712670000658",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "MORINGA",
+    "price": 2.99,
+    "barcode": "6712670000665",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "MORINGA",
+    "price": 2.99,
+    "barcode": "6712670000672",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "DALGETY LEMON AND GINGER",
+    "price": 2.29,
+    "barcode": "6712670000825",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "DALGETY HONEY AND GINGER",
+    "price": 2.99,
+    "barcode": "6712670000832",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "good night sleap tee",
+    "price": 2.99,
+    "barcode": "6712670001105",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "mango leaf tee",
+    "price": 2.29,
+    "barcode": "6712670001129",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TASTY CHICKEN FLAVOR",
+    "price": 3.99,
+    "barcode": "6901377976896",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "MIL PEALED COOKED PRAWN",
+    "price": 5.5,
+    "barcode": "6934487743379",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Tilapia 2kg",
+    "price": 13.99,
+    "barcode": "7109612865069",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "CAT FISH",
+    "price": 11.99,
+    "barcode": "7141043776347",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Tilapia steak fish",
+    "price": 5.8,
+    "barcode": "7141043777009",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "OCEANXPRESS PRAWN",
+    "price": 8.5,
+    "barcode": "7141043780337",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Small tilapia 500",
+    "price": 10.99,
+    "barcode": "7141043782829",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "O.F BREAD",
+    "price": 2,
+    "barcode": "7331898742080",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "OVALTINE ORIGINAL ADD MILK",
+    "price": 3.8,
+    "barcode": "7612100005569",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "NESTLE CERELAC 1KG H&W",
+    "price": 8.9,
+    "barcode": "7616100581535",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "TOM TOM",
+    "price": 1.6,
+    "barcode": "7622201782832",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "BOURN VITA 500G",
+    "price": 5.5,
+    "barcode": "7622210492081",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "ofada rice",
+    "price": 10.99,
+    "barcode": "7845129632519",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "DE RICA 70G",
+    "price": 0.6,
+    "barcode": "8055510221577",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "de rica",
+    "price": 1.5,
+    "barcode": "8055510221584",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "deric a",
+    "price": 1.99,
+    "barcode": "8055510221591",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "DE RICA 850g",
+    "price": 4,
+    "barcode": "8055510221607",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "NESTLE CERELAC 1ST 1ST CEREAL 1KG",
+    "price": 8.99,
+    "barcode": "8410100099095",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "NASTLE CERELAC MIXED FRUITS 1KG",
+    "price": 8.9,
+    "barcode": "8410100181523",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "JUMBO CHICKEN STOCK POWDER 1KG",
+    "price": 4.99,
+    "barcode": "8410300102854",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "JUMBO AROMA SEASONING",
+    "price": 4.99,
+    "barcode": "8410300207627",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "JUMBO CRAYFISH POWER",
+    "price": 5.99,
+    "barcode": "8410300348030",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "GINO TOMATO",
+    "price": 0.5,
+    "barcode": "8410300362708",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "GINO PEPPER",
+    "price": 0.5,
+    "barcode": "8410300362715",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "GINOJOLLOF",
+    "price": 0.5,
+    "barcode": "8410300363217",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "GINO TOMATO PASTE 800G",
+    "price": 4,
+    "barcode": "8410300364511",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "NESTLE NESTLE COFFEE MATE O",
+    "price": 2.99,
+    "barcode": "8445290227850",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "KHADUS ROASTED PEANUT",
+    "price": 2.75,
+    "barcode": "8690101095092",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "MAGGI LIQUID hot",
+    "price": 1.65,
+    "barcode": "8715000029716",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "MAGGI LIQUID MILD",
+    "price": 1.65,
+    "barcode": "8715000029723",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "NESTLE NIDO",
+    "price": 5.5,
+    "barcode": "8715000998630",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "NIDO MILK POWDER",
+    "price": 11,
+    "barcode": "8715000998647",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "NIDO 1800G",
+    "price": 22.2,
+    "barcode": "8715000998654",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "PEAK EVAPORATED MILK",
+    "price": 1.99,
+    "barcode": "8716200680783",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "PEAK MILK POWDER 400G",
+    "price": 5.3,
+    "barcode": "8716200727716",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "PEAK POWDER 900G",
+    "price": 10.5,
+    "barcode": "8716200727730",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "PEAK MILK POWDER 2500KG",
+    "price": 27,
+    "barcode": "8716200727754",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "KITCHEN GLORY",
+    "price": 1.99,
+    "barcode": "8804155502042",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "COFFE MATE BIG",
+    "price": 4.5,
+    "barcode": "8850124007889",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "VAMINO SOYMILK 300ML",
+    "price": 1.3,
+    "barcode": "8851028000945",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "GEISHA MACKERAL TOMATO 425G",
+    "price": 2.5,
+    "barcode": "8852707200113",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "GEISHA MACKEREL 425G255G",
+    "price": 2.5,
+    "barcode": "8852707200229",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "DE RICA",
+    "price": 1.99,
+    "barcode": "8885002835346",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "SINGAPORE MILO 400G",
+    "price": 5.5,
+    "barcode": "8888082117722",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "LAL QILLA RICE",
+    "price": 13.99,
+    "barcode": "8901161104762",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "PRESIDENTGOLDEN SELLA",
+    "price": 14.99,
+    "barcode": "8901161105066",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "WHOLE EGUSI",
+    "price": 3.5,
+    "barcode": "50297881703242",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Chicken Flavour Noodles",
+    "price": 10.5,
+    "barcode": "10600",
+    "weight": null,
+    "source": "Grocery .html",
+    "defaultCategory": "Tinned & Packaged Goods"
+  },
+  {
+    "name": "Ripped Plantain",
+    "price": 3,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "Sweet Potato",
+    "price": 5.5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "UBE PEAR",
+    "price": 14.5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "waterleaf vegetable",
+    "price": 7.99,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "BREEDER LEG",
+    "price": 4.8,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "cocoyam",
+    "price": 5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "Garlic",
+    "price": 5.5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "Chilli Small Red Pepper Tatashe",
+    "price": 7.99,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "ONIONS PER KG",
+    "price": 1.99,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "Green Plantain",
+    "price": 2.5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "Green Peppers (Bawa)",
+    "price": 4.99,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "Ginger (Uganda",
+    "price": 4,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "PUNA YAM",
+    "price": 3.5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "OKRA",
+    "price": 8.5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "Bell Red Peppers",
+    "price": 3.5,
+    "barcode": null,
+    "weight": "500g",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "Red Long Peppers",
+    "price": 6.5,
+    "barcode": null,
+    "weight": "500g",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "Tomatoes",
+    "price": 2.65,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "Hot Peppers ( Dutch)",
+    "price": 10.99,
+    "barcode": null,
+    "weight": "500g",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "shoko leaf",
+    "price": 2.5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "scent leaf",
+    "price": 3.5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "red long pepper per box",
+    "price": 17,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "corn per one",
+    "price": 1,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "bitter kola",
+    "price": 1,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "FUFU PACK OF 5",
+    "price": 5,
+    "barcode": null,
+    "weight": "500g",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "HALF TOMATO",
+    "price": 8,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "BITTER LEAF",
+    "price": 2.5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "oha leaf",
+    "price": 2.5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "uziza leaf",
+    "price": 2.5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "ugwu leaf",
+    "price": 2.5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "Utazi Leafs",
+    "price": 2.5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "cocoyam box per box",
+    "price": 33.99,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "PEPPER scotch bonnet per box",
+    "price": 27,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "BAWA BIG per box",
+    "price": 18,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "ewedu",
+    "price": 2.5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "avocado fruit",
+    "price": 2.5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "COCONUT FRUIT",
+    "price": 1.5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "HALF PLANTAIN",
+    "price": 21,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "SHOMBO HALF",
+    "price": 9,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "ogiri",
+    "price": 3.5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "MOIMOI LEAF",
+    "price": 2.5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "Tomatoes box",
+    "price": 15,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "Small Red Pepper Tatashes box",
+    "price": 22,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "YAM HALF BAG",
+    "price": 20,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "READY MADE FUFU",
+    "price": 1.5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "Tete vegetables",
+    "price": 2.5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "HALF BOX OF OKRA",
+    "price": 13,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Fresh Fruit and Vegetables.html",
+    "defaultCategory": "Fresh Produce"
+  },
+  {
+    "name": "Yellow Croaker Fish",
+    "price": 7.5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "Hake Fish",
+    "price": 7.5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "LIVER",
+    "price": 4,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "HENKO LEG HCF",
+    "price": 5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "CHICKEN DRUMSTICKS",
+    "price": 7.99,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "Round About",
+    "price": 7,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "Smoke Hen Wings",
+    "price": 3.5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "goat head cut",
+    "price": 6.99,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "COWFOOT BONELESS 1KG",
+    "price": 5.99,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "TURKEY WINGS",
+    "price": 5.99,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "BEEF SHIN",
+    "price": 9.99,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "Beef Honeycomb",
+    "price": 5.99,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "BEEF TRIPE",
+    "price": 5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "BEEF FEET",
+    "price": 3.8,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "Beef Mask",
+    "price": 4.99,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "Beef Snout",
+    "price": 4.99,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "Beef Reed",
+    "price": 4.5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "Assorted Meats",
+    "price": 6.99,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "SMOKE TURKEY WINGS",
+    "price": 6.99,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "Chicken Wings",
+    "price": 4.99,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "chicken gizzard",
+    "price": 4.5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "CAT FISH",
+    "price": 12.7,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "PANGASIUS STEAKS",
+    "price": 4.99,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "MACKEREL PACK OF 5",
+    "price": 12.99,
+    "barcode": null,
+    "weight": "500g",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "Half egg",
+    "price": 3.25,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "ponmo cowskin",
+    "price": 5.99,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "TURKEY GIZZARD",
+    "price": 4.99,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "Yellow Croaker steak",
+    "price": 6.8,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "MACKEREL FISH PACK OF 3",
+    "price": 8.5,
+    "barcode": null,
+    "weight": "750g",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "MACKEREL FISH 4",
+    "price": 10.99,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "TURKEY MID WINGS 10 PACK",
+    "price": 11.99,
+    "barcode": null,
+    "weight": "500g",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "Uncut Turkey Wings 1kg",
+    "price": 5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "Uncut Turkey Wings 2.5kg",
+    "price": 13,
+    "barcode": null,
+    "weight": "2.5kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "WHOLE TURKEY FULL WINGS",
+    "price": 10.99,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  },
+  {
+    "name": "EGGS",
+    "price": 6.5,
+    "barcode": null,
+    "weight": "1kg",
+    "source": "Raw Meat & Fish.html",
+    "defaultCategory": "Frozen Fish & Meat"
+  }
+]

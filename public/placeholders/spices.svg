@@ -1,0 +1,5 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#c45c26"/>
+  <circle cx="560" cy="200" r="140" fill="#e8a06a" opacity="0.45"/>
+  <text x="40" y="540" font-family="Georgia, serif" font-size="36" fill="#faf6f0">Spices &amp; Oils</text>
+</svg>

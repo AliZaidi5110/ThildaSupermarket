@@ -1,36 +1,107 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Thilda Supermarket
 
-## Getting Started
+Full-stack Next.js e-commerce site for **Thilda Supermarket** — a family-run African & Caribbean grocery store in Torry, Aberdeen.
 
-First, run the development server:
+## Stack
+
+- Next.js 14 (App Router) + TypeScript + Tailwind CSS
+- Prisma ORM + SQLite (local) / PostgreSQL (production)
+- NextAuth.js (email + password)
+- Stripe Checkout (GBP)
+- bwip-js barcode rendering from product EAN/UPC codes
+- Nodemailer / Resend for order emails
+
+## Quick start
 
 ```bash
+npm install
+npx tsx scripts/parse-menu.ts   # parse Menu HTML → menu-data/products.json
+npx prisma db push
+npx prisma db seed
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Default accounts (after seed)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Role     | Email                         | Password         |
+|----------|-------------------------------|------------------|
+| Admin    | admin@thildasupermarket.co.uk | ThildaAdmin123!  |
+| Customer | customer@example.com          | customer123      |
 
-## Learn More
+## Environment variables
 
-To learn more about Next.js, take a look at the following resources:
+Copy `.env.example` to `.env` and fill in values:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Variable | Purpose |
+|----------|---------|
+| `DATABASE_URL` | SQLite `file:./dev.db` or Postgres connection string |
+| `NEXTAUTH_URL` | Site URL (e.g. `http://localhost:3000`) |
+| `NEXTAUTH_SECRET` | Random secret for session encryption |
+| `NEXT_PUBLIC_SITE_URL` | Canonical URL for SEO / Stripe redirects |
+| `STRIPE_SECRET_KEY` | Stripe secret key (test mode OK) |
+| `STRIPE_WEBHOOK_SECRET` | Stripe webhook signing secret |
+| `NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY` | Stripe publishable key |
+| `RESEND_API_KEY` / `EMAIL_FROM` | Order confirmation emails via Resend |
+| `SMTP_*` | Alternative SMTP email |
+| `ADMIN_EMAIL` / `ADMIN_PASSWORD` | Seeded admin user |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Without Stripe keys, checkout still creates orders in **demo mode** (marks paid locally).
 
-## Deploy on Vercel
+## Product data
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Menu files live in `menu-data/` (from `Menu Thilda.xlsx.zip`):
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `Grocery .html` — name, price, **barcode**
+- `Fresh Fruit and Vegetables.html` — name, price, weight
+- `Raw Meat & Fish.html` — name, price, weight
+
+`scripts/parse-menu.ts` builds `menu-data/products.json`. The seed script auto-categorises products and generates EAN-13 barcodes where missing.
+
+```bash
+npx prisma db seed
+```
+
+## Features
+
+- Shop with search, category & price filters, pagination
+- Product pages with barcode images (`/api/barcode/[code]`)
+- Cart + guest/logged-in checkout (collection or UK delivery)
+- Customer account (orders + saved addresses)
+- Admin: products, CSV import, barcode scanner lookup, orders, sales stats, low-stock alerts
+- LocalBusiness / GroceryStore + Product JSON-LD
+- `sitemap.xml` & `robots.txt`
+
+## Product images
+
+Optimized WebP (+ AVIF) assets live in `public/images/`:
+
+| Path | Size | Use |
+|------|------|-----|
+| `categories/*.webp` | 1200×800, &lt;120KB | Category tiles |
+| `full/*.webp` | 800×800, &lt;60KB | Product detail |
+| `thumbs/*.webp` | 400×400, &lt;25KB | Shop/grid cards |
+| `hero.webp` | 1600×900 | Optional hero art |
+
+Regenerate after changing artwork:
+
+```bash
+npm run images:optimize
+```
+
+`next/image` serves AVIF/WebP via `/_next/image` (Vercel Image CDN in production). Shop pages load **24 products per page** with blur placeholders and near-bottom prefetch of the next page.
+
+
+
+1. Push to GitHub and import the project in Vercel.
+2. Set env vars (use a hosted Postgres URL for `DATABASE_URL`).
+3. Build command: `prisma generate && next build`
+4. Run migrations / `prisma db push` against production DB, then seed if needed.
+5. Point Stripe webhook to `https://your-domain/api/checkout/webhook`.
+
+## Store details
+
+- **Address:** 229 Victoria Rd, Torry, Aberdeen AB11 9NQ, United Kingdom
+- **Phone:** +44 7843 354719
+- **Hours:** Mon–Sat 11am–8pm (Wed until 9pm); Sunday closed

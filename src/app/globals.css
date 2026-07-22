@@ -3,25 +3,62 @@
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --cream: #faf6f0;
+  --sand: #f0e6d8;
+  --ink: #1c1917;
+  --muted: #6b635a;
+  --border: #e4d9c8;
+  --leaf: #2f6b3a;
+  --leaf-dark: #1f4a28;
+  --orange: #c45c26;
+  --orange-dark: #a0491c;
+  --orange-light: #e8a06a;
+  --background: var(--cream);
+  --foreground: var(--ink);
 }
 
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+.font-display {
+  font-family: Georgia, "Times New Roman", serif;
 }
 
 @layer utilities {
   .text-balance {
     text-wrap: balance;
   }
+}
+
+.hero-atmosphere {
+  background:
+    radial-gradient(ellipse 80% 60% at 70% 40%, rgba(196, 92, 38, 0.28), transparent 55%),
+    radial-gradient(ellipse 50% 40% at 20% 80%, rgba(47, 107, 58, 0.35), transparent 50%),
+    linear-gradient(160deg, #1f4a28 0%, #2f6b3a 45%, #3d7a45 100%);
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.7s ease-out both;
+}
+
+.animate-fade-up-delay {
+  animation: fade-up 0.7s ease-out 0.15s both;
+}
+
+.animate-fade-up-delay-2 {
+  animation: fade-up 0.7s ease-out 0.3s both;
 }

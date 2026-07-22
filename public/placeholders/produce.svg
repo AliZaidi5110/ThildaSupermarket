@@ -1,0 +1,6 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#3d7a45"/>
+  <rect x="0" y="380" width="800" height="220" fill="#1f4a28"/>
+  <circle cx="400" cy="260" r="110" fill="#e8a06a" opacity="0.5"/>
+  <text x="40" y="540" font-family="Georgia, serif" font-size="36" fill="#faf6f0">Fresh &amp; Local</text>
+</svg>

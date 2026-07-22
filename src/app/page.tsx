@@ -1,101 +1,173 @@
+import Link from "next/link";
 import Image from "next/image";
+import { prisma } from "@/lib/prisma";
+import { STORE, CATEGORIES } from "@/lib/store";
+import { StoreInfoBar, OpenBadge } from "@/components/OpenBadge";
+import { ProductCard } from "@/components/ProductCard";
+import { blurDataUrl, categoryImageUrl } from "@/lib/images";
 
-export default function Home() {
+export const dynamic = "force-dynamic";
+
+export default async function HomePage() {
+  let featured: Awaited<ReturnType<typeof prisma.product.findMany>> = [];
+  let countMap: Record<string, number> = {};
+
+  try {
+    featured = await prisma.product.findMany({
+      take: 8,
+      orderBy: { stock: "desc" },
+    });
+    const categoryCounts = await prisma.product.groupBy({
+      by: ["category"],
+      _count: { _all: true },
+    });
+    countMap = Object.fromEntries(
+      categoryCounts.map((c) => [c.category || "Other", c._count._all])
+    );
+  } catch (e) {
+    console.error("Homepage DB error:", e);
+  }
+
+  const tiles = CATEGORIES.filter((c) => (countMap[c] || 0) > 0).slice(0, 8);
+
   return (
-    <div className="grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20 font-[family-name:var(--font-geist-sans)]">
-      <main className="flex flex-col gap-8 row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="https://nextjs.org/icons/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="list-inside list-decimal text-sm text-center sm:text-left font-[family-name:var(--font-geist-mono)]">
-          <li className="mb-2">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] px-1 py-0.5 rounded font-semibold">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li>Save and see your changes instantly.</li>
-        </ol>
+    <>
+      <section className="relative min-h-[85vh] overflow-hidden hero-atmosphere text-white">
+        <div className="absolute inset-0 bg-gradient-to-r from-[var(--leaf-dark)]/90 via-[var(--leaf-dark)]/55 to-transparent" />
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="https://nextjs.org/icons/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:min-w-44"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+        <div className="relative mx-auto flex min-h-[85vh] max-w-6xl flex-col justify-center px-4 py-20">
+          <OpenBadge className="mb-6 w-fit animate-fade-up" />
+          <h1 className="font-display animate-fade-up text-5xl font-bold leading-[1.05] tracking-tight sm:text-6xl md:text-7xl lg:text-8xl">
+            Thilda
+            <br />
+            <span className="text-[var(--orange-light)]">Supermarket</span>
+          </h1>
+          <p className="mt-5 max-w-md animate-fade-up-delay text-lg text-white/90 sm:text-xl">
+            {STORE.tagline}
+          </p>
+          <div className="mt-8 flex flex-wrap gap-3 animate-fade-up-delay-2">
+            <Link
+              href="/shop"
+              className="rounded-lg bg-[var(--orange)] px-6 py-3 text-sm font-bold uppercase tracking-wider text-white shadow-lg transition hover:bg-[var(--orange-dark)] hover:shadow-xl"
+            >
+              Shop Now
+            </Link>
+            <Link
+              href="/about"
+              className="rounded-lg border border-white/40 bg-white/10 px-6 py-3 text-sm font-semibold uppercase tracking-wider backdrop-blur transition hover:bg-white/20"
+            >
+              Our Story
+            </Link>
+          </div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-6 flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="https://nextjs.org/icons/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="https://nextjs.org/icons/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="https://nextjs.org/icons/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+      </section>
+
+      <StoreInfoBar />
+
+      <section className="mx-auto max-w-6xl px-4 py-16">
+        <div className="mb-8 flex items-end justify-between gap-4">
+          <div>
+            <h2 className="font-display text-3xl font-bold text-[var(--ink)]">
+              Shop by category
+            </h2>
+            <p className="mt-1 text-[var(--muted)]">
+              From swallow flours to spices and fresh produce
+            </p>
+          </div>
+          <Link
+            href="/categories"
+            className="hidden text-sm font-semibold text-[var(--orange)] hover:underline sm:inline"
+          >
+            View all →
+          </Link>
+        </div>
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+          {tiles.map((cat) => (
+            <Link
+              key={cat}
+              href={`/shop?category=${encodeURIComponent(cat)}`}
+              className="group relative aspect-[4/3] overflow-hidden rounded-xl bg-[var(--sand)]"
+            >
+              <Image
+                src={categoryImageUrl(cat)}
+                alt={cat}
+                fill
+                sizes="(max-width:640px) 50vw, 25vw"
+                priority={false}
+                placeholder="blur"
+                blurDataURL={blurDataUrl(cat)}
+                className="object-cover transition duration-500 group-hover:scale-110"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
+              <div className="absolute bottom-0 p-3">
+                <p className="font-display text-sm font-bold text-white sm:text-base">
+                  {cat}
+                </p>
+                <p className="text-xs text-white/70">
+                  {countMap[cat] || 0} items
+                </p>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="bg-[var(--sand)]/50 py-16">
+        <div className="mx-auto max-w-6xl px-4">
+          <div className="mb-8 flex items-end justify-between gap-4">
+            <div>
+              <h2 className="font-display text-3xl font-bold">Popular picks</h2>
+              <p className="mt-1 text-[var(--muted)]">
+                Favourites from our Aberdeen shelves
+              </p>
+            </div>
+            <Link
+              href="/shop"
+              className="text-sm font-semibold text-[var(--orange)] hover:underline"
+            >
+              Browse shop →
+            </Link>
+          </div>
+          {featured.length === 0 ? (
+            <p className="rounded-xl border border-dashed border-[var(--border)] p-8 text-center text-[var(--muted)]">
+              No products loaded yet. Run{" "}
+              <code className="rounded bg-[var(--sand)] px-1">
+                npm run db:setup
+              </code>
+            </p>
+          ) : (
+            <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
+              {featured.map((p) => (
+                <ProductCard
+                  key={p.id}
+                  product={{
+                    ...p,
+                    price: Number(p.price),
+                  }}
+                />
+              ))}
+            </div>
+          )}
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-4 py-16">
+        <div className="overflow-hidden rounded-2xl bg-[var(--leaf)] px-6 py-10 text-white sm:px-10">
+          <h2 className="font-display text-3xl font-bold">
+            Collect in-store or get delivery
+          </h2>
+          <p className="mt-2 max-w-xl text-white/85">
+            Order online and collect from our Torry shop, or choose UK delivery
+            at checkout. Open Monday–Saturday — see hours above.
+          </p>
+          <Link
+            href="/shop"
+            className="mt-6 inline-block rounded-lg bg-white px-5 py-2.5 text-sm font-bold text-[var(--leaf)] transition hover:bg-[var(--sand)]"
+          >
+            Start shopping
+          </Link>
+        </div>
+      </section>
+    </>
   );
 }

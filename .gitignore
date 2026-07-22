@@ -26,7 +26,19 @@ yarn-debug.log*
 yarn-error.log*
 
 # local env files
+.env
 .env*.local
+
+.lighthouse/
+
+# database
+prisma/dev.db
+prisma/dev.db-journal
+*.db
+*.db-journal
+
+# heavy spreadsheet export assets (HTML/JSON kept for seed)
+menu-data/resources/
 
 # vercel
 .vercel

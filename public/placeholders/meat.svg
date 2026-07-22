@@ -1,0 +1,5 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#1f4a28"/>
+  <path d="M0 420 Q200 300 400 420 T800 420 L800 600 L0 600 Z" fill="#2f6b3a"/>
+  <text x="40" y="540" font-family="Georgia, serif" font-size="36" fill="#faf6f0">Fish &amp; Meat</text>
+</svg>
