@@ -47,6 +47,7 @@ export function CategoryImage({
         fill
         sizes={sizes}
         priority={priority}
+        quality={85}
         placeholder="blur"
         blurDataURL={blur}
         className={cn("object-cover", className)}
@@ -69,6 +70,7 @@ export function CategoryImage({
       height={dims.height}
       sizes={sizes}
       priority={priority}
+      quality={85}
       placeholder="blur"
       blurDataURL={blur}
       className={cn("h-auto w-full object-cover", className)}

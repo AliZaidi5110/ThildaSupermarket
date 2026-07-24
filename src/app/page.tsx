@@ -4,6 +4,11 @@ import { prisma } from "@/lib/prisma";
 import { STORE, CATEGORIES } from "@/lib/store";
 import { StoreInfoBar, OpenBadge } from "@/components/OpenBadge";
 import { ProductCard } from "@/components/ProductCard";
+import {
+  LifestyleBanner,
+  LifestyleGallery,
+  LifestyleSplit,
+} from "@/components/LifestyleSection";
 import { blurDataUrl, categoryImageUrl } from "@/lib/images";
 
 export const dynamic = "force-dynamic";
@@ -14,7 +19,7 @@ export default async function HomePage() {
 
   try {
     featured = await prisma.product.findMany({
-      take: 8,
+      take: 12,
       orderBy: { stock: "desc" },
     });
     const categoryCounts = await prisma.product.groupBy({
@@ -29,6 +34,9 @@ export default async function HomePage() {
   }
 
   const tiles = CATEGORIES.filter((c) => (countMap[c] || 0) > 0).slice(0, 8);
+  const firstRow = featured.slice(0, 4);
+  const secondRow = featured.slice(4, 8);
+  const thirdRow = featured.slice(8, 12);
 
   return (
     <>
@@ -93,7 +101,7 @@ export default async function HomePage() {
                 alt={cat}
                 fill
                 sizes="(max-width:640px) 50vw, 25vw"
-                priority={false}
+                quality={85}
                 placeholder="blur"
                 blurDataURL={blurDataUrl(cat)}
                 className="object-cover transition duration-500 group-hover:scale-110"
@@ -112,7 +120,15 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <section className="bg-[var(--sand)]/50 py-16">
+      <LifestyleBanner
+        image="checkout"
+        eyebrow="Easy shopping"
+        title="Fill your basket with flavours from home"
+        text="Rice, garri, palm oil, spices, frozen fish and more — stocked for Aberdeen’s African & Caribbean community."
+        ctaLabel="Browse the shop"
+      />
+
+      <section className="bg-[var(--sand)]/40 py-16">
         <div className="mx-auto max-w-6xl px-4">
           <div className="mb-8 flex items-end justify-between gap-4">
             <div>
@@ -128,7 +144,7 @@ export default async function HomePage() {
               Browse shop →
             </Link>
           </div>
-          {featured.length === 0 ? (
+          {firstRow.length === 0 ? (
             <p className="rounded-xl border border-dashed border-[var(--border)] p-8 text-center text-[var(--muted)]">
               No products loaded yet. Run{" "}
               <code className="rounded bg-[var(--sand)] px-1">
@@ -137,19 +153,91 @@ export default async function HomePage() {
             </p>
           ) : (
             <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
-              {featured.map((p) => (
+              {firstRow.map((p) => (
                 <ProductCard
                   key={p.id}
-                  product={{
-                    ...p,
-                    price: Number(p.price),
-                  }}
+                  product={{ ...p, price: Number(p.price) }}
                 />
               ))}
             </div>
           )}
         </div>
       </section>
+
+      <LifestyleSplit
+        left="produce"
+        right="greens"
+        leftLabel="Fresh produce, carefully picked"
+        rightLabel="Greens for every stew & soup"
+      />
+
+      {secondRow.length > 0 && (
+        <section className="mx-auto max-w-6xl px-4 py-16">
+          <div className="mb-8">
+            <h2 className="font-display text-3xl font-bold">More from the shelves</h2>
+            <p className="mt-1 text-[var(--muted)]">
+              Staples you’ll come back for every week
+            </p>
+          </div>
+          <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
+            {secondRow.map((p) => (
+              <ProductCard
+                key={p.id}
+                product={{ ...p, price: Number(p.price) }}
+              />
+            ))}
+          </div>
+        </section>
+      )}
+
+      <LifestyleBanner
+        image="aisle"
+        align="right"
+        eyebrow="Shop together"
+        title="Everything you need in one visit"
+        text="From seasonings and swallow flours to drinks and hair care — discover the full Thilda range online or in-store."
+        ctaHref="/categories"
+        ctaLabel="Explore categories"
+      />
+
+      {thirdRow.length > 0 && (
+        <section className="bg-[var(--sand)]/40 py-16">
+          <div className="mx-auto max-w-6xl px-4">
+            <div className="mb-8 flex items-end justify-between gap-4">
+              <div>
+                <h2 className="font-display text-3xl font-bold">
+                  Worth a look
+                </h2>
+                <p className="mt-1 text-[var(--muted)]">
+                  Hand-picked items from across the store
+                </p>
+              </div>
+              <Link
+                href="/shop"
+                className="text-sm font-semibold text-[var(--orange)] hover:underline"
+              >
+                See all →
+              </Link>
+            </div>
+            <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
+              {thirdRow.map((p) => (
+                <ProductCard
+                  key={p.id}
+                  product={{ ...p, price: Number(p.price) }}
+                />
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      <LifestyleGallery
+        images={[
+          { name: "bag", label: "Fresh to your door or collection" },
+          { name: "family", label: "Food that brings people together" },
+          { name: "checkout", label: "Quick checkout, warm welcome" },
+        ]}
+      />
 
       <section className="mx-auto max-w-6xl px-4 py-16">
         <div className="overflow-hidden rounded-2xl bg-[var(--leaf)] px-6 py-10 text-white sm:px-10">

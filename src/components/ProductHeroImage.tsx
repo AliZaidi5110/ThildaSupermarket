@@ -20,6 +20,7 @@ export function ProductHeroImage({
       alt={alt}
       fill
       priority
+      quality={90}
       sizes="(max-width:1024px) 100vw, 50vw"
       placeholder="blur"
       blurDataURL={blurDataUrl(category)}

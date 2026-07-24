@@ -6,6 +6,7 @@ import { prisma } from "@/lib/prisma";
 import { ProductCard } from "@/components/ProductCard";
 import { ShopFilters } from "@/components/ShopFilters";
 import { PrefetchNextPage } from "@/components/PrefetchNextPage";
+import { ShopTasteSection } from "@/components/ShopTasteSection";
 
 export const metadata: Metadata = {
   title: "Shop",
@@ -72,8 +73,17 @@ export default async function ShopPage({
   if (searchParams.min) qs.set("min", searchParams.min);
   if (searchParams.max) qs.set("max", searchParams.max);
 
+  const showCollage =
+    page === 1 &&
+    !searchParams.q &&
+    !searchParams.category &&
+    !searchParams.min &&
+    !searchParams.max;
+
   return (
     <div className="mx-auto max-w-6xl px-4 py-10">
+      {showCollage && <ShopTasteSection />}
+
       <div className="mb-8">
         <h1 className="font-display text-4xl font-bold">Shop</h1>
         <p className="mt-1 text-[var(--muted)]">

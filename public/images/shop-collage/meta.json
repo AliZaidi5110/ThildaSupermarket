@@ -1,0 +1,27 @@
+{
+  "noodles-malt": {
+    "blur": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAAAwBQCdASoUABQAPu1urlIppiQiqAgBMB2JagCsAYvWTp00FXPnUV/PIDJyAmqKDj08wADOBvigGWSWMdcSQHxhUgTu+GpL6dKmqhqln8mZDiCEb9e60ChbmxiaBVN1pYJcc6DiLpC3gdoKjquqdOxE7Xl042Fte9eAD3T6LUr8ncrcarcwZtuERWrwMGQvb9g+3OoyE0HY8r/QmRQvCzoRb7ZpyK3JoASOFnJO57xk1FMHGF7QrR9shN5Pw8lL2b63+PAA",
+    "width": 1200,
+    "height": 2152
+  },
+  "breakfast": {
+    "blur": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAADQBACdASoUABQAPu1oqU+ppaOiKA1RMB2JagDCgA0RJJDA0V/XxSYrHyc5YSoQAAD+w/M/cMsLzcKaFq56mrhnBxkuxcLLHP/tr7LyNnuFuA8fntSK0GD8Ez2lKquAYW7cFJioEKX63nvHI3orYvyNhE8AFbiiyJY/xrxIElbk9EUyWaZyNc4Tn7dCtHI3SmYlaXCz7j6mYmmo3glkzXzpz2FMtwIN8AAAAA==",
+    "width": 1200,
+    "height": 1628
+  },
+  "fufu": {
+    "blur": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAAAQBQCdASoUABQAPu1srlIppaQiqAgBMB2JZQDHMAya+iMJqtrgze6CkGzR1+co9dTcAP7qMO/h6Ttby3z7zKenJOueWGI2NjHsmksHY9XSBnOe1MoalSryqBkrgwK7qr/Fh6jFzqOuqOKDA3eDgIXqSPjfmLsya5QdvSiBcCUFTcrPLqRurOLiLfCfjj0mNx4hVOTaU34DfLuUdR30OS+OOY4AAA==",
+    "width": 1200,
+    "height": 1200
+  },
+  "africomfort": {
+    "blur": "data:image/webp;base64,UklGRuYAAABXRUJQVlA4INoAAACQBQCdASoUABQAPu1sqlEppaOiqAqpMB2JbACxDF56d57MWyATlk5hjpfmGKRySeFgFvF5gAD+79L/pnFAfm0zgwWJYTkzzpYxHjVFIDj2gELbI1h4P4q7o2Qhg8ULQ3fsawLYiKDz5oi4d+UnOGQAWSrGS6/zEBBVXxXbzIlwlaXA3EHF0JUc3eCL77bb77bHufBkyesZIKFqZb10evzf7yZfYgiZMUf2Sxm92RfXr+cPrYPFCdTS8qerfqLB1yp6iAnXZZYee+w6XjW/dBVlmT4nSfB2RAAAAA==",
+    "width": 1200,
+    "height": 1200
+  },
+  "rice-van": {
+    "blur": "data:image/webp;base64,UklGRuIAAABXRUJQVlA4INYAAACwBQCdASoUABQAPu1urlKppiQiqAgBMB2JbACdMzL3wnHAPQqghXqSPpnSwKzmME57MGgFDpAA/tuhAiXo9JHHBe7+VP6wn/5oMf0UFaA3A1d4xakPk5BjMwDeuvl16osfnTMBkcyr1nfMe2KshCUHlMEgIXYAFBVSlmNQumTkV55Tro754sv343QimlpvF4EKzf78JP9DEIL9iflJO+L9IairCGWZvi4Jfb3upOihFaph3MDw2ZA3zO6SSFDFCrIemB33LmA2/c6+dvRRiL+bxMB7+AAA",
+    "width": 1200,
+    "height": 1463
+  }
+}

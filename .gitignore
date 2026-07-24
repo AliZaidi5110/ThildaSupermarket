@@ -40,9 +40,20 @@ prisma/dev.db-journal
 # heavy spreadsheet export assets (HTML/JSON kept for seed)
 menu-data/resources/
 
+# lifestyle source copies (optimized webp kept)
+public/images/lifestyle/_raw/
+public/images/lifestyle/_probe/
+public/images/shop-collage/_raw/
+
 # vercel
 .vercel
 
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+.vercel
+.env*.local
+
+.env.vercel-db
+.env.production.local

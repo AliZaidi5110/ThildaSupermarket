@@ -12,6 +12,8 @@
     "db:seed": "prisma db seed",
     "db:setup": "tsx scripts/parse-menu.ts && prisma db push && prisma db seed",
     "images:optimize": "tsx scripts/optimize-images.ts",
+    "images:lifestyle": "tsx scripts/optimize-lifestyle.ts",
+    "images:shop-collage": "tsx scripts/optimize-shop-collage.ts",
     "postinstall": "prisma generate"
   },
   "prisma": {
