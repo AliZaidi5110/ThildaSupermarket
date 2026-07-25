@@ -4,11 +4,8 @@ import { prisma } from "@/lib/prisma";
 import { STORE, CATEGORIES } from "@/lib/store";
 import { StoreInfoBar, OpenBadge } from "@/components/OpenBadge";
 import { ProductCard } from "@/components/ProductCard";
-import {
-  LifestyleBanner,
-  LifestyleGallery,
-  LifestyleSplit,
-} from "@/components/LifestyleSection";
+import { LifestyleGallery, LifestyleSplit } from "@/components/LifestyleSection";
+import { HomeVideo, VideoBand } from "@/components/HomeVideo";
 import { blurDataUrl, categoryImageUrl } from "@/lib/images";
 
 export const dynamic = "force-dynamic";
@@ -40,8 +37,10 @@ export default async function HomePage() {
 
   return (
     <>
-      <section className="relative min-h-[85vh] overflow-hidden hero-atmosphere text-white">
-        <div className="absolute inset-0 bg-gradient-to-r from-[var(--leaf-dark)]/90 via-[var(--leaf-dark)]/55 to-transparent" />
+      <section className="relative isolate min-h-[85vh] overflow-hidden text-white">
+        <HomeVideo src="/videos/cinematic-hero.mp4" dim />
+        <div className="absolute inset-0 bg-gradient-to-r from-[var(--leaf-dark)]/92 via-[var(--leaf-dark)]/55 to-black/25" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-black/20" />
 
         <div className="relative mx-auto flex min-h-[85vh] max-w-6xl flex-col justify-center px-4 py-20">
           <OpenBadge className="mb-6 w-fit animate-fade-up" />
@@ -120,12 +119,13 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <LifestyleBanner
-        image="checkout"
-        eyebrow="Easy shopping"
+      <VideoBand
+        src="/videos/shopping-experience.mp4"
+        eyebrow="In-store experience"
         title="Fill your basket with flavours from home"
         text="Rice, garri, palm oil, spices, frozen fish and more — stocked for Aberdeen’s African & Caribbean community."
         ctaLabel="Browse the shop"
+        minHeight="lg"
       />
 
       <section className="bg-[var(--sand)]/40 py-16">
@@ -190,14 +190,15 @@ export default async function HomePage() {
         </section>
       )}
 
-      <LifestyleBanner
-        image="aisle"
-        align="right"
-        eyebrow="Shop together"
+      <VideoBand
+        src="/videos/brand-story.mp4"
+        align="center"
+        eyebrow="A taste of home"
         title="Everything you need in one visit"
         text="From seasonings and swallow flours to drinks and hair care — discover the full Thilda range online or in-store."
         ctaHref="/categories"
         ctaLabel="Explore categories"
+        minHeight="lg"
       />
 
       {thirdRow.length > 0 && (
