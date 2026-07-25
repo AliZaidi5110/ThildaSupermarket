@@ -191,13 +191,13 @@ export default async function HomePage() {
       )}
 
       <VideoBand
-        src="/videos/brand-story.mp4"
-        align="center"
-        eyebrow="A taste of home"
-        title="Everything you need in one visit"
-        text="From seasonings and swallow flours to drinks and hair care — discover the full Thilda range online or in-store."
-        ctaHref="/categories"
-        ctaLabel="Explore categories"
+        src="/videos/store-walkthrough.mp4"
+        align="right"
+        eyebrow="Inside Thilda"
+        title="Walk the aisles from home"
+        text="A wide look through our Torry store — shelves packed with African, Caribbean and international favourites ready for collection or delivery."
+        ctaHref="/shop"
+        ctaLabel="Shop the range"
         minHeight="lg"
       />
 
