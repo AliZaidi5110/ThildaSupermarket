@@ -37,8 +37,13 @@ export default async function HomePage() {
 
   return (
     <>
-      <section className="relative isolate min-h-[85vh] overflow-hidden text-white">
-        <HomeVideo src="/videos/cinematic-hero.mp4" dim />
+      <section className="relative isolate min-h-[85vh] overflow-hidden bg-[var(--leaf-dark)] text-white">
+        <HomeVideo
+          src="/videos/cinematic-hero.mp4"
+          poster="/videos/posters/cinematic-hero.webp"
+          dim
+          priority
+        />
         <div className="absolute inset-0 bg-gradient-to-r from-[var(--leaf-dark)]/92 via-[var(--leaf-dark)]/55 to-black/25" />
         <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-black/20" />
 
@@ -121,6 +126,7 @@ export default async function HomePage() {
 
       <VideoBand
         src="/videos/shopping-experience.mp4"
+        poster="/videos/posters/shopping-experience.webp"
         eyebrow="In-store experience"
         title="Fill your basket with flavours from home"
         text="Rice, garri, palm oil, spices, frozen fish and more — stocked for Aberdeen’s African & Caribbean community."
@@ -192,6 +198,7 @@ export default async function HomePage() {
 
       <VideoBand
         src="/videos/store-walkthrough.mp4"
+        poster="/videos/posters/store-walkthrough.webp"
         align="right"
         eyebrow="Inside Thilda"
         title="Walk the aisles from home"

@@ -6,15 +6,27 @@ import { cn } from "@/lib/utils";
 
 type HomeVideoProps = {
   src: string;
+  poster?: string;
   className?: string;
   /** Soften playback for background use */
   dim?: boolean;
+  /** Eager-load hero; others stay unloaded until near viewport */
+  priority?: boolean;
 };
 
-/** Autoplaying muted loop — pauses off-screen for performance */
-export function HomeVideo({ src, className, dim }: HomeVideoProps) {
+/** Autoplaying muted loop — loads only when near viewport (except priority). */
+export function HomeVideo({
+  src,
+  poster,
+  className,
+  dim,
+  priority = false,
+}: HomeVideoProps) {
   const ref = useRef<HTMLVideoElement>(null);
   const [reducedMotion, setReducedMotion] = useState(false);
+  const [activeSrc, setActiveSrc] = useState<string | undefined>(
+    priority ? src : undefined
+  );
 
   useEffect(() => {
     const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -26,26 +38,61 @@ export function HomeVideo({ src, className, dim }: HomeVideoProps) {
 
   useEffect(() => {
     const el = ref.current;
-    if (!el || reducedMotion) return;
+    if (!el) return;
 
-    const io = new IntersectionObserver(
+    // Start downloading ~600px before the video enters the viewport
+    const loadIo = new IntersectionObserver(
       ([entry]) => {
+        if (entry.isIntersecting) {
+          setActiveSrc(src);
+          loadIo.disconnect();
+        }
+      },
+      { rootMargin: "600px 0px", threshold: 0.01 }
+    );
+
+    if (!priority) loadIo.observe(el);
+
+    const playIo = new IntersectionObserver(
+      ([entry]) => {
+        if (!el.src && !activeSrc) return;
+        if (reducedMotion) {
+          el.pause();
+          return;
+        }
         if (entry.isIntersecting) {
           void el.play().catch(() => {});
         } else {
           el.pause();
         }
       },
-      { threshold: 0.2 }
+      { threshold: 0.25 }
     );
-    io.observe(el);
-    return () => io.disconnect();
-  }, [src, reducedMotion]);
+    playIo.observe(el);
+
+    return () => {
+      loadIo.disconnect();
+      playIo.disconnect();
+    };
+  }, [src, priority, reducedMotion, activeSrc]);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || !activeSrc || reducedMotion) return;
+    // Ensure play after src attaches
+    const tryPlay = () => {
+      void el.play().catch(() => {});
+    };
+    el.addEventListener("loadeddata", tryPlay, { once: true });
+    tryPlay();
+    return () => el.removeEventListener("loadeddata", tryPlay);
+  }, [activeSrc, reducedMotion]);
 
   return (
     <video
       ref={ref}
-      src={src}
+      src={activeSrc}
+      poster={poster}
       className={cn(
         "absolute inset-0 h-full w-full object-cover",
         dim && "scale-105",
@@ -54,8 +101,9 @@ export function HomeVideo({ src, className, dim }: HomeVideoProps) {
       muted
       loop
       playsInline
-      autoPlay={!reducedMotion}
-      preload="metadata"
+      autoPlay={priority && !reducedMotion}
+      preload={priority ? "auto" : "none"}
+      disableRemotePlayback
       aria-hidden
     />
   );
@@ -64,6 +112,7 @@ export function HomeVideo({ src, className, dim }: HomeVideoProps) {
 /** Full-bleed cinematic band with optional copy + CTA */
 export function VideoBand({
   src,
+  poster,
   eyebrow,
   title,
   text,
@@ -73,6 +122,7 @@ export function VideoBand({
   minHeight = "md",
 }: {
   src: string;
+  poster?: string;
   eyebrow: string;
   title: string;
   text: string;
@@ -84,11 +134,13 @@ export function VideoBand({
   return (
     <section
       className={cn(
-        "relative isolate overflow-hidden",
-        minHeight === "lg" ? "min-h-[520px] sm:min-h-[600px]" : "min-h-[420px] sm:min-h-[480px]"
+        "relative isolate overflow-hidden bg-[var(--ink)]",
+        minHeight === "lg"
+          ? "min-h-[520px] sm:min-h-[600px]"
+          : "min-h-[420px] sm:min-h-[480px]"
       )}
     >
-      <HomeVideo src={src} dim />
+      <HomeVideo src={src} poster={poster} dim />
       <div
         className={cn(
           "absolute inset-0",
@@ -109,7 +161,9 @@ export function VideoBand({
           align === "right" && "justify-end text-right"
         )}
       >
-        <div className={cn("max-w-lg text-white", align === "center" && "max-w-2xl")}>
+        <div
+          className={cn("max-w-lg text-white", align === "center" && "max-w-2xl")}
+        >
           <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--orange-light)]">
             {eyebrow}
           </p>
