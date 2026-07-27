@@ -14,7 +14,8 @@
     "images:optimize": "tsx scripts/optimize-images.ts",
     "images:lifestyle": "tsx scripts/optimize-lifestyle.ts",
     "images:shop-collage": "tsx scripts/optimize-shop-collage.ts",
-    "postinstall": "prisma generate"
+    "postinstall": "prisma generate",
+    "images:map-eyio": "tsx scripts/map-eyio-drink-images.ts"
   },
   "prisma": {
     "seed": "tsx prisma/seed.ts"

@@ -82,6 +82,11 @@ export function productThumbUrl(
   category: string | null | undefined,
   imageUrl?: string | null
 ) {
+  if (imageUrl?.includes("/images/products/full/")) {
+    return imageUrl
+      .replace("/images/products/full/", "/images/products/thumbs/")
+      .replace("-800.webp", "-400.webp");
+  }
   if (imageUrl?.includes("/images/full/")) {
     return imageUrl.replace("/images/full/", "/images/thumbs/");
   }
