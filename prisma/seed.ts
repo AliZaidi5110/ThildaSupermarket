@@ -106,6 +106,24 @@ async function main() {
   });
 
   const count = await prisma.product.count();
+
+  // Re-apply curated product photos (from Eyio / local mapping)
+  const imageMapPath = path.join(__dirname, "..", "menu-data", "product-images.json");
+  if (fs.existsSync(imageMapPath)) {
+    const mapped: { name: string; slug: string; imageUrl: string }[] = JSON.parse(
+      fs.readFileSync(imageMapPath, "utf8")
+    );
+    let applied = 0;
+    for (const row of mapped) {
+      const res = await prisma.product.updateMany({
+        where: { OR: [{ slug: row.slug }, { name: row.name }] },
+        data: { imageUrl: row.imageUrl },
+      });
+      applied += res.count;
+    }
+    console.log(`Applied ${applied} product image mappings`);
+  }
+
   console.log(`Done. ${count} products. Admin: ${adminEmail}`);
 }
 

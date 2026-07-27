@@ -24,7 +24,12 @@ export function ProductHeroImage({
       sizes="(max-width:1024px) 100vw, 50vw"
       placeholder="blur"
       blurDataURL={blurDataUrl(category)}
-      className={cn("object-cover", className)}
+      className={cn(
+        imageUrl?.includes("/images/products/")
+          ? "object-contain bg-white"
+          : "object-cover",
+        className
+      )}
     />
   );
 }

@@ -50,7 +50,10 @@ export function CategoryImage({
         quality={85}
         placeholder="blur"
         blurDataURL={blur}
-        className={cn("object-cover", className)}
+        className={cn(
+          variant === "category" ? "object-cover" : "object-contain bg-white",
+          className
+        )}
       />
     );
   }
@@ -73,7 +76,11 @@ export function CategoryImage({
       quality={85}
       placeholder="blur"
       blurDataURL={blur}
-      className={cn("h-auto w-full object-cover", className)}
+      className={cn(
+        variant === "category" ? "object-cover" : "object-contain bg-white",
+        "h-auto w-full",
+        className
+      )}
     />
   );
 }

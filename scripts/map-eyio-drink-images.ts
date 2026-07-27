@@ -136,7 +136,7 @@ async function main() {
   console.log(`Matched ${best.size} products to Eyio images`);
 
   let updated = 0;
-  for (const [id, hit] of best) {
+  for (const [id, hit] of Array.from(best.entries())) {
     const product = products.find((p) => p.id === id)!;
     const slug = slugify(product.name) || id.slice(0, 12);
     try {
