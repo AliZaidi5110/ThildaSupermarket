@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import { STORE } from "@/lib/store";
+import { pageOpenGraph } from "@/lib/seo";
 import { ContactForm } from "@/components/ContactForm";
 import { OpenBadge } from "@/components/OpenBadge";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageOpenGraph({
   title: "Contact",
-  description: `Contact ${STORE.name} at ${STORE.address.full}. Phone ${STORE.phone}.`,
-};
+  description: `Contact ${STORE.name} at ${STORE.address.full}. Phone ${STORE.phone}. Opening hours Monday–Saturday.`,
+  path: "/contact",
+});
 
 export default function ContactPage() {
   return (

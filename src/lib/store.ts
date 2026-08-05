@@ -1,9 +1,15 @@
 export const STORE = {
   name: "Thilda Supermarket",
-  legalName: "Thilda Supermarket",
+  /** Companies House / FSA trading identity — keep site name as public brand */
+  legalName: "Thilda African Food Limited",
+  alsoKnownAs: [
+    "Thilda African Food Supermarket",
+    "Thilda African Food",
+    "Thilda African Foods",
+  ] as const,
   tagline: "African, Caribbean & international groceries in Aberdeen",
   description:
-    "Family-run African and Caribbean grocery store in Torry, Aberdeen — rice, garri, palm oil, spices, frozen fish, drinks, hair products and more.",
+    "Family-run African and Caribbean grocery store in Torry, Aberdeen — rice, garri, palm oil, spices, frozen fish, drinks, hair products and more. Collect in-store or order for UK delivery.",
   address: {
     street: "229 Victoria Rd",
     locality: "Torry",

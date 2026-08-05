@@ -2,8 +2,13 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { prisma } from "@/lib/prisma";
-import { formatPrice, STORE } from "@/lib/store";
-import { productFullUrl } from "@/lib/images";
+import { formatPrice } from "@/lib/store";
+import {
+  breadcrumbJsonLd,
+  enrichProductDescription,
+  productJsonLd,
+  productOpenGraph,
+} from "@/lib/seo";
 import { ProductHeroImage } from "@/components/ProductHeroImage";
 import { ProductCard } from "@/components/ProductCard";
 import { AddToCartPanel } from "@/components/AddToCartPanel";
@@ -17,12 +22,27 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     where: { slug: params.slug },
   });
   if (!product) return { title: "Product not found" };
-  return {
-    title: product.name,
-    description:
-      product.description ||
-      `${product.name} for ${formatPrice(Number(product.price))} at ${STORE.name}`,
-  };
+
+  const price = Number(product.price);
+  const description =
+    product.description &&
+    !product.description.includes("— available at Thilda Supermarket")
+      ? product.description
+      : enrichProductDescription({
+          name: product.name,
+          category: product.category,
+          weight: product.weight,
+          price,
+        });
+
+  return productOpenGraph({
+    name: product.name,
+    description,
+    slug: product.slug,
+    price,
+    category: product.category,
+    imageUrl: product.imageUrl,
+  });
 }
 
 export default async function ProductPage({ params }: Props) {
@@ -40,51 +60,83 @@ export default async function ProductPage({ params }: Props) {
   });
 
   const price = Number(product.price);
-  const image = productFullUrl(product.category, product.imageUrl);
+  const displayDescription =
+    product.description &&
+    !product.description.includes("— available at Thilda Supermarket")
+      ? product.description
+      : enrichProductDescription({
+          name: product.name,
+          category: product.category,
+          weight: product.weight,
+          price,
+        });
 
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    name: product.name,
-    description: product.description,
-    sku: product.barcode,
-    gtin13: product.barcode.length === 13 ? product.barcode : undefined,
-    image,
-    category: product.category,
-    offers: {
-      "@type": "Offer",
-      priceCurrency: "GBP",
-      price: price.toFixed(2),
-      availability:
-        product.stock > 0
-          ? "https://schema.org/InStock"
-          : "https://schema.org/OutOfStock",
-      seller: { "@type": "Organization", name: STORE.name },
-    },
-  };
+  const crumbs = [
+    { name: "Home", path: "/" },
+    { name: "Shop", path: "/shop" },
+    ...(product.category
+      ? [
+          {
+            name: product.category,
+            path: `/shop?category=${encodeURIComponent(product.category)}`,
+          },
+        ]
+      : []),
+    { name: product.name, path: `/product/${product.slug}` },
+  ];
+
+  const schemas = [
+    productJsonLd({
+      name: product.name,
+      description: displayDescription,
+      barcode: product.barcode,
+      slug: product.slug,
+      price,
+      stock: product.stock,
+      category: product.category,
+      imageUrl: product.imageUrl,
+      weight: product.weight,
+    }),
+    breadcrumbJsonLd(crumbs),
+  ];
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-10">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      {schemas.map((schema, i) => (
+        <script
+          key={i}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
+      ))}
 
-      <nav className="mb-6 text-sm text-[var(--muted)]">
-        <Link href="/shop" className="hover:text-[var(--orange)]">
-          Shop
-        </Link>
-        {product.category && (
-          <>
-            <span className="mx-2">/</span>
-            <Link
-              href={`/shop?category=${encodeURIComponent(product.category)}`}
-              className="hover:text-[var(--orange)]"
-            >
-              {product.category}
+      <nav aria-label="Breadcrumb" className="mb-6 text-sm text-[var(--muted)]">
+        <ol className="flex flex-wrap items-center gap-1">
+          <li>
+            <Link href="/shop" className="hover:text-[var(--orange)]">
+              Shop
             </Link>
-          </>
-        )}
+          </li>
+          {product.category && (
+            <li className="flex items-center gap-1">
+              <span aria-hidden className="mx-1">
+                /
+              </span>
+              <Link
+                href={`/shop?category=${encodeURIComponent(product.category)}`}
+                className="hover:text-[var(--orange)]"
+              >
+                {product.category}
+              </Link>
+            </li>
+          )}
+          <li className="flex items-center gap-1">
+            <span aria-hidden className="mx-1">
+              /
+            </span>
+            <span className="text-[var(--ink)]">{product.name}</span>
+          </li>
+        </ol>
       </nav>
 
       <div className="grid gap-10 lg:grid-cols-2">
@@ -110,11 +162,13 @@ export default async function ProductPage({ params }: Props) {
           </p>
           {product.weight && (
             <p className="mt-1 text-sm text-[var(--muted)]">
-              Weight / size: {product.weight}
+              {/^per\s/i.test(product.weight)
+                ? product.weight
+                : `Weight / size: ${product.weight}`}
             </p>
           )}
           <p className="mt-4 leading-relaxed text-[var(--muted)]">
-            {product.description}
+            {displayDescription}
           </p>
 
           <div className="mt-6 rounded-xl border border-[var(--border)] bg-white p-4">
@@ -122,7 +176,6 @@ export default async function ProductPage({ params }: Props) {
               Barcode / SKU
             </p>
             <p className="mt-1 font-mono text-sm">{product.barcode}</p>
-            {/* Barcode PNG from API — keep native img (dynamic generated) */}
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={`/api/barcode/${encodeURIComponent(product.barcode)}`}

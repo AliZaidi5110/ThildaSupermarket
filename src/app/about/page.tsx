@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { STORE } from "@/lib/store";
+import { pageOpenGraph } from "@/lib/seo";
 import { OpenBadge } from "@/components/OpenBadge";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageOpenGraph({
   title: "About us",
-  description: `Learn about ${STORE.name}, a family-run African and Caribbean grocery store in Torry, Aberdeen.`,
-};
+  description: `Learn about ${STORE.name} (trading as ${STORE.legalName}) — a family-run African and Caribbean grocery store at ${STORE.address.full}.`,
+  path: "/about",
+});
 
 export default function AboutPage() {
   return (

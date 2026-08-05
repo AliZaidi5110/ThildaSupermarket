@@ -14,6 +14,7 @@ export type ProductCardData = {
   category: string | null;
   imageUrl: string | null;
   stock: number;
+  weight?: string | null;
 };
 
 export function ProductCard({
@@ -62,9 +63,14 @@ export function ProductCard({
           {product.name}
         </Link>
         <div className="mt-auto flex items-center justify-between gap-2 pt-1">
-          <p className="text-lg font-bold text-[var(--leaf)]">
-            {formatPrice(price)}
-          </p>
+          <div>
+            <p className="text-lg font-bold text-[var(--leaf)]">
+              {formatPrice(price)}
+            </p>
+            {product.weight && (
+              <p className="text-xs text-[var(--muted)]">{product.weight}</p>
+            )}
+          </div>
           <button
             type="button"
             disabled={product.stock <= 0}

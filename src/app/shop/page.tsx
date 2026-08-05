@@ -7,12 +7,8 @@ import { ProductCard } from "@/components/ProductCard";
 import { ShopFilters } from "@/components/ShopFilters";
 import { PrefetchNextPage } from "@/components/PrefetchNextPage";
 import { ShopTasteSection } from "@/components/ShopTasteSection";
-
-export const metadata: Metadata = {
-  title: "Shop",
-  description:
-    "Browse African, Caribbean and international groceries at Thilda Supermarket, Aberdeen.",
-};
+import { absoluteUrl, pageOpenGraph } from "@/lib/seo";
+import { STORE } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
 
@@ -26,6 +22,50 @@ type SearchParams = {
   max?: string;
   page?: string;
 };
+
+export async function generateMetadata({
+  searchParams,
+}: {
+  searchParams: SearchParams;
+}): Promise<Metadata> {
+  const category = searchParams.category;
+  const page = Math.max(1, Number(searchParams.page) || 1);
+  const q = searchParams.q?.trim();
+
+  let title = "Shop African & Caribbean Groceries";
+  let description = `Browse African, Caribbean and international groceries at ${STORE.name}, Aberdeen. Collect in Torry or order for UK delivery.`;
+
+  if (category) {
+    title = `${category} | Shop`;
+    description = `Shop ${category} at ${STORE.name} in Aberdeen — authentic African & Caribbean groceries for collection or UK delivery.`;
+  } else if (q) {
+    title = `Search: ${q}`;
+    description = `Results for “${q}” at ${STORE.name}, Aberdeen.`;
+  }
+
+  // Canonical: ignore page/min/max/q noise so crawl budget isn't split
+  const canonicalPath = category
+    ? `/shop?category=${encodeURIComponent(category)}`
+    : "/shop";
+
+  const base = pageOpenGraph({
+    title,
+    description,
+    path: canonicalPath,
+    imagePath: "/images/categories/grocery.webp",
+  });
+
+  return {
+    ...base,
+    alternates: {
+      canonical: absoluteUrl(canonicalPath),
+    },
+    robots:
+      page > 1 || q || searchParams.min || searchParams.max
+        ? { index: false, follow: true }
+        : { index: true, follow: true },
+  };
+}
 
 export default async function ShopPage({
   searchParams,

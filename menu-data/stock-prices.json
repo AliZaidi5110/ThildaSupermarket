@@ -1,0 +1,3386 @@
+[
+  {
+    "plu": "3580",
+    "name": "MAMA FINEST",
+    "price": 9.99,
+    "stock": 4
+  },
+  {
+    "plu": "3579",
+    "name": "MAMA FINEST GARI",
+    "price": 3.99,
+    "stock": 10
+  },
+  {
+    "plu": "3578",
+    "name": "MAMA FINEST GARI",
+    "price": 9.99,
+    "stock": 4
+  },
+  {
+    "plu": "3577",
+    "name": "EBEANO BEST PLANTAIN",
+    "price": 4.5,
+    "stock": 5
+  },
+  {
+    "plu": "3576",
+    "name": "EBEANO BEST PLANTAIN",
+    "price": 4.5,
+    "stock": -2
+  },
+  {
+    "plu": "3575",
+    "name": "EBAENO BEST PLANTAIN",
+    "price": 4.5,
+    "stock": 5
+  },
+  {
+    "plu": "3574",
+    "name": "frozen ewedu",
+    "price": 5.99,
+    "stock": -1
+  },
+  {
+    "plu": "3573",
+    "name": "MIXED VEG",
+    "price": 1.75,
+    "stock": -2
+  },
+  {
+    "plu": "3572",
+    "name": "BLUE BAND SMALL",
+    "price": 2.99,
+    "stock": -3
+  },
+  {
+    "plu": "3571",
+    "name": "sweet drink pack",
+    "price": 71.99,
+    "stock": -1
+  },
+  {
+    "plu": "3570",
+    "name": "KNORR",
+    "price": 3.99,
+    "stock": -6
+  },
+  {
+    "plu": "3569",
+    "name": "LIBERTY KOKORO",
+    "price": 4.5,
+    "stock": 22
+  },
+  {
+    "plu": "3568",
+    "name": "DISHA",
+    "price": 10.99,
+    "stock": -6
+  },
+  {
+    "plu": "3567",
+    "name": "SAXA RED SALT",
+    "price": 1.5,
+    "stock": 5
+  },
+  {
+    "plu": "3566",
+    "name": "PARADISE BAY EGUSI",
+    "price": 3.99,
+    "stock": 5
+  },
+  {
+    "plu": "3565",
+    "name": "PARADISE BAY EGUSI",
+    "price": 5.99,
+    "stock": 5
+  },
+  {
+    "plu": "3564",
+    "name": "PARADISE BAY STOCK HEAD",
+    "price": 6.5,
+    "stock": 7
+  },
+  {
+    "plu": "3563",
+    "name": "DISHA SUNFLOWER OIL",
+    "price": 2.3,
+    "stock": 9
+  },
+  {
+    "plu": "3562",
+    "name": "DISHA SUNFLOWER OIL",
+    "price": 8.99,
+    "stock": 1
+  },
+  {
+    "plu": "3561",
+    "name": "DISHA RED KIDNEY BEANS",
+    "price": 5.99,
+    "stock": 5
+  },
+  {
+    "plu": "3560",
+    "name": "DISHA IJEBU GARI",
+    "price": 3.99,
+    "stock": -1
+  },
+  {
+    "plu": "3559",
+    "name": "DISHA HONEY BEANS",
+    "price": 7,
+    "stock": -1
+  },
+  {
+    "plu": "3558",
+    "name": "DISHA HONEY BEANS",
+    "price": 15.99,
+    "stock": 1
+  },
+  {
+    "plu": "3557",
+    "name": "DISHA GOLDEN SELLA BASMATI",
+    "price": 15.99,
+    "stock": 5
+  },
+  {
+    "plu": "3556",
+    "name": "disha golden sella basmati",
+    "price": 8.99,
+    "stock": 2
+  },
+  {
+    "plu": "3555",
+    "name": "DISHA GHANA GARI",
+    "price": 3.99,
+    "stock": 2
+  },
+  {
+    "plu": "3554",
+    "name": "disha easy cook 5kg",
+    "price": 5.99,
+    "stock": 9
+  },
+  {
+    "plu": "3553",
+    "name": "DISHA EASY COOK",
+    "price": 10.99,
+    "stock": 6
+  },
+  {
+    "plu": "3552",
+    "name": "3 packs of noodles",
+    "price": 1,
+    "stock": -13
+  },
+  {
+    "plu": "3551",
+    "name": "Box of Ramiro red Pepper Tatase",
+    "price": 19.99,
+    "stock": 0
+  },
+  {
+    "plu": "3550",
+    "name": "Half box of onion",
+    "price": 3.5,
+    "stock": -2
+  },
+  {
+    "plu": "3549",
+    "name": "MALTA GUINNES 330ML",
+    "price": 1.5,
+    "stock": 8
+  },
+  {
+    "plu": "3548",
+    "name": "peeled beans",
+    "price": 5.5,
+    "stock": 5
+  },
+  {
+    "plu": "3547",
+    "name": "Cassava Flour",
+    "price": 4.99,
+    "stock": 5
+  },
+  {
+    "plu": "3546",
+    "name": "GOLDEN MORN 300",
+    "price": 2.99,
+    "stock": 19
+  },
+  {
+    "plu": "3545",
+    "name": "STOCKFISH FILLETS",
+    "price": 5.5,
+    "stock": 10
+  },
+  {
+    "plu": "3544",
+    "name": "STOCKFISH FILLETS",
+    "price": 3.99,
+    "stock": 1
+  },
+  {
+    "plu": "3543",
+    "name": "dried catfish fillets",
+    "price": 3.99,
+    "stock": 9
+  },
+  {
+    "plu": "3542",
+    "name": "dried Tilapia Fillet",
+    "price": 3.99,
+    "stock": 9
+  },
+  {
+    "plu": "3541",
+    "name": "CAT FISH FILLET",
+    "price": 5.99,
+    "stock": 2
+  },
+  {
+    "plu": "3540",
+    "name": "GARRI 2kg",
+    "price": 5.99,
+    "stock": 0
+  },
+  {
+    "plu": "3539",
+    "name": "AFRICA IJEBU GARRI 1KG",
+    "price": 2.99,
+    "stock": 2
+  },
+  {
+    "plu": "3538",
+    "name": "Cameroon pepper",
+    "price": 2.99,
+    "stock": 4
+  },
+  {
+    "plu": "3537",
+    "name": "Smoke prawn",
+    "price": 4.99,
+    "stock": 2
+  },
+  {
+    "plu": "3536",
+    "name": "banga spice",
+    "price": 1.99,
+    "stock": 5
+  },
+  {
+    "plu": "3535",
+    "name": "Half Yam",
+    "price": 15,
+    "stock": -3
+  },
+  {
+    "plu": "3534",
+    "name": "YAM FLOUR",
+    "price": 5.99,
+    "stock": 0
+  },
+  {
+    "plu": "3533",
+    "name": "MAGGI CRAYFISH",
+    "price": 4.5,
+    "stock": -15
+  },
+  {
+    "plu": "3532",
+    "name": "PLANTAIN FUFU",
+    "price": 5.99,
+    "stock": 1
+  },
+  {
+    "plu": "3531",
+    "name": "AANI BASMATI",
+    "price": 10.99,
+    "stock": 0
+  },
+  {
+    "plu": "3530",
+    "name": "KHADUS CASHEW NUT",
+    "price": 7.5,
+    "stock": -8
+  },
+  {
+    "plu": "3529",
+    "name": "smoke dry catfish",
+    "price": 13.5,
+    "stock": -1
+  },
+  {
+    "plu": "3528",
+    "name": "smoke dry catfish",
+    "price": 8.99,
+    "stock": 2
+  },
+  {
+    "plu": "3527",
+    "name": "HALF NOODLES",
+    "price": 6,
+    "stock": -1
+  },
+  {
+    "plu": "3526",
+    "name": "half scotch bonnet",
+    "price": 20,
+    "stock": 100
+  },
+  {
+    "plu": "3525",
+    "name": "FUNBACTA",
+    "price": 3.99,
+    "stock": 0
+  },
+  {
+    "plu": "3524",
+    "name": "KNOR CHICKEN POWDER",
+    "price": 3.99,
+    "stock": 5
+  },
+  {
+    "plu": "3523",
+    "name": "Cashew nuts",
+    "price": 5.99,
+    "stock": 14
+  },
+  {
+    "plu": "3522",
+    "name": "Fanta",
+    "price": 1.5,
+    "stock": -36
+  },
+  {
+    "plu": "3521",
+    "name": "DELTA",
+    "price": 1.5,
+    "stock": 69
+  },
+  {
+    "plu": "3520",
+    "name": "HAKE STEAK",
+    "price": 6.99,
+    "stock": 1
+  },
+  {
+    "plu": "3519",
+    "name": "GEISHA SMALL",
+    "price": 1.4,
+    "stock": 43
+  },
+  {
+    "plu": "3518",
+    "name": "ducros pack",
+    "price": 7,
+    "stock": 4
+  },
+  {
+    "plu": "3517",
+    "name": "PEAK SMALL",
+    "price": 0.99,
+    "stock": 16
+  },
+  {
+    "plu": "3516",
+    "name": "GOLDEN PENNY SPAGHETTI",
+    "price": 1.5,
+    "stock": 9
+  },
+  {
+    "plu": "3515",
+    "name": "KINGS MARGARINE",
+    "price": 2.5,
+    "stock": 26
+  },
+  {
+    "plu": "3514",
+    "name": "SIMAS MARGARINE",
+    "price": 2.5,
+    "stock": 16
+  },
+  {
+    "plu": "3513",
+    "name": "TS DRINKING CHOCOLATE",
+    "price": 3.99,
+    "stock": 0
+  },
+  {
+    "plu": "3512",
+    "name": "OLU OLU POUNDO",
+    "price": 18,
+    "stock": -1
+  },
+  {
+    "plu": "3511",
+    "name": "OLU OLU POUNDED YAM",
+    "price": 5.5,
+    "stock": 5
+  },
+  {
+    "plu": "3510",
+    "name": "LIPTON TEA",
+    "price": 2.99,
+    "stock": 6
+  },
+  {
+    "plu": "3509",
+    "name": "IWISA 5KG",
+    "price": 9.5,
+    "stock": -2
+  },
+  {
+    "plu": "3508",
+    "name": "CHIN CHIN",
+    "price": 5.99,
+    "stock": -6
+  },
+  {
+    "plu": "3507",
+    "name": "vamino 6",
+    "price": 7.99,
+    "stock": -1
+  },
+  {
+    "plu": "3506",
+    "name": "milo 400g",
+    "price": 4.99,
+    "stock": 18
+  },
+  {
+    "plu": "3505",
+    "name": "mackerel 1",
+    "price": 3,
+    "stock": -37
+  },
+  {
+    "plu": "3504",
+    "name": "panla",
+    "price": 15,
+    "stock": -4
+  },
+  {
+    "plu": "3503",
+    "name": "snail dry",
+    "price": 15,
+    "stock": -2
+  },
+  {
+    "plu": "3502",
+    "name": "10kg garri ORI BIG",
+    "price": 12.99,
+    "stock": 4
+  },
+  {
+    "plu": "3501",
+    "name": "G EGUSI",
+    "price": 2.3,
+    "stock": 6
+  },
+  {
+    "plu": "3500",
+    "name": "IK PEPPER SOUP SPICE",
+    "price": 2.99,
+    "stock": 10
+  },
+  {
+    "plu": "3499",
+    "name": "CLOSE UP",
+    "price": 2.99,
+    "stock": -3
+  },
+  {
+    "plu": "3498",
+    "name": "GINO TOMATO PASTE 800G",
+    "price": 4.2,
+    "stock": -5
+  },
+  {
+    "plu": "3497",
+    "name": "MILO CUBES AMZNTORECYCLEAMZNTORECY...",
+    "price": 4.5,
+    "stock": 0
+  },
+  {
+    "plu": "3496",
+    "name": "MALTINA CAN",
+    "price": 1,
+    "stock": 153
+  },
+  {
+    "plu": "3495",
+    "name": "HALF TOMATO",
+    "price": 8,
+    "stock": -2
+  },
+  {
+    "plu": "3494",
+    "name": "FUFU PACK OF 4",
+    "price": 5,
+    "stock": -17
+  },
+  {
+    "plu": "3493",
+    "name": "10k GARRI ACT BI",
+    "price": 3.8,
+    "stock": 30
+  },
+  {
+    "plu": "3492",
+    "name": "TURKEY WINGS",
+    "price": 5.99,
+    "stock": -29
+  },
+  {
+    "plu": "3491",
+    "name": "RELAXER",
+    "price": 8.5,
+    "stock": -2
+  },
+  {
+    "plu": "3490",
+    "name": "GOLDEN MORN",
+    "price": 5.5,
+    "stock": 8
+  },
+  {
+    "plu": "3489",
+    "name": "CASERA APPLE",
+    "price": 1.65,
+    "stock": -14
+  },
+  {
+    "plu": "3488",
+    "name": "Suya spice angels",
+    "price": 1.99,
+    "stock": 6
+  },
+  {
+    "plu": "3487",
+    "name": "bitter kola",
+    "price": 1,
+    "stock": -12
+  },
+  {
+    "plu": "3486",
+    "name": "corn per one",
+    "price": 1,
+    "stock": -25
+  },
+  {
+    "plu": "3485",
+    "name": "MAMA FINEST GARI",
+    "price": 4.99,
+    "stock": -2
+  },
+  {
+    "plu": "3484",
+    "name": "CASSAVA DOUGH",
+    "price": 4.99,
+    "stock": -1
+  },
+  {
+    "plu": "3482",
+    "name": "BASMATI RICE",
+    "price": 4.99,
+    "stock": -1
+  },
+  {
+    "plu": "3481",
+    "name": "CORN DOUGH",
+    "price": 4.99,
+    "stock": 0
+  },
+  {
+    "plu": "3480",
+    "name": "CORN DOUGH",
+    "price": 2.99,
+    "stock": 2
+  },
+  {
+    "plu": "3479",
+    "name": "ZOMI PALM OIL",
+    "price": 2.5,
+    "stock": 32
+  },
+  {
+    "plu": "3478",
+    "name": "STOCKFISH TRIMMING",
+    "price": 6.99,
+    "stock": 2
+  },
+  {
+    "plu": "3477",
+    "name": "ZOBO",
+    "price": 0.99,
+    "stock": 44
+  },
+  {
+    "plu": "3476",
+    "name": "ZOMI PALM OIL",
+    "price": 4.5,
+    "stock": 14
+  },
+  {
+    "plu": "3475",
+    "name": "DRY UGWU",
+    "price": 1.5,
+    "stock": 0
+  },
+  {
+    "plu": "3474",
+    "name": "GROUND CRAYFISH",
+    "price": 2.99,
+    "stock": 1
+  },
+  {
+    "plu": "3473",
+    "name": "GROUND OKRA",
+    "price": 1.99,
+    "stock": 17
+  },
+  {
+    "plu": "3472",
+    "name": "GROUND EGUSI",
+    "price": 5.99,
+    "stock": 0
+  },
+  {
+    "plu": "3471",
+    "name": "GROUND CRAYFISH",
+    "price": 7.99,
+    "stock": 1
+  },
+  {
+    "plu": "3470",
+    "name": "GROUND CRAYFISH",
+    "price": 1.99,
+    "stock": 9
+  },
+  {
+    "plu": "3469",
+    "name": "GROUND CRAYFISH",
+    "price": 4.5,
+    "stock": 0
+  },
+  {
+    "plu": "3467",
+    "name": "VAMINO SOYMILK 300ML",
+    "price": 1.5,
+    "stock": -18
+  },
+  {
+    "plu": "3466",
+    "name": "hamkaze Ventures ijebu garri 3kg",
+    "price": 8.5,
+    "stock": 3
+  },
+  {
+    "plu": "3465",
+    "name": "SCHWEPPES BITTYER LEMON",
+    "price": 1.16,
+    "stock": 41
+  },
+  {
+    "plu": "3464",
+    "name": "ONION CHICKEN NOODLES half",
+    "price": 5,
+    "stock": -2
+  },
+  {
+    "plu": "3463",
+    "name": "HONEYWELL SEMOLINA",
+    "price": 9.99,
+    "stock": 3
+  },
+  {
+    "plu": "3462",
+    "name": "OSOMBEST BROWN BEANS",
+    "price": 15.5,
+    "stock": 4
+  },
+  {
+    "plu": "3459",
+    "name": "ACHI",
+    "price": 1.99,
+    "stock": 22
+  },
+  {
+    "plu": "3458",
+    "name": "TS SUNFLOWER OIL",
+    "price": 3.6,
+    "stock": -7
+  },
+  {
+    "plu": "3457",
+    "name": "TS SQUEEZY HONEY",
+    "price": 3.6,
+    "stock": 3
+  },
+  {
+    "plu": "3456",
+    "name": "TS HONEY",
+    "price": 3.99,
+    "stock": 3
+  },
+  {
+    "plu": "3455",
+    "name": "TS EVAPORATED MILK1",
+    "price": 1.99,
+    "stock": 26
+  },
+  {
+    "plu": "3454",
+    "name": "TS PREMIUM COCONUT MILK",
+    "price": 0.99,
+    "stock": 11
+  },
+  {
+    "plu": "3453",
+    "name": "TL SUGAR",
+    "price": 0.99,
+    "stock": 8
+  },
+  {
+    "plu": "3452",
+    "name": "RS TOMATO PUREE",
+    "price": 1.4,
+    "stock": 11
+  },
+  {
+    "plu": "3451",
+    "name": "GRANDIOS Y PAP",
+    "price": 3.99,
+    "stock": 14
+  },
+  {
+    "plu": "3450",
+    "name": "OLU OLU PALM OIL",
+    "price": 16.99,
+    "stock": -2
+  },
+  {
+    "plu": "3449",
+    "name": "GOLDEN MORN",
+    "price": 3.6,
+    "stock": -1
+  },
+  {
+    "plu": "3448",
+    "name": "BEVELINI PASTA",
+    "price": 1.5,
+    "stock": 25
+  },
+  {
+    "plu": "3447",
+    "name": "PEACOCK",
+    "price": 10.99,
+    "stock": 0
+  },
+  {
+    "plu": "3446",
+    "name": "TS VEGETABLE OIL",
+    "price": 3.5,
+    "stock": 5
+  },
+  {
+    "plu": "3445",
+    "name": "PALM OIL",
+    "price": 9,
+    "stock": -11
+  },
+  {
+    "plu": "3444",
+    "name": "GRANDIOS PAP",
+    "price": 3.99,
+    "stock": 30
+  },
+  {
+    "plu": "3443",
+    "name": "red long pepper box",
+    "price": 17.99,
+    "stock": 2
+  },
+  {
+    "plu": "3441",
+    "name": "BLACKEYED BEANS 3KG UNBRAND",
+    "price": 8.5,
+    "stock": 7
+  },
+  {
+    "plu": "3440",
+    "name": "BLACKEYED BEANS 1.5KG UNBRAND",
+    "price": 4.99,
+    "stock": 2
+  },
+  {
+    "plu": "3439",
+    "name": "KITCHEN GLORY",
+    "price": 1.99,
+    "stock": 51
+  },
+  {
+    "plu": "3438",
+    "name": "TASTY CHICKEN FLAVOR",
+    "price": 3.99,
+    "stock": 6
+  },
+  {
+    "plu": "3437",
+    "name": "BLUEBAND SPREAD",
+    "price": 3.5,
+    "stock": 5
+  },
+  {
+    "plu": "3436",
+    "name": "tasty palm oil 2ltre",
+    "price": 8.99,
+    "stock": 8
+  },
+  {
+    "plu": "3435",
+    "name": "tasty palm oil 1ltre",
+    "price": 4.5,
+    "stock": 9
+  },
+  {
+    "plu": "3434",
+    "name": "smoke dry catfish",
+    "price": 15,
+    "stock": 0
+  },
+  {
+    "plu": "3433",
+    "name": "cerelac box",
+    "price": 101.99,
+    "stock": 0
+  },
+  {
+    "plu": "3432",
+    "name": "dutch pepper box",
+    "price": 26,
+    "stock": -3
+  },
+  {
+    "plu": "3431",
+    "name": "scent leaf",
+    "price": 3.99,
+    "stock": -72
+  },
+  {
+    "plu": "3430",
+    "name": "shoko leaf",
+    "price": 2.5,
+    "stock": -68
+  },
+  {
+    "plu": "3429",
+    "name": "honey beans 4kg unbrand",
+    "price": 15,
+    "stock": 0
+  },
+  {
+    "plu": "3428",
+    "name": "deogab palm oil",
+    "price": 15.99,
+    "stock": 4
+  },
+  {
+    "plu": "3427",
+    "name": "GINO PEPPER",
+    "price": 0.5,
+    "stock": 17
+  },
+  {
+    "plu": "3426",
+    "name": "GINO TOMATO",
+    "price": 0.5,
+    "stock": -5
+  },
+  {
+    "plu": "3425",
+    "name": "GINOJOLLOF",
+    "price": 0.5,
+    "stock": 11
+  },
+  {
+    "plu": "3424",
+    "name": "BLUE BAND SPREAD",
+    "price": 3.5,
+    "stock": 23
+  },
+  {
+    "plu": "3423",
+    "name": "fayrous pack of 6",
+    "price": 4.99,
+    "stock": -28
+  },
+  {
+    "plu": "3422",
+    "name": "malt pack of 6",
+    "price": 4.99,
+    "stock": -75
+  },
+  {
+    "plu": "3421",
+    "name": "malt half",
+    "price": 8.5,
+    "stock": 9
+  },
+  {
+    "plu": "3420",
+    "name": "TILAPIA BIG",
+    "price": 7.99,
+    "stock": -1
+  },
+  {
+    "plu": "3419",
+    "name": "goat head cut",
+    "price": 6.99,
+    "stock": -1
+  },
+  {
+    "plu": "3418",
+    "name": "Accentric Peanuts",
+    "price": 5.5,
+    "stock": 7
+  },
+  {
+    "plu": "3417",
+    "name": "TURA SOAP",
+    "price": 1.49,
+    "stock": 144
+  },
+  {
+    "plu": "3416",
+    "name": "brown beans 4KG5060694280008",
+    "price": 17.99,
+    "stock": 7
+  },
+  {
+    "plu": "3415",
+    "name": "COCACOLA",
+    "price": 1.4,
+    "stock": -39
+  },
+  {
+    "plu": "3414",
+    "name": "Checkers Custard Powder",
+    "price": 6.8,
+    "stock": 0
+  },
+  {
+    "plu": "3413",
+    "name": "BROWN B 1.5KG",
+    "price": 6.5,
+    "stock": 7
+  },
+  {
+    "plu": "3412",
+    "name": "SCHWEPPES",
+    "price": 1.16,
+    "stock": -2
+  },
+  {
+    "plu": "3411",
+    "name": "AMSTEL MALT",
+    "price": 1,
+    "stock": -19
+  },
+  {
+    "plu": "3410",
+    "name": "OKASI LEAF",
+    "price": 1.2,
+    "stock": -1
+  },
+  {
+    "plu": "3409",
+    "name": "TETMOSOL MEDICATED SOAP",
+    "price": 5.2,
+    "stock": 12
+  },
+  {
+    "plu": "3408",
+    "name": "OLU OLU PLANTAIN CHIPS SWEET YELLOW",
+    "price": 19.99,
+    "stock": -12
+  },
+  {
+    "plu": "3407",
+    "name": "Abacha",
+    "price": 2.5,
+    "stock": 8
+  },
+  {
+    "plu": "3406",
+    "name": "JS GROUND EGUSI",
+    "price": 3.2,
+    "stock": 1
+  },
+  {
+    "plu": "3405",
+    "name": "JS WHOLE EGUSI",
+    "price": 1.8,
+    "stock": 10
+  },
+  {
+    "plu": "3404",
+    "name": "PEAK MILK POWDER 2500KG",
+    "price": 27.99,
+    "stock": 3
+  },
+  {
+    "plu": "3403",
+    "name": "DAWN GROUND PRAWN",
+    "price": 4.29,
+    "stock": 19
+  },
+  {
+    "plu": "3402",
+    "name": "AYOOLA POUNDO",
+    "price": 15.99,
+    "stock": -1
+  },
+  {
+    "plu": "3401",
+    "name": "DR BEEF & STEAK SEASON",
+    "price": 1.8,
+    "stock": 23
+  },
+  {
+    "plu": "3400",
+    "name": "DR EVERYDAY SEASON",
+    "price": 1.4,
+    "stock": 19
+  },
+  {
+    "plu": "3399",
+    "name": "MAGGI LIQUID MILD",
+    "price": 1.65,
+    "stock": 12
+  },
+  {
+    "plu": "3398",
+    "name": "MAGGI LIQUID hot",
+    "price": 1.65,
+    "stock": 21
+  },
+  {
+    "plu": "3397",
+    "name": "dry hake fish",
+    "price": 4.99,
+    "stock": 0
+  },
+  {
+    "plu": "3396",
+    "name": "WHOLE TURKEY FULL WINGS",
+    "price": 10.99,
+    "stock": 11
+  },
+  {
+    "plu": "3395",
+    "name": "Tete vegetables",
+    "price": 3,
+    "stock": -65
+  },
+  {
+    "plu": "3394",
+    "name": "Hamkaze white Garri 3kg",
+    "price": 8.5,
+    "stock": 0
+  },
+  {
+    "plu": "3393",
+    "name": "DRIED SHAWA FISH 1KG",
+    "price": 5.5,
+    "stock": 6
+  },
+  {
+    "plu": "3392",
+    "name": "Uncut Turkey Wings 2.5kg",
+    "price": 13.99,
+    "stock": -6
+  },
+  {
+    "plu": "3391",
+    "name": "Uncut Turkey Wings 1kg",
+    "price": 5.99,
+    "stock": -1
+  },
+  {
+    "plu": "3390",
+    "name": "MALTA GUINESS CAN BOX",
+    "price": 17,
+    "stock": -2
+  },
+  {
+    "plu": "3389",
+    "name": "OCEANXPRESS PRAWN",
+    "price": 8.5,
+    "stock": 0
+  },
+  {
+    "plu": "3388",
+    "name": "Frozen iru",
+    "price": 3,
+    "stock": -15
+  },
+  {
+    "plu": "3387",
+    "name": "MOIMOI LEAF",
+    "price": 2.99,
+    "stock": -13
+  },
+  {
+    "plu": "3386",
+    "name": "BITTER LEAF",
+    "price": 2.5,
+    "stock": -14
+  },
+  {
+    "plu": "3385",
+    "name": "Half egg",
+    "price": 3.5,
+    "stock": 0
+  },
+  {
+    "plu": "3384",
+    "name": "WHOLE EGUSI",
+    "price": 3.5,
+    "stock": 0
+  },
+  {
+    "plu": "3383",
+    "name": "ONGA CUBE",
+    "price": 1.5,
+    "stock": 8
+  },
+  {
+    "plu": "3382",
+    "name": "OLUOLU PALM OIL",
+    "price": 4.5,
+    "stock": -8
+  },
+  {
+    "plu": "3381",
+    "name": "T.P VEGETABLE OIL",
+    "price": 2.3,
+    "stock": -5
+  },
+  {
+    "plu": "3380",
+    "name": "TROPICAL SUN POWDERED MILK",
+    "price": 23.99,
+    "stock": 4
+  },
+  {
+    "plu": "3379",
+    "name": "ALL PURPOSE SEASONING",
+    "price": 1.3,
+    "stock": 11
+  },
+  {
+    "plu": "3378",
+    "name": "ALL PURPOSE SEASONING",
+    "price": 4.5,
+    "stock": 1
+  },
+  {
+    "plu": "3377",
+    "name": "VEGETABLE SEASONING",
+    "price": 1.5,
+    "stock": 6
+  },
+  {
+    "plu": "3376",
+    "name": "JOLLOF SEASONING",
+    "price": 1.5,
+    "stock": 7
+  },
+  {
+    "plu": "3375",
+    "name": "JAMAICAN CURRY",
+    "price": 1.5,
+    "stock": 7
+  },
+  {
+    "plu": "3374",
+    "name": "HOT AND SPICY SEASONING",
+    "price": 1.5,
+    "stock": 10
+  },
+  {
+    "plu": "3373",
+    "name": "EVERYDAY SEASON",
+    "price": 4.3,
+    "stock": 2
+  },
+  {
+    "plu": "3372",
+    "name": "CRUNCHY BBQ PEANUTS",
+    "price": 2.3,
+    "stock": 5
+  },
+  {
+    "plu": "3371",
+    "name": "MILD CURRY",
+    "price": 1.5,
+    "stock": 7
+  },
+  {
+    "plu": "3370",
+    "name": "CARIBBEAN HOT CURRY POWDER",
+    "price": 4.5,
+    "stock": 3
+  },
+  {
+    "plu": "3369",
+    "name": "CARIBBEAN HOT CURRY",
+    "price": 1.5,
+    "stock": 7
+  },
+  {
+    "plu": "3368",
+    "name": "BASIL 30G",
+    "price": 1.2,
+    "stock": 10
+  },
+  {
+    "plu": "3367",
+    "name": "TILDA RICE 20KG",
+    "price": 28.99,
+    "stock": 0
+  },
+  {
+    "plu": "3366",
+    "name": "TILDA RICE 10KG",
+    "price": 14.99,
+    "stock": 4
+  },
+  {
+    "plu": "3365",
+    "name": "TILDA RICE 5KG",
+    "price": 11,
+    "stock": -5
+  },
+  {
+    "plu": "3363",
+    "name": "setara Golden Sella Rice",
+    "price": 11.5,
+    "stock": 2
+  },
+  {
+    "plu": "3361",
+    "name": "PEELED BEANS",
+    "price": 12.5,
+    "stock": 2
+  },
+  {
+    "plu": "3360",
+    "name": "AF CHIN CHIN 250G",
+    "price": 1.99,
+    "stock": 73
+  },
+  {
+    "plu": "3359",
+    "name": "PEANUT BUTTER SMOTH",
+    "price": 2.5,
+    "stock": 0
+  },
+  {
+    "plu": "3358",
+    "name": "AF JOLLOF SEASONING",
+    "price": 6.5,
+    "stock": 0
+  },
+  {
+    "plu": "3356",
+    "name": "bayleaf",
+    "price": 1.2,
+    "stock": 9
+  },
+  {
+    "plu": "3355",
+    "name": "ogiri",
+    "price": 3.5,
+    "stock": 0
+  },
+  {
+    "plu": "3354",
+    "name": "NASTLE CERELAC MIXED FRUITS 1KG",
+    "price": 8.9,
+    "stock": 2
+  },
+  {
+    "plu": "3353",
+    "name": "SHOMBO HALF",
+    "price": 9,
+    "stock": -2
+  },
+  {
+    "plu": "3352",
+    "name": "HALF PLANTAIN",
+    "price": 25,
+    "stock": -11
+  },
+  {
+    "plu": "3351",
+    "name": "COWFOOT BONELESS 1KG",
+    "price": 6.99,
+    "stock": -7
+  },
+  {
+    "plu": "3350",
+    "name": "COCONUT FRUIT",
+    "price": 1.5,
+    "stock": -9
+  },
+  {
+    "plu": "3349",
+    "name": "SCHWEPPES 6 PACKS",
+    "price": 4.99,
+    "stock": 0
+  },
+  {
+    "plu": "3348",
+    "name": "HONEY BEANS 3kg",
+    "price": 12.5,
+    "stock": 5
+  },
+  {
+    "plu": "3347",
+    "name": "FAYROUZ half pack",
+    "price": 8.99,
+    "stock": 1
+  },
+  {
+    "plu": "3346",
+    "name": "HONEY BEANS 1.5KG",
+    "price": 7.5,
+    "stock": -2
+  },
+  {
+    "plu": "3345",
+    "name": "avocado fruit",
+    "price": 2.5,
+    "stock": -16
+  },
+  {
+    "plu": "3344",
+    "name": "ewedu",
+    "price": 2.5,
+    "stock": -78
+  },
+  {
+    "plu": "3343",
+    "name": "KILISHI",
+    "price": 4.5,
+    "stock": 17
+  },
+  {
+    "plu": "3342",
+    "name": "knorr chicken14",
+    "price": 3.5,
+    "stock": -64
+  },
+  {
+    "plu": "3341",
+    "name": "knorr",
+    "price": 2.99,
+    "stock": -10
+  },
+  {
+    "plu": "3340",
+    "name": "deric a",
+    "price": 2.1,
+    "stock": 4
+  },
+  {
+    "plu": "3337",
+    "name": "10kg garri STO SMALL",
+    "price": 2.6,
+    "stock": 42
+  },
+  {
+    "plu": "3336",
+    "name": "10kg garri ORI BEE",
+    "price": 3.8,
+    "stock": -11
+  },
+  {
+    "plu": "3335",
+    "name": "10kg garri ORI SMALL",
+    "price": 3.5,
+    "stock": 12
+  },
+  {
+    "plu": "3332",
+    "name": "prestine bread",
+    "price": 2.05,
+    "stock": -2
+  },
+  {
+    "plu": "3331",
+    "name": "Hamkaze ventures Yellow Garri",
+    "price": 3.99,
+    "stock": -5
+  },
+  {
+    "plu": "3330",
+    "name": "Hamkaze Ijebu Garri 2.5kg",
+    "price": 5.3,
+    "stock": -2
+  },
+  {
+    "plu": "3329",
+    "name": "HALF BOX OF OKRA",
+    "price": 13,
+    "stock": 1
+  },
+  {
+    "plu": "3328",
+    "name": "ponmo cowskin",
+    "price": 6.5,
+    "stock": 57
+  },
+  {
+    "plu": "3326",
+    "name": "Utazi Leafs",
+    "price": 2.5,
+    "stock": -14
+  },
+  {
+    "plu": "3325",
+    "name": "ugwu leaf",
+    "price": 3,
+    "stock": -215
+  },
+  {
+    "plu": "3324",
+    "name": "uziza leaf",
+    "price": 2.5,
+    "stock": -117
+  },
+  {
+    "plu": "3323",
+    "name": "oha leaf",
+    "price": 2.5,
+    "stock": -112
+  },
+  {
+    "plu": "3321",
+    "name": "Lagos Braid Expression 3X pre stre...",
+    "price": 5.99,
+    "stock": 6
+  },
+  {
+    "plu": "3320",
+    "name": "Lagos Braid Expression 2x pre stre...",
+    "price": 4.99,
+    "stock": 7
+  },
+  {
+    "plu": "3319",
+    "name": "Lagos Braid Expression",
+    "price": 3.99,
+    "stock": 42
+  },
+  {
+    "plu": "3318",
+    "name": "ULTRA BRAID EXPRESSION",
+    "price": 4.99,
+    "stock": 68
+  },
+  {
+    "plu": "3313",
+    "name": "Small tilapia 500",
+    "price": 11.99,
+    "stock": 1
+  },
+  {
+    "plu": "3311",
+    "name": "PRAWN",
+    "price": 5.5,
+    "stock": 2
+  },
+  {
+    "plu": "3309",
+    "name": "PALMSOUP UNI FRESH",
+    "price": 3.99,
+    "stock": 24
+  },
+  {
+    "plu": "3308",
+    "name": "NKUL PALM SOUP BASE BIG",
+    "price": 3.99,
+    "stock": -5
+  },
+  {
+    "plu": "3307",
+    "name": "UNIFRESH PALM SOUP BIG",
+    "price": 3.99,
+    "stock": 0
+  },
+  {
+    "plu": "3306",
+    "name": "A M PALM OIL 5LTRS",
+    "price": 16,
+    "stock": 1
+  },
+  {
+    "plu": "3305",
+    "name": "SCHWEPPES PACK",
+    "price": 17,
+    "stock": 1
+  },
+  {
+    "plu": "3304",
+    "name": "ijebu garri jako 10kg",
+    "price": 2.5,
+    "stock": 18
+  },
+  {
+    "plu": "3303",
+    "name": "SCHWEPPES half",
+    "price": 8.5,
+    "stock": 9
+  },
+  {
+    "plu": "3301",
+    "name": "BAWA BIG",
+    "price": 18,
+    "stock": -1
+  },
+  {
+    "plu": "3300",
+    "name": "PEPPER scotch bonnet",
+    "price": 27,
+    "stock": -3
+  },
+  {
+    "plu": "3298",
+    "name": "MACKEREL PACK OF 5",
+    "price": 12.99,
+    "stock": -7
+  },
+  {
+    "plu": "3297",
+    "name": "READY MADE FUFU",
+    "price": 1.5,
+    "stock": -70
+  },
+  {
+    "plu": "3296",
+    "name": "PRESIDENTGOLDEN SELLA",
+    "price": 14.99,
+    "stock": 1
+  },
+  {
+    "plu": "3295",
+    "name": "LAL QILLA RICE",
+    "price": 13.99,
+    "stock": 2
+  },
+  {
+    "plu": "3294",
+    "name": "Khadus Cashew Nut",
+    "price": 7.99,
+    "stock": 9
+  },
+  {
+    "plu": "3293",
+    "name": "khadus peanut",
+    "price": 3.5,
+    "stock": 0
+  },
+  {
+    "plu": "3292",
+    "name": "KHADUS PEANUTS BIG",
+    "price": 5.5,
+    "stock": -11
+  },
+  {
+    "plu": "3291",
+    "name": "KHADUS ROASTED PEANUT",
+    "price": 2.75,
+    "stock": 15
+  },
+  {
+    "plu": "3289",
+    "name": "TURKEY MID WINGS 10 PACK",
+    "price": 11.99,
+    "stock": 2
+  },
+  {
+    "plu": "3288",
+    "name": "UGBA AFRICAN OIL BEAN SEED",
+    "price": 3.8,
+    "stock": -45
+  },
+  {
+    "plu": "3287",
+    "name": "TS BLACKEYE BEANS",
+    "price": 14.5,
+    "stock": 0
+  },
+  {
+    "plu": "3286",
+    "name": "TROPICAL SUN BLACKEYE BEANS 2KG",
+    "price": 5,
+    "stock": 1
+  },
+  {
+    "plu": "3285",
+    "name": "TSUN BEAN FLOUR 15KG",
+    "price": 4.99,
+    "stock": 3
+  },
+  {
+    "plu": "3284",
+    "name": "IJEBU GARI",
+    "price": 9.99,
+    "stock": -2
+  },
+  {
+    "plu": "3283",
+    "name": "PLANTAIN CHIBS BOTTLE",
+    "price": 4.5,
+    "stock": 71
+  },
+  {
+    "plu": "3282",
+    "name": "TS PLANTAIN CHIPS SWEET CHILLI",
+    "price": 4.5,
+    "stock": 17
+  },
+  {
+    "plu": "3281",
+    "name": "TS VEGETABLE OIL 5 LITRE",
+    "price": 8.5,
+    "stock": 10
+  },
+  {
+    "plu": "3280",
+    "name": "10L VEG OIL",
+    "price": 15.99,
+    "stock": 0
+  },
+  {
+    "plu": "3279",
+    "name": "JUMBO CRAYFISH POWER",
+    "price": 5.99,
+    "stock": 6
+  },
+  {
+    "plu": "3277",
+    "name": "DUDU OSUN PER ONE",
+    "price": 3.5,
+    "stock": 2
+  },
+  {
+    "plu": "3276",
+    "name": "PEPPER CHICKEN NOODLES",
+    "price": 11.5,
+    "stock": -1
+  },
+  {
+    "plu": "3275",
+    "name": "KTC PURE COCONUT OIL",
+    "price": 3.5,
+    "stock": 6
+  },
+  {
+    "plu": "3274",
+    "name": "T LYLE GRANULATED SUGAR",
+    "price": 1.5,
+    "stock": 12
+  },
+  {
+    "plu": "3273",
+    "name": "TS COCONUT OIL",
+    "price": 3.5,
+    "stock": 2
+  },
+  {
+    "plu": "3272",
+    "name": "NESTLE NESTLE COFFEE MATE O",
+    "price": 2.99,
+    "stock": 0
+  },
+  {
+    "plu": "3271",
+    "name": "COFFE MATE BIG",
+    "price": 4.5,
+    "stock": 10
+  },
+  {
+    "plu": "3269",
+    "name": "YAM BAG",
+    "price": 28.99,
+    "stock": -6
+  },
+  {
+    "plu": "3268",
+    "name": "Small Red Pepper Tatashes",
+    "price": 22,
+    "stock": 1
+  },
+  {
+    "plu": "3267",
+    "name": "Tomatoes",
+    "price": 16,
+    "stock": 0
+  },
+  {
+    "plu": "3265",
+    "name": "KTC COCONUT MILK",
+    "price": 1.5,
+    "stock": -2
+  },
+  {
+    "plu": "3264",
+    "name": "THAI HOM MALI FRAGRANTRICE 5KG",
+    "price": 10.99,
+    "stock": 3
+  },
+  {
+    "plu": "3263",
+    "name": "TS golden sella basmati rice",
+    "price": 39.99,
+    "stock": 0
+  },
+  {
+    "plu": "3262",
+    "name": "IS EASYCOOCK RICE 10KG",
+    "price": 18.99,
+    "stock": 4
+  },
+  {
+    "plu": "3261",
+    "name": "EASY COOK RICE 5KG",
+    "price": 9,
+    "stock": 0
+  },
+  {
+    "plu": "3260",
+    "name": "custard VANILLA",
+    "price": 8.99,
+    "stock": 1
+  },
+  {
+    "plu": "3259",
+    "name": "BANANA CUSTARD",
+    "price": 8.99,
+    "stock": 2
+  },
+  {
+    "plu": "3258",
+    "name": "AYOOLA POUNDO YAM FLOUR",
+    "price": 30.99,
+    "stock": -2
+  },
+  {
+    "plu": "3257",
+    "name": "GINGER TEA",
+    "price": 5.5,
+    "stock": 1
+  },
+  {
+    "plu": "3256",
+    "name": "KTC CHOPPED TOMATOES IN JUICE",
+    "price": 0.95,
+    "stock": 4
+  },
+  {
+    "plu": "3255",
+    "name": "JUSTAFRICA POUNDO IYAN",
+    "price": 5.49,
+    "stock": 2
+  },
+  {
+    "plu": "3254",
+    "name": "Just African Poundo Yam",
+    "price": 13.99,
+    "stock": 3
+  },
+  {
+    "plu": "3253",
+    "name": "Just African Plantain fufu",
+    "price": 12.99,
+    "stock": 0
+  },
+  {
+    "plu": "3252",
+    "name": "Just African Plantain Fufu",
+    "price": 4.99,
+    "stock": 2
+  },
+  {
+    "plu": "3251",
+    "name": "IWISA MAIZE MEAL",
+    "price": 18,
+    "stock": 4
+  },
+  {
+    "plu": "3250",
+    "name": "QUEENJAY CHIN-CHIN",
+    "price": 2.8,
+    "stock": 4
+  },
+  {
+    "plu": "3249",
+    "name": "HECH&MAX FOODS CRAYFISH",
+    "price": 8.5,
+    "stock": -1
+  },
+  {
+    "plu": "3248",
+    "name": "HECH&MAX FOODS CRAYFISH",
+    "price": 4.99,
+    "stock": 13
+  },
+  {
+    "plu": "3247",
+    "name": "MACKEREL FISH 4",
+    "price": 10.99,
+    "stock": 12
+  },
+  {
+    "plu": "3246",
+    "name": "MACKEREL FISH PACK OF 3",
+    "price": 7.99,
+    "stock": -2
+  },
+  {
+    "plu": "3245",
+    "name": "GOLDERN MORN 600G",
+    "price": 3.6,
+    "stock": 7
+  },
+  {
+    "plu": "3244",
+    "name": "FF BUNS MIX",
+    "price": 5.1,
+    "stock": 7
+  },
+  {
+    "plu": "3243",
+    "name": "Puff Puff Mix",
+    "price": 5.5,
+    "stock": 17
+  },
+  {
+    "plu": "3242",
+    "name": "SAXA SALT TABLE DRUM5010024111069",
+    "price": 2,
+    "stock": 10
+  },
+  {
+    "plu": "3241",
+    "name": "TOLY BOY EASY COOK",
+    "price": 16.99,
+    "stock": 1
+  },
+  {
+    "plu": "3240",
+    "name": "TOLLY BOY RICE",
+    "price": 8.99,
+    "stock": -1
+  },
+  {
+    "plu": "3239",
+    "name": "aani bay leaves",
+    "price": 1.2,
+    "stock": 1
+  },
+  {
+    "plu": "3238",
+    "name": "SARDINES",
+    "price": 1.6,
+    "stock": 73
+  },
+  {
+    "plu": "3237",
+    "name": "PEGASUS TABLE SALT 750G",
+    "price": 1.5,
+    "stock": 5
+  },
+  {
+    "plu": "3236",
+    "name": "SINGAPORE MILO 400G",
+    "price": 5.5,
+    "stock": -1
+  },
+  {
+    "plu": "3235",
+    "name": "semovita",
+    "price": 10.99,
+    "stock": -5
+  },
+  {
+    "plu": "3234",
+    "name": "GOLDEN SEMOVITA",
+    "price": 5.5,
+    "stock": -8
+  },
+  {
+    "plu": "3233",
+    "name": "WHOLE WHEAT",
+    "price": 4.6,
+    "stock": 1
+  },
+  {
+    "plu": "3232",
+    "name": "HONEYWELL SEMOLINA",
+    "price": 5.99,
+    "stock": 4
+  },
+  {
+    "plu": "3231",
+    "name": "OVALTINE",
+    "price": 9.4,
+    "stock": 1
+  },
+  {
+    "plu": "3230",
+    "name": "CHECKER CUSTERD VANNILA",
+    "price": 6.8,
+    "stock": 9
+  },
+  {
+    "plu": "3229",
+    "name": "Checkers Milk Custard",
+    "price": 10.5,
+    "stock": 1
+  },
+  {
+    "plu": "3228",
+    "name": "AYOOLA POUNDO",
+    "price": 3.45,
+    "stock": 7
+  },
+  {
+    "plu": "3227",
+    "name": "SMOKE TURKEY WINGS",
+    "price": 6.99,
+    "stock": 15
+  },
+  {
+    "plu": "3226",
+    "name": "FAYROUS",
+    "price": 1,
+    "stock": -107
+  },
+  {
+    "plu": "3225",
+    "name": "MAGGI STAR SMALLN",
+    "price": 1.2,
+    "stock": 108
+  },
+  {
+    "plu": "3224",
+    "name": "TOM TOM",
+    "price": 1.6,
+    "stock": -10
+  },
+  {
+    "plu": "3223",
+    "name": "PANGASIUS STEAKS",
+    "price": 6.5,
+    "stock": -10
+  },
+  {
+    "plu": "3222",
+    "name": "MIL PEALED COOKED PRAWN",
+    "price": 5.5,
+    "stock": 1
+  },
+  {
+    "plu": "3221",
+    "name": "Yellow Croaker steak",
+    "price": 6.8,
+    "stock": 3
+  },
+  {
+    "plu": "3220",
+    "name": "Tilapia steak fish",
+    "price": 6.5,
+    "stock": 9
+  },
+  {
+    "plu": "3219",
+    "name": "Goat bone Cube",
+    "price": 10.99,
+    "stock": -7
+  },
+  {
+    "plu": "3218",
+    "name": "Goat boneless meat",
+    "price": 12.99,
+    "stock": 11
+  },
+  {
+    "plu": "3217",
+    "name": "BEEF SHIN",
+    "price": 10.99,
+    "stock": 31
+  },
+  {
+    "plu": "3216",
+    "name": "TURKEY GIZZARD",
+    "price": 5.5,
+    "stock": 4
+  },
+  {
+    "plu": "3212",
+    "name": "ONIONS",
+    "price": 5.5,
+    "stock": 2
+  },
+  {
+    "plu": "3211",
+    "name": "EGGS",
+    "price": 6.99,
+    "stock": -30
+  },
+  {
+    "plu": "3210",
+    "name": "AS Stock fish Head -Cod",
+    "price": 6.99,
+    "stock": 9
+  },
+  {
+    "plu": "3209",
+    "name": "ONION CHICKEN NOODLES",
+    "price": 9.99,
+    "stock": -24
+  },
+  {
+    "plu": "3208",
+    "name": "GHANA NOODLE CHICKEN 10001",
+    "price": 10.5,
+    "stock": 7
+  },
+  {
+    "plu": "3207",
+    "name": "O.F BREAD",
+    "price": 2,
+    "stock": -186
+  },
+  {
+    "plu": "3206",
+    "name": "MALTA GUINNESS",
+    "price": 1,
+    "stock": -71
+  },
+  {
+    "plu": "3205",
+    "name": "Smoke Hen Wings",
+    "price": 3.5,
+    "stock": 8
+  },
+  {
+    "plu": "3203",
+    "name": "Beef Reed",
+    "price": 4.99,
+    "stock": -4
+  },
+  {
+    "plu": "3202",
+    "name": "Tilapia 2kg",
+    "price": 14.99,
+    "stock": 3
+  },
+  {
+    "plu": "3201",
+    "name": "Beef Honeycomb",
+    "price": 5.99,
+    "stock": -6
+  },
+  {
+    "plu": "3200",
+    "name": "Beef Mask",
+    "price": 5.5,
+    "stock": -5
+  },
+  {
+    "plu": "3199",
+    "name": "Beef Snout",
+    "price": 4.99,
+    "stock": 2
+  },
+  {
+    "plu": "3198",
+    "name": "BEEF TRIPE",
+    "price": 5.99,
+    "stock": 0
+  },
+  {
+    "plu": "3197",
+    "name": "BEEF FEET",
+    "price": 4.5,
+    "stock": 13
+  },
+  {
+    "plu": "3196",
+    "name": "Round About",
+    "price": 7.99,
+    "stock": 2
+  },
+  {
+    "plu": "3193",
+    "name": "CHICKEN DRUMSTICKS",
+    "price": 8.5,
+    "stock": -2
+  },
+  {
+    "plu": "3192",
+    "name": "OLU OLU PLANTAIN CHIPS SWEETV YELL...",
+    "price": 0.9,
+    "stock": -32
+  },
+  {
+    "plu": "3191",
+    "name": "OLU OLU PLANTAIN CHIPS GREEN",
+    "price": 0.9,
+    "stock": -13
+  },
+  {
+    "plu": "3189",
+    "name": "EASY COOK RICE 5KG",
+    "price": 7.99,
+    "stock": 3
+  },
+  {
+    "plu": "3188",
+    "name": "Hamkaze kulikuli chip Spicy and Cr...",
+    "price": 4.5,
+    "stock": -13
+  },
+  {
+    "plu": "3187",
+    "name": "ABUIJA SWEET BREAD SLICE",
+    "price": 2,
+    "stock": -106
+  },
+  {
+    "plu": "3186",
+    "name": "KTC PURE SUNFLOWER OIL",
+    "price": 2.5,
+    "stock": 2
+  },
+  {
+    "plu": "3185",
+    "name": "KTC VEG OIL",
+    "price": 2.3,
+    "stock": -2
+  },
+  {
+    "plu": "3184",
+    "name": "TS PALM OIL",
+    "price": 16,
+    "stock": 1
+  },
+  {
+    "plu": "3183",
+    "name": "Hamkaze Yellow Garri 3kg",
+    "price": 8.99,
+    "stock": 8
+  },
+  {
+    "plu": "3182",
+    "name": "Hamkaze ventures Ijebu Gari 1.5kg",
+    "price": 3.99,
+    "stock": -11
+  },
+  {
+    "plu": "3181",
+    "name": "Tropical Sun Milk Pounder",
+    "price": 4.99,
+    "stock": 36
+  },
+  {
+    "plu": "3180",
+    "name": "HENKO WHOLE HARD CHICKEN",
+    "price": 5.5,
+    "stock": 6
+  },
+  {
+    "plu": "3179",
+    "name": "HENKO WHOLE HARD CHICKEN",
+    "price": 4.99,
+    "stock": 5
+  },
+  {
+    "plu": "3178",
+    "name": "Chicken Wings",
+    "price": 4.99,
+    "stock": 6
+  },
+  {
+    "plu": "3177",
+    "name": "chicken gizzard",
+    "price": 4.99,
+    "stock": -11
+  },
+  {
+    "plu": "3176",
+    "name": "ground egusi 200g",
+    "price": 2.99,
+    "stock": 3
+  },
+  {
+    "plu": "3175",
+    "name": "ground egusi 400g",
+    "price": 5.79,
+    "stock": -1
+  },
+  {
+    "plu": "3174",
+    "name": "GEISHA MACKERAL TOMATO 425G",
+    "price": 2.5,
+    "stock": 15
+  },
+  {
+    "plu": "3173",
+    "name": "GEISHA MACKEREL 425G255G",
+    "price": 2.5,
+    "stock": 55
+  },
+  {
+    "plu": "3172",
+    "name": "TS Milk Powder",
+    "price": 8.99,
+    "stock": 16
+  },
+  {
+    "plu": "3171",
+    "name": "TROPICAL SUN SELLA BASMATI RICE 10...",
+    "price": 20.5,
+    "stock": -1
+  },
+  {
+    "plu": "3170",
+    "name": "TS GOLDEN SELLA BASMATI 5KG",
+    "price": 11.99,
+    "stock": -5
+  },
+  {
+    "plu": "3169",
+    "name": "mango leaf tee",
+    "price": 2.29,
+    "stock": 6
+  },
+  {
+    "plu": "3168",
+    "name": "CAMOMILE LEMONGRASS TEA",
+    "price": 2.29,
+    "stock": 5
+  },
+  {
+    "plu": "3167",
+    "name": "DALGETY LEMON AND GINGER",
+    "price": 2.29,
+    "stock": 1
+  },
+  {
+    "plu": "3166",
+    "name": "good night sleap tee",
+    "price": 2.99,
+    "stock": 3
+  },
+  {
+    "plu": "3165",
+    "name": "MORINGA",
+    "price": 2.99,
+    "stock": 1
+  },
+  {
+    "plu": "3164",
+    "name": "DALGETY HONEY AND GINGER",
+    "price": 2.99,
+    "stock": 0
+  },
+  {
+    "plu": "3163",
+    "name": "MORINGA",
+    "price": 2.99,
+    "stock": 6
+  },
+  {
+    "plu": "3162",
+    "name": "green tea",
+    "price": 2.99,
+    "stock": 1
+  },
+  {
+    "plu": "3161",
+    "name": "MORINGA",
+    "price": 2.99,
+    "stock": 3
+  },
+  {
+    "plu": "3160",
+    "name": "CINNAMON PEPPERMINT HERBAL TEA",
+    "price": 2.99,
+    "stock": 5
+  },
+  {
+    "plu": "3159",
+    "name": "PEPPERMINT",
+    "price": 2.99,
+    "stock": 5
+  },
+  {
+    "plu": "3158",
+    "name": "NESTLE CERELAC 1ST 1ST CEREAL 1KG",
+    "price": 8.99,
+    "stock": 7
+  },
+  {
+    "plu": "3157",
+    "name": "NKULENUS PALM SOUP BASE",
+    "price": 1.99,
+    "stock": 23
+  },
+  {
+    "plu": "3156",
+    "name": "GHANA BEST PALM FRUIT 400G",
+    "price": 1.99,
+    "stock": -22
+  },
+  {
+    "plu": "3155",
+    "name": "AF BANGA SOUP",
+    "price": 4.5,
+    "stock": 0
+  },
+  {
+    "plu": "3154",
+    "name": "JUMBO CHICKEN STOCK POWDER 1KG",
+    "price": 4.99,
+    "stock": 19
+  },
+  {
+    "plu": "3153",
+    "name": "MILO",
+    "price": 6.5,
+    "stock": 5
+  },
+  {
+    "plu": "3152",
+    "name": "OVALTINE ORIGINAL ADD MILK",
+    "price": 3.8,
+    "stock": 2
+  },
+  {
+    "plu": "3151",
+    "name": "CORNED BEEF",
+    "price": 4.2,
+    "stock": -1
+  },
+  {
+    "plu": "3150",
+    "name": "White Ogi",
+    "price": 3.5,
+    "stock": 4
+  },
+  {
+    "plu": "3149",
+    "name": "OGI YELL MAIZE POWDER",
+    "price": 3.5,
+    "stock": -2
+  },
+  {
+    "plu": "3148",
+    "name": "TOMO PLUM",
+    "price": 0.99,
+    "stock": 2
+  },
+  {
+    "plu": "3147",
+    "name": "PEAK EVAPORATED MILK",
+    "price": 1.99,
+    "stock": -30
+  },
+  {
+    "plu": "3145",
+    "name": "TITUS SARDINE IN VEGI OIL",
+    "price": 1.99,
+    "stock": 46
+  },
+  {
+    "plu": "3144",
+    "name": "ABONIKI BALM",
+    "price": 1.2,
+    "stock": 15
+  },
+  {
+    "plu": "3143",
+    "name": "NIDO MILK POWDER",
+    "price": 11,
+    "stock": 6
+  },
+  {
+    "plu": "3142",
+    "name": "NIDO 1800G",
+    "price": 22.2,
+    "stock": 3
+  },
+  {
+    "plu": "3141",
+    "name": "NESTLE NIDO",
+    "price": 5.5,
+    "stock": 7
+  },
+  {
+    "plu": "3140",
+    "name": "kuli kuli 100g",
+    "price": 1.99,
+    "stock": 11
+  },
+  {
+    "plu": "3139",
+    "name": "OAT POUNDO 4kg",
+    "price": 13.99,
+    "stock": 3
+  },
+  {
+    "plu": "3138",
+    "name": "OAT POUNDO 1.5kg",
+    "price": 5.99,
+    "stock": 21
+  },
+  {
+    "plu": "3137",
+    "name": "POUNDO YAN",
+    "price": 14.99,
+    "stock": -4
+  },
+  {
+    "plu": "3136",
+    "name": "POUNDO IYAN",
+    "price": 5.99,
+    "stock": -11
+  },
+  {
+    "plu": "3135",
+    "name": "ijebu garri 4kg",
+    "price": 10.99,
+    "stock": 7
+  },
+  {
+    "plu": "3134",
+    "name": "G GARI",
+    "price": 3.99,
+    "stock": 2
+  },
+  {
+    "plu": "3133",
+    "name": "IJEBU GARI 1.5kg",
+    "price": 4.5,
+    "stock": 8
+  },
+  {
+    "plu": "3132",
+    "name": "ghana garri",
+    "price": 9.99,
+    "stock": -1
+  },
+  {
+    "plu": "3131",
+    "name": "Y GARI",
+    "price": 4.5,
+    "stock": 0
+  },
+  {
+    "plu": "3130",
+    "name": "YELLOW GARI 4kg",
+    "price": 10.99,
+    "stock": 5
+  },
+  {
+    "plu": "3129",
+    "name": "brown beans 1.5kg",
+    "price": 7,
+    "stock": 1
+  },
+  {
+    "plu": "3127",
+    "name": "ofada rice",
+    "price": 11.99,
+    "stock": 11
+  },
+  {
+    "plu": "3125",
+    "name": "fayrous box",
+    "price": 16.99,
+    "stock": 16
+  },
+  {
+    "plu": "3124",
+    "name": "BANGA PALM OIL 4LTR",
+    "price": 15.55,
+    "stock": 5
+  },
+  {
+    "plu": "3123",
+    "name": "BANGA",
+    "price": 8.99,
+    "stock": 9
+  },
+  {
+    "plu": "3122",
+    "name": "MR CHEF JOLLOF RICE SEASONING",
+    "price": 1.99,
+    "stock": -5
+  },
+  {
+    "plu": "3121",
+    "name": "Spicity Stew Jollof",
+    "price": 1.99,
+    "stock": -26
+  },
+  {
+    "plu": "3120",
+    "name": "spicity Fried",
+    "price": 1.99,
+    "stock": -2
+  },
+  {
+    "plu": "3119",
+    "name": "Assorted Meats",
+    "price": 6.99,
+    "stock": -39
+  },
+  {
+    "plu": "3118",
+    "name": "OLU-OLU PLANTAIN CHIPS SPICY YELOW...",
+    "price": 0.9,
+    "stock": 345
+  },
+  {
+    "plu": "3117",
+    "name": "JUMBO AROMA SEASONING",
+    "price": 4.99,
+    "stock": 5
+  },
+  {
+    "plu": "3116",
+    "name": "Chicken Flavour noodles",
+    "price": 8.5,
+    "stock": 28
+  },
+  {
+    "plu": "3115",
+    "name": "CAT FISH",
+    "price": 15.99,
+    "stock": 0
+  },
+  {
+    "plu": "3114",
+    "name": "MR CHEF FRIED RICE SEASONING",
+    "price": 1.5,
+    "stock": 21
+  },
+  {
+    "plu": "3113",
+    "name": "LADY B CUSTARD POWDER",
+    "price": 6,
+    "stock": 0
+  },
+  {
+    "plu": "3112",
+    "name": "Lady B Custard",
+    "price": 1.5,
+    "stock": 19
+  },
+  {
+    "plu": "3109",
+    "name": "de rica",
+    "price": 1.7,
+    "stock": -24
+  },
+  {
+    "plu": "3108",
+    "name": "DE RICA 70G",
+    "price": 0.8,
+    "stock": 23
+  },
+  {
+    "plu": "3107",
+    "name": "DE RICA",
+    "price": 2.1,
+    "stock": 32
+  },
+  {
+    "plu": "3106",
+    "name": "DE RICA 850g",
+    "price": 4.2,
+    "stock": 5
+  },
+  {
+    "plu": "3105",
+    "name": "BOURN VITA 500G",
+    "price": 5.5,
+    "stock": 17
+  },
+  {
+    "plu": "3103",
+    "name": "MILO REFILL 800g",
+    "price": 10.99,
+    "stock": 14
+  },
+  {
+    "plu": "3102",
+    "name": "NESTLE CERELAC 1KG H&W",
+    "price": 8.9,
+    "stock": 13
+  },
+  {
+    "plu": "3100",
+    "name": "PEAK POWDER 900G",
+    "price": 10.5,
+    "stock": 9
+  },
+  {
+    "plu": "3099",
+    "name": "PEAK MILK POWDER 400G",
+    "price": 5.3,
+    "stock": 31
+  },
+  {
+    "plu": "3098",
+    "name": "AYOOLA 1.8KG",
+    "price": 6.8,
+    "stock": -3
+  },
+  {
+    "plu": "3097",
+    "name": "OLAOLA 2.267KG",
+    "price": 19.99,
+    "stock": 10
+  },
+  {
+    "plu": "3096",
+    "name": "village pride easy cook 10kg",
+    "price": 11.99,
+    "stock": 4
+  },
+  {
+    "plu": "3095",
+    "name": "VILLAGE EASY COOK 5KG",
+    "price": 6.49,
+    "stock": 11
+  },
+  {
+    "plu": "3094",
+    "name": "EASY COOK RICE 1KG",
+    "price": 1.49,
+    "stock": 3
+  },
+  {
+    "plu": "3093",
+    "name": "YELLOW GARI",
+    "price": 4.09,
+    "stock": -3
+  },
+  {
+    "plu": "3092",
+    "name": "GARI",
+    "price": 10.38,
+    "stock": 0
+  },
+  {
+    "plu": "3091",
+    "name": "TROPICAL SUN USA EASY COOK RICE 10...",
+    "price": 19.99,
+    "stock": 5
+  },
+  {
+    "plu": "3090",
+    "name": "TS USA EASY COOK 2KG",
+    "price": 3.99,
+    "stock": 0
+  },
+  {
+    "plu": "3089",
+    "name": "EASY COOK",
+    "price": 1,
+    "stock": 13
+  },
+  {
+    "plu": "3088",
+    "name": "ts chips",
+    "price": 4.5,
+    "stock": -8
+  },
+  {
+    "plu": "3087",
+    "name": "TS PLANTAIN CHIPS LIGHTLY SALTED",
+    "price": 4.5,
+    "stock": 5
+  },
+  {
+    "plu": "3086",
+    "name": "PALM OIL",
+    "price": 4.5,
+    "stock": 17
+  },
+  {
+    "plu": "3085",
+    "name": "TS LAMB SEASONING 500G",
+    "price": 5.33,
+    "stock": 1
+  },
+  {
+    "plu": "3084",
+    "name": "TSUN JAMAICAN CURRY POWER",
+    "price": 5.85,
+    "stock": 1
+  },
+  {
+    "plu": "3083",
+    "name": "TS IJEBU GARI 15",
+    "price": 4.5,
+    "stock": 0
+  },
+  {
+    "plu": "3082",
+    "name": "TS IJEBU Gari",
+    "price": 10.99,
+    "stock": 1
+  },
+  {
+    "plu": "3081",
+    "name": "T S GARLIC POWDER 550G",
+    "price": 6.6,
+    "stock": 1
+  },
+  {
+    "plu": "3080",
+    "name": "GARI",
+    "price": 9.99,
+    "stock": 1
+  },
+  {
+    "plu": "3079",
+    "name": "TS GARI",
+    "price": 3.39,
+    "stock": 3
+  },
+  {
+    "plu": "3078",
+    "name": "T S FISH SEASONING 700ge",
+    "price": 4.33,
+    "stock": 6
+  },
+  {
+    "plu": "3077",
+    "name": "TS EVERYDAY SEASONING 100G",
+    "price": 1.5,
+    "stock": 16
+  },
+  {
+    "plu": "3076",
+    "name": "TS DRIED THYME 250G",
+    "price": 4.5,
+    "stock": 1
+  },
+  {
+    "plu": "3075",
+    "name": "TS CURRY GOAT SEASONING 500G",
+    "price": 5.99,
+    "stock": 3
+  },
+  {
+    "plu": "3074",
+    "name": "TS CURRY GOAT SEASONING 100G",
+    "price": 1.59,
+    "stock": 9
+  },
+  {
+    "plu": "3073",
+    "name": "PEANUT",
+    "price": 0.99,
+    "stock": 38
+  },
+  {
+    "plu": "3072",
+    "name": "TS COCK FLAVOURED SEASONING 100G",
+    "price": 1.45,
+    "stock": 9
+  },
+  {
+    "plu": "3071",
+    "name": "TS COARSE BLACK PEPPER",
+    "price": 1.99,
+    "stock": 8
+  },
+  {
+    "plu": "3070",
+    "name": "TS Cinnamon Sugar",
+    "price": 1.89,
+    "stock": 2
+  },
+  {
+    "plu": "3069",
+    "name": "TS CINNAMON STICKS 30G",
+    "price": 1.99,
+    "stock": 8
+  },
+  {
+    "plu": "3068",
+    "name": "CHOW MEIN SEASONING 100G",
+    "price": 1.59,
+    "stock": 11
+  },
+  {
+    "plu": "3067",
+    "name": "Chilli Lemon Seasoning",
+    "price": 1.4,
+    "stock": 10
+  },
+  {
+    "plu": "3066",
+    "name": "TS CHILLI POWDER",
+    "price": 1.5,
+    "stock": 8
+  },
+  {
+    "plu": "3065",
+    "name": "TROPICAL SUN CHICKEN SEASONING 100G",
+    "price": 1.39,
+    "stock": 2
+  },
+  {
+    "plu": "3064",
+    "name": "TS CHICKEN SEASONING 600G",
+    "price": 4.69,
+    "stock": 1
+  },
+  {
+    "plu": "3063",
+    "name": "TS CASSAVA FLR 3KG",
+    "price": 7.99,
+    "stock": 0
+  },
+  {
+    "plu": "3062",
+    "name": "TS MILD CURRY POWDER",
+    "price": 4.5,
+    "stock": -5
+  },
+  {
+    "plu": "3061",
+    "name": "AROMATIC ALL PURPOSE SEASONING",
+    "price": 1.6,
+    "stock": 3
+  },
+  {
+    "plu": "3060",
+    "name": "T S SMOKED BBQ SEASONING 600G",
+    "price": 5.3,
+    "stock": 3
+  },
+  {
+    "plu": "3059",
+    "name": "TILDA ECOOK LGRAIN RICE",
+    "price": 2.1,
+    "stock": 0
+  },
+  {
+    "plu": "3058",
+    "name": "TILDA ECOOK LGRAIN RICE",
+    "price": 1,
+    "stock": 6
+  },
+  {
+    "plu": "3057",
+    "name": "TILDA RICE",
+    "price": 3.99,
+    "stock": 7
+  },
+  {
+    "plu": "3056",
+    "name": "ONGA CLASSIC",
+    "price": 1.99,
+    "stock": 14
+  },
+  {
+    "plu": "3055",
+    "name": "magi star BIG",
+    "price": 1.9,
+    "stock": 5
+  },
+  {
+    "plu": "3054",
+    "name": "LION DRIED THYME",
+    "price": 0.7,
+    "stock": 128
+  },
+  {
+    "plu": "3053",
+    "name": "LION CURRY POWDER",
+    "price": 0.7,
+    "stock": 87
+  },
+  {
+    "plu": "3052",
+    "name": "KNOW AROMAT SEASONING",
+    "price": 1.85,
+    "stock": 0
+  },
+  {
+    "plu": "3051",
+    "name": "super maize meal",
+    "price": 3.5,
+    "stock": 0
+  },
+  {
+    "plu": "3050",
+    "name": "COCKTAIL PEANUTS",
+    "price": 3.5,
+    "stock": 9
+  },
+  {
+    "plu": "3049",
+    "name": "ELEX PEANUTS",
+    "price": 3.5,
+    "stock": 0
+  },
+  {
+    "plu": "3048",
+    "name": "dried thyme",
+    "price": 1,
+    "stock": 86
+  },
+  {
+    "plu": "3047",
+    "name": "DUCROS CURRY POWDER 25G",
+    "price": 0.7,
+    "stock": -16
+  },
+  {
+    "plu": "3046",
+    "name": "AS WHOLE OGBONO",
+    "price": 2.3,
+    "stock": 17
+  },
+  {
+    "plu": "3045",
+    "name": "DRIED IRU 100G",
+    "price": 1.99,
+    "stock": 14
+  },
+  {
+    "plu": "3044",
+    "name": "AS WHOLE CRAY FISH",
+    "price": 1.99,
+    "stock": 14
+  },
+  {
+    "plu": "3043",
+    "name": "Utazi Leafs",
+    "price": 1.39,
+    "stock": 14
+  },
+  {
+    "plu": "3042",
+    "name": "AS PEPPER SOUP MIX",
+    "price": 1.99,
+    "stock": 11
+  },
+  {
+    "plu": "3041",
+    "name": "AF DRIED OKAZI LEAVES",
+    "price": 1.39,
+    "stock": 0
+  },
+  {
+    "plu": "3040",
+    "name": "GROUND NUT 200G",
+    "price": 2.69,
+    "stock": 0
+  },
+  {
+    "plu": "3039",
+    "name": "AF GROUND OGBONO",
+    "price": 1.97,
+    "stock": -1
+  },
+  {
+    "plu": "3038",
+    "name": "AFRICAN SUN GROUND HOT PEPPER",
+    "price": 1.75,
+    "stock": 1
+  },
+  {
+    "plu": "3037",
+    "name": "AFRICAN SUN GROUND CRAYFISH",
+    "price": 2.3,
+    "stock": 1
+  },
+  {
+    "plu": "3036",
+    "name": "Dried Efirin Scent Leaf",
+    "price": 1.7,
+    "stock": 8
+  },
+  {
+    "plu": "3035",
+    "name": "SMOKED CATFISH FILLET",
+    "price": 3.49,
+    "stock": -1
+  },
+  {
+    "plu": "3034",
+    "name": "AFRICA FINEST DRIED ANCHOVIES 80G",
+    "price": 1.9,
+    "stock": 0
+  },
+  {
+    "plu": "3033",
+    "name": "AS CRUSHED CHILLI 100G",
+    "price": 1.75,
+    "stock": 0
+  },
+  {
+    "plu": "3032",
+    "name": "BONGA FILLET ( SHAWA)",
+    "price": 3.09,
+    "stock": -90
+  },
+  {
+    "plu": "3031",
+    "name": "AFRICA FINEST WHOLE SMOKED PRAWN",
+    "price": 2.79,
+    "stock": 0
+  },
+  {
+    "plu": "3030",
+    "name": "AF GROUND OGBONO 80G",
+    "price": 2.15,
+    "stock": 7
+  },
+  {
+    "plu": "3029",
+    "name": "WHOLE EGUSI",
+    "price": 2.3,
+    "stock": 26
+  },
+  {
+    "plu": "3028",
+    "name": "WHOLE CRAYFISH",
+    "price": 3.29,
+    "stock": 11
+  },
+  {
+    "plu": "3027",
+    "name": "AF UZIZA LEAVES",
+    "price": 1.65,
+    "stock": 17
+  },
+  {
+    "plu": "3026",
+    "name": "PEPER SOUP MIX",
+    "price": 1.69,
+    "stock": 7
+  },
+  {
+    "plu": "3025",
+    "name": "AF STOCK FISH TUSK",
+    "price": 3.99,
+    "stock": 11
+  },
+  {
+    "plu": "3024",
+    "name": "AF STOCK FISH FILLET",
+    "price": 3.99,
+    "stock": 6
+  },
+  {
+    "plu": "3023",
+    "name": "AF STOCK FISH COD",
+    "price": 3.99,
+    "stock": 16
+  },
+  {
+    "plu": "3022",
+    "name": "AF GROUND EGUSI 100G",
+    "price": 1.99,
+    "stock": 4
+  },
+  {
+    "plu": "3021",
+    "name": "A F PURE PALM OIL 2LTR",
+    "price": 8.99,
+    "stock": 2
+  },
+  {
+    "plu": "3020",
+    "name": "AF PURE PALM OIL 1L",
+    "price": 4.5,
+    "stock": -1
+  },
+  {
+    "plu": "3019",
+    "name": "AF PALM OIL",
+    "price": 2.29,
+    "stock": -2
+  },
+  {
+    "plu": "3018",
+    "name": "TS PALM OIL",
+    "price": 2.5,
+    "stock": 37
+  },
+  {
+    "plu": "3017",
+    "name": "AF GROUND HOT PEPPER",
+    "price": 1.99,
+    "stock": 9
+  },
+  {
+    "plu": "3016",
+    "name": "AF G PRAWN",
+    "price": 2.7,
+    "stock": 5
+  },
+  {
+    "plu": "3015",
+    "name": "AF GROUND OGBONO",
+    "price": 1.97,
+    "stock": 1
+  },
+  {
+    "plu": "3014",
+    "name": "WHOLEHOTPEPPER",
+    "price": 1.75,
+    "stock": 13
+  },
+  {
+    "plu": "3013",
+    "name": "SMOKED TILAPIA FILLET",
+    "price": 3.49,
+    "stock": 4
+  },
+  {
+    "plu": "3012",
+    "name": "SMOKED CAT FISH FILLET",
+    "price": 3.49,
+    "stock": 10
+  },
+  {
+    "plu": "3011",
+    "name": "AFRICAN BITTER LEAVES 25G",
+    "price": 1.5,
+    "stock": 1
+  },
+  {
+    "plu": "3010",
+    "name": "TSUN COCONUT PEANUT5029788167441",
+    "price": 2.5,
+    "stock": 37
+  },
+  {
+    "plu": "3009",
+    "name": "AF CHIN CHIN 500G",
+    "price": 3.99,
+    "stock": -8
+  },
+  {
+    "plu": "3008",
+    "name": "TROPICAL SUN PENCOCO 330GMS",
+    "price": 3.3,
+    "stock": -10
+  },
+  {
+    "plu": "3007",
+    "name": "AF CRUNCHY ROASTED PEANUTS 150G",
+    "price": 1.99,
+    "stock": 7
+  },
+  {
+    "plu": "3006",
+    "name": "SET FOR LIFE",
+    "price": 1.5,
+    "stock": 0
+  },
+  {
+    "plu": "3005",
+    "name": "EURO MILLINS HOTPICKS",
+    "price": 1.5,
+    "stock": 0
+  },
+  {
+    "plu": "3004",
+    "name": "THUNDERBALL",
+    "price": 1,
+    "stock": 0
+  },
+  {
+    "plu": "3003",
+    "name": "NATIONAL LOTTO",
+    "price": 2,
+    "stock": 0
+  },
+  {
+    "plu": "3002",
+    "name": "LOTTO HOTPICKS",
+    "price": 1,
+    "stock": 0
+  },
+  {
+    "plu": "3001",
+    "name": "EUROMILLION",
+    "price": 2.5,
+    "stock": 0
+  },
+  {
+    "plu": "54",
+    "name": "AGBALUMO CHERY",
+    "price": 10.5,
+    "stock": -20668
+  },
+  {
+    "plu": "53",
+    "name": "scot red potatoes",
+    "price": 1.5,
+    "stock": 0
+  },
+  {
+    "plu": "52",
+    "name": "PUNA YAM",
+    "price": 3,
+    "stock": -479955
+  },
+  {
+    "plu": "51",
+    "name": "HENKO LEG HCF",
+    "price": 5,
+    "stock": -37882
+  },
+  {
+    "plu": "50",
+    "name": "Hot Peppers ( Dutch)",
+    "price": 12.99,
+    "stock": -120430
+  },
+  {
+    "plu": "49",
+    "name": "Ripped Plantain",
+    "price": 3,
+    "stock": -935363
+  },
+  {
+    "plu": "48",
+    "name": "Sweet Potato",
+    "price": 6.99,
+    "stock": -139155
+  },
+  {
+    "plu": "47",
+    "name": "Tomatoes",
+    "price": 3,
+    "stock": -160311
+  },
+  {
+    "plu": "46",
+    "name": "Red Long Peppers",
+    "price": 4.99,
+    "stock": -70602
+  },
+  {
+    "plu": "45",
+    "name": "Bell Red Peppers",
+    "price": 3.99,
+    "stock": -81367
+  },
+  {
+    "plu": "44",
+    "name": "OKRA",
+    "price": 8.99,
+    "stock": -122649
+  },
+  {
+    "plu": "41",
+    "name": "Ginger (Uganda",
+    "price": 5.5,
+    "stock": -20940
+  },
+  {
+    "plu": "40",
+    "name": "Green Peppers (Bawa)",
+    "price": 5.5,
+    "stock": -11720
+  },
+  {
+    "plu": "39",
+    "name": "Green Plantain",
+    "price": 2.5,
+    "stock": -134742
+  },
+  {
+    "plu": "38",
+    "name": "ONIONS PER KG",
+    "price": 2.5,
+    "stock": -56391
+  },
+  {
+    "plu": "37",
+    "name": "Chilli Small Red Pepper Tatashe",
+    "price": 6.99,
+    "stock": -14287
+  },
+  {
+    "plu": "36",
+    "name": "Garlic",
+    "price": 5.5,
+    "stock": -4659
+  },
+  {
+    "plu": "35",
+    "name": "cocoyam",
+    "price": 6.5,
+    "stock": -17818
+  },
+  {
+    "plu": "34",
+    "name": "BREEDER LEG",
+    "price": 4.8,
+    "stock": -1552
+  },
+  {
+    "plu": "33",
+    "name": "LIVER",
+    "price": 4,
+    "stock": -6465
+  },
+  {
+    "plu": "32",
+    "name": "waterleaf vegetable",
+    "price": 10.99,
+    "stock": -51577
+  },
+  {
+    "plu": "31",
+    "name": "UBE PEAR",
+    "price": 14.5,
+    "stock": -6754
+  },
+  {
+    "plu": "29",
+    "name": "Hake Fish",
+    "price": 7.99,
+    "stock": -16980
+  },
+  {
+    "plu": "16",
+    "name": "Yellow Croaker Fish",
+    "price": 7.5,
+    "stock": -1097
+  }
+]

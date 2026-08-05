@@ -3,11 +3,14 @@ import Link from "next/link";
 import Image from "next/image";
 import { prisma } from "@/lib/prisma";
 import { blurDataUrl, categoryImageUrl } from "@/lib/images";
+import { pageOpenGraph } from "@/lib/seo";
+import { STORE } from "@/lib/store";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageOpenGraph({
   title: "Categories",
-  description: "Browse grocery categories at Thilda Supermarket.",
-};
+  description: `Browse grocery categories at ${STORE.name} — rice, swallow flours, oils, spices, frozen fish, drinks and more.`,
+  path: "/categories",
+});
 
 export const dynamic = "force-dynamic";
 

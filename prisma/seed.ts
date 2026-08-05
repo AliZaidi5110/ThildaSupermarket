@@ -8,6 +8,7 @@ import {
   slugifyName,
 } from "../src/lib/store";
 import { productFullUrl } from "../src/lib/images";
+import { enrichProductDescription } from "../src/lib/seo";
 
 const prisma = new PrismaClient();
 
@@ -66,7 +67,12 @@ async function main() {
       category,
       weight: item.weight,
       stock,
-      description: `${item.name}${item.weight ? ` (${item.weight})` : ""} — available at Thilda Supermarket, Aberdeen.`,
+      description: enrichProductDescription({
+        name: item.name,
+        category,
+        weight: item.weight,
+        price: item.price,
+      }),
       imageUrl: productFullUrl(category),
     };
   });

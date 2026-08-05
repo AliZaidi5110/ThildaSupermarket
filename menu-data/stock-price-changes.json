@@ -1,0 +1,3313 @@
+[
+  {
+    "barcode": "60143355566",
+    "name": "MAMA FINEST GARI",
+    "oldPrice": 4.99,
+    "newPrice": 3.99,
+    "weight": null
+  },
+  {
+    "barcode": "6154000011130",
+    "name": "knorr",
+    "oldPrice": 2.5,
+    "newPrice": 3.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788202777",
+    "name": "PEELED BEANS",
+    "oldPrice": 12.5,
+    "newPrice": 5.5,
+    "weight": null
+  },
+  {
+    "barcode": "32943294",
+    "name": "Khadus Cashew Nut",
+    "oldPrice": 6.2,
+    "newPrice": 7.5,
+    "weight": null
+  },
+  {
+    "barcode": "34343434",
+    "name": "smoke dry catfish",
+    "oldPrice": 15,
+    "newPrice": 13.5,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "35023502",
+    "name": "10kg garri ORI BIG",
+    "oldPrice": 12.99,
+    "newPrice": 12.99,
+    "weight": null
+  },
+  {
+    "barcode": "742776397037",
+    "name": "G EGUSI",
+    "oldPrice": 2.3,
+    "newPrice": 2.3,
+    "weight": null
+  },
+  {
+    "barcode": "768173955939",
+    "name": "IK PEPPER SOUP SPICE",
+    "oldPrice": 2.99,
+    "newPrice": 2.99,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "34993499",
+    "name": "CLOSE UP",
+    "oldPrice": 2.99,
+    "newPrice": 2.99,
+    "weight": null
+  },
+  {
+    "barcode": "8410300364511",
+    "name": "GINO TOMATO PASTE 800G",
+    "oldPrice": 4,
+    "newPrice": 4.2,
+    "weight": null
+  },
+  {
+    "barcode": "5025866000181",
+    "name": "MALTINA CAN",
+    "oldPrice": 1,
+    "newPrice": 1,
+    "weight": null
+  },
+  {
+    "barcode": "2000000000268",
+    "name": "HALF TOMATO",
+    "oldPrice": 8,
+    "newPrice": 8,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "2000000000572",
+    "name": "TURKEY WINGS",
+    "oldPrice": 5.99,
+    "newPrice": 5.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "349134591",
+    "name": "RELAXER",
+    "oldPrice": 8.5,
+    "newPrice": 8.5,
+    "weight": null
+  },
+  {
+    "barcode": "6033000681515",
+    "name": "GOLDEN MORN",
+    "oldPrice": 5.5,
+    "newPrice": 5.5,
+    "weight": null
+  },
+  {
+    "barcode": "5060626030008",
+    "name": "CASERA APPLE",
+    "oldPrice": 1.65,
+    "newPrice": 1.65,
+    "weight": null
+  },
+  {
+    "barcode": "768173955915",
+    "name": "Suya spice angels",
+    "oldPrice": 1.99,
+    "newPrice": 1.99,
+    "weight": null
+  },
+  {
+    "barcode": "2000000000244",
+    "name": "bitter kola",
+    "oldPrice": 1,
+    "newPrice": 1,
+    "weight": "1kg"
+  },
+  {
+    "barcode": "2000000000237",
+    "name": "corn per one",
+    "oldPrice": 1,
+    "newPrice": 1,
+    "weight": "1kg"
+  },
+  {
+    "barcode": "5029788157381",
+    "name": "CASSAVA DOUGH",
+    "oldPrice": 4.99,
+    "newPrice": 4.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788164211",
+    "name": "BASMATI RICE",
+    "oldPrice": 4.99,
+    "newPrice": 4.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788157404",
+    "name": "CORN DOUGH",
+    "oldPrice": 4.99,
+    "newPrice": 4.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788160480",
+    "name": "CORN DOUGH",
+    "oldPrice": 2.99,
+    "newPrice": 2.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788168950",
+    "name": "ZOMI PALM OIL",
+    "oldPrice": 2.5,
+    "newPrice": 2.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788179086",
+    "name": "STOCKFISH TRIMMING",
+    "oldPrice": 6.99,
+    "newPrice": 6.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "5029788209653",
+    "name": "ZOBO",
+    "oldPrice": 0.99,
+    "newPrice": 0.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788168936",
+    "name": "ZOMI PALM OIL",
+    "oldPrice": 4.5,
+    "newPrice": 4.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788170281",
+    "name": "DRY UGWU",
+    "oldPrice": 1.5,
+    "newPrice": 1.5,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "5029788169643",
+    "name": "GROUND CRAYFISH",
+    "oldPrice": 2.99,
+    "newPrice": 2.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788169766",
+    "name": "GROUND OKRA",
+    "oldPrice": 1.99,
+    "newPrice": 1.99,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "5029788169742",
+    "name": "GROUND EGUSI",
+    "oldPrice": 5.99,
+    "newPrice": 5.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788210727",
+    "name": "GROUND CRAYFISH",
+    "oldPrice": 7.99,
+    "newPrice": 7.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788169667",
+    "name": "GROUND CRAYFISH",
+    "oldPrice": 1.99,
+    "newPrice": 1.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788210703",
+    "name": "GROUND CRAYFISH",
+    "oldPrice": 4.5,
+    "newPrice": 4.5,
+    "weight": null
+  },
+  {
+    "barcode": "8851028000945",
+    "name": "VAMINO SOYMILK 300ML",
+    "oldPrice": 1.3,
+    "newPrice": 1.5,
+    "weight": null
+  },
+  {
+    "barcode": "64666466",
+    "name": "hamkaze Ventures ijebu garri 3kg",
+    "oldPrice": 7.5,
+    "newPrice": 8.5,
+    "weight": null
+  },
+  {
+    "barcode": "5449000064110",
+    "name": "SCHWEPPES BITTYER LEMON",
+    "oldPrice": 1.16,
+    "newPrice": 1.16,
+    "weight": null
+  },
+  {
+    "barcode": "34643464",
+    "name": "ONION CHICKEN NOODLES half",
+    "oldPrice": 5,
+    "newPrice": 5,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "6156000022543",
+    "name": "HONEYWELL SEMOLINA",
+    "oldPrice": 9.99,
+    "newPrice": 9.99,
+    "weight": null
+  },
+  {
+    "barcode": "34623462",
+    "name": "OSOMBEST BROWN BEANS",
+    "oldPrice": 15.5,
+    "newPrice": 15.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788169421",
+    "name": "ACHI",
+    "oldPrice": 1.99,
+    "newPrice": 1.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788174227",
+    "name": "TS SUNFLOWER OIL",
+    "oldPrice": 3.6,
+    "newPrice": 3.6,
+    "weight": null
+  },
+  {
+    "barcode": "5029788180303",
+    "name": "TS SQUEEZY HONEY",
+    "oldPrice": 3.6,
+    "newPrice": 3.6,
+    "weight": null
+  },
+  {
+    "barcode": "5029788171462",
+    "name": "TS HONEY",
+    "oldPrice": 3.99,
+    "newPrice": 3.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788165126",
+    "name": "TS PREMIUM COCONUT MILK",
+    "oldPrice": 0.99,
+    "newPrice": 0.99,
+    "weight": null
+  },
+  {
+    "barcode": "5010115913336",
+    "name": "TL SUGAR",
+    "oldPrice": 0.99,
+    "newPrice": 0.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788181034",
+    "name": "RS TOMATO PUREE",
+    "oldPrice": 1.4,
+    "newPrice": 1.4,
+    "weight": null
+  },
+  {
+    "barcode": "718117784699",
+    "name": "GRANDIOS Y PAP",
+    "oldPrice": 3.3,
+    "newPrice": 3.99,
+    "weight": null
+  },
+  {
+    "barcode": "6006506000951",
+    "name": "OLU OLU PALM OIL",
+    "oldPrice": 16.99,
+    "newPrice": 16.99,
+    "weight": null
+  },
+  {
+    "barcode": "6033000681478",
+    "name": "GOLDEN MORN",
+    "oldPrice": 3.6,
+    "newPrice": 3.6,
+    "weight": null
+  },
+  {
+    "barcode": "5029788195482",
+    "name": "BEVELINI PASTA",
+    "oldPrice": 1.5,
+    "newPrice": 1.5,
+    "weight": null
+  },
+  {
+    "barcode": "5010225002111",
+    "name": "PEACOCK",
+    "oldPrice": 10.5,
+    "newPrice": 10.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788174241",
+    "name": "TS VEGETABLE OIL",
+    "oldPrice": 3.5,
+    "newPrice": 3.5,
+    "weight": null
+  },
+  {
+    "barcode": "6006506000869",
+    "name": "PALM OIL",
+    "oldPrice": 9,
+    "newPrice": 9,
+    "weight": null
+  },
+  {
+    "barcode": "718117784705",
+    "name": "GRANDIOS PAP",
+    "oldPrice": 3.3,
+    "newPrice": 3.99,
+    "weight": null
+  },
+  {
+    "barcode": "34413441",
+    "name": "BLACKEYED BEANS 3KG UNBRAND",
+    "oldPrice": 6.99,
+    "newPrice": 8.5,
+    "weight": null
+  },
+  {
+    "barcode": "34403440",
+    "name": "BLACKEYED BEANS 1.5KG UNBRAND",
+    "oldPrice": 3.99,
+    "newPrice": 4.99,
+    "weight": null
+  },
+  {
+    "barcode": "8804155502042",
+    "name": "KITCHEN GLORY",
+    "oldPrice": 1.99,
+    "newPrice": 1.99,
+    "weight": null
+  },
+  {
+    "barcode": "6901377976896",
+    "name": "TASTY CHICKEN FLAVOR",
+    "oldPrice": 3.99,
+    "newPrice": 3.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "6034000482492",
+    "name": "BLUEBAND SPREAD",
+    "oldPrice": 3.5,
+    "newPrice": 3.5,
+    "weight": null
+  },
+  {
+    "barcode": "34363436",
+    "name": "tasty palm oil 2ltre",
+    "oldPrice": 8.5,
+    "newPrice": 8.99,
+    "weight": null
+  },
+  {
+    "barcode": "34353435",
+    "name": "tasty palm oil 1ltre",
+    "oldPrice": 4.5,
+    "newPrice": 4.5,
+    "weight": null
+  },
+  {
+    "barcode": "34333433",
+    "name": "cerelac box",
+    "oldPrice": 101.99,
+    "newPrice": 101.99,
+    "weight": null
+  },
+  {
+    "barcode": "34323432",
+    "name": "dutch pepper box",
+    "oldPrice": 26,
+    "newPrice": 26,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "2000000000213",
+    "name": "scent leaf",
+    "oldPrice": 3.5,
+    "newPrice": 3.99,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "2000000000206",
+    "name": "shoko leaf",
+    "oldPrice": 2.5,
+    "newPrice": 2.5,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "34293429",
+    "name": "honey beans 4kg unbrand",
+    "oldPrice": 15,
+    "newPrice": 15,
+    "weight": null
+  },
+  {
+    "barcode": "34283428",
+    "name": "deogab palm oil",
+    "oldPrice": 15.99,
+    "newPrice": 15.99,
+    "weight": null
+  },
+  {
+    "barcode": "8410300362715",
+    "name": "GINO PEPPER",
+    "oldPrice": 0.5,
+    "newPrice": 0.5,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "8410300362708",
+    "name": "GINO TOMATO",
+    "oldPrice": 0.5,
+    "newPrice": 0.5,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "8410300363217",
+    "name": "GINOJOLLOF",
+    "oldPrice": 0.5,
+    "newPrice": 0.5,
+    "weight": null
+  },
+  {
+    "barcode": "6034000482607",
+    "name": "BLUE BAND SPREAD",
+    "oldPrice": 3.5,
+    "newPrice": 3.5,
+    "weight": null
+  },
+  {
+    "barcode": "34233423",
+    "name": "fayrous pack of 6",
+    "oldPrice": 4.99,
+    "newPrice": 4.99,
+    "weight": null
+  },
+  {
+    "barcode": "34223422",
+    "name": "malt pack of 6",
+    "oldPrice": 4.5,
+    "newPrice": 4.99,
+    "weight": null
+  },
+  {
+    "barcode": "34213421",
+    "name": "malt half",
+    "oldPrice": 8.5,
+    "newPrice": 8.5,
+    "weight": null
+  },
+  {
+    "barcode": "826504719534",
+    "name": "TILAPIA BIG",
+    "oldPrice": 7.99,
+    "newPrice": 7.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "2000000000558",
+    "name": "goat head cut",
+    "oldPrice": 6.99,
+    "newPrice": 6.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "604565932532",
+    "name": "Accentric Peanuts",
+    "oldPrice": 5.5,
+    "newPrice": 5.5,
+    "weight": null
+  },
+  {
+    "barcode": "34173417",
+    "name": "TURA SOAP",
+    "oldPrice": 1.49,
+    "newPrice": 1.49,
+    "weight": null
+  },
+  {
+    "barcode": "34163416",
+    "name": "brown beans 4KG5060694280008",
+    "oldPrice": 17.99,
+    "newPrice": 17.99,
+    "weight": null
+  },
+  {
+    "barcode": "34153415",
+    "name": "COCACOLA",
+    "oldPrice": 1.4,
+    "newPrice": 1.4,
+    "weight": null
+  },
+  {
+    "barcode": "782706100139",
+    "name": "Checkers Custard Powder",
+    "oldPrice": 6.8,
+    "newPrice": 6.8,
+    "weight": null
+  },
+  {
+    "barcode": "341334143",
+    "name": "BROWN B 1.5KG",
+    "oldPrice": 5.99,
+    "newPrice": 6.5,
+    "weight": null
+  },
+  {
+    "barcode": "5449000268686",
+    "name": "SCHWEPPES",
+    "oldPrice": 1.16,
+    "newPrice": 1.16,
+    "weight": null
+  },
+  {
+    "barcode": "5025866000082",
+    "name": "AMSTEL MALT",
+    "oldPrice": 1,
+    "newPrice": 1,
+    "weight": null
+  },
+  {
+    "barcode": "5029788169988",
+    "name": "OKASI LEAF",
+    "oldPrice": 1.2,
+    "newPrice": 1.2,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "6009826820018",
+    "name": "TETMOSOL MEDICATED SOAP",
+    "oldPrice": 5.2,
+    "newPrice": 5.2,
+    "weight": null
+  },
+  {
+    "barcode": "34083408",
+    "name": "OLU OLU PLANTAIN CHIPS SWEET YELLOW",
+    "oldPrice": 17.99,
+    "newPrice": 19.99,
+    "weight": null
+  },
+  {
+    "barcode": "34073407",
+    "name": "Abacha",
+    "oldPrice": 4.99,
+    "newPrice": 2.5,
+    "weight": null
+  },
+  {
+    "barcode": "5061082871303",
+    "name": "JS GROUND EGUSI",
+    "oldPrice": 3.2,
+    "newPrice": 3.2,
+    "weight": null
+  },
+  {
+    "barcode": "5061082871297",
+    "name": "JS WHOLE EGUSI",
+    "oldPrice": 1.8,
+    "newPrice": 1.8,
+    "weight": null
+  },
+  {
+    "barcode": "8716200727754",
+    "name": "PEAK MILK POWDER 2500KG",
+    "oldPrice": 27,
+    "newPrice": 27.99,
+    "weight": null
+  },
+  {
+    "barcode": "5061082871112",
+    "name": "DAWN GROUND PRAWN",
+    "oldPrice": 4.29,
+    "newPrice": 4.29,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "6151100001191",
+    "name": "AYOOLA POUNDO",
+    "oldPrice": 15,
+    "newPrice": 15.99,
+    "weight": null
+  },
+  {
+    "barcode": "5012389674586",
+    "name": "DR BEEF & STEAK SEASON",
+    "oldPrice": 1.8,
+    "newPrice": 1.8,
+    "weight": null
+  },
+  {
+    "barcode": "5012389670021",
+    "name": "DR EVERYDAY SEASON",
+    "oldPrice": 1.4,
+    "newPrice": 1.4,
+    "weight": null
+  },
+  {
+    "barcode": "8715000029723",
+    "name": "MAGGI LIQUID MILD",
+    "oldPrice": 1.65,
+    "newPrice": 1.65,
+    "weight": null
+  },
+  {
+    "barcode": "8715000029716",
+    "name": "MAGGI LIQUID hot",
+    "oldPrice": 1.65,
+    "newPrice": 1.65,
+    "weight": null
+  },
+  {
+    "barcode": "33973397",
+    "name": "dry hake fish",
+    "oldPrice": 4.99,
+    "newPrice": 4.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "2000000000817",
+    "name": "WHOLE TURKEY FULL WINGS",
+    "oldPrice": 10.99,
+    "newPrice": 10.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "2000000000466",
+    "name": "Tete vegetables",
+    "oldPrice": 2.5,
+    "newPrice": 3,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "33943394",
+    "name": "Hamkaze white Garri 3kg",
+    "oldPrice": 7.99,
+    "newPrice": 8.5,
+    "weight": null
+  },
+  {
+    "barcode": "33933393",
+    "name": "DRIED SHAWA FISH 1KG",
+    "oldPrice": 5.5,
+    "newPrice": 5.5,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "2000000000800",
+    "name": "Uncut Turkey Wings 2.5kg",
+    "oldPrice": 13,
+    "newPrice": 13.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "2000000000794",
+    "name": "Uncut Turkey Wings 1kg",
+    "oldPrice": 5,
+    "newPrice": 5.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "33403340",
+    "name": "MALTA GUINESS CAN BOX",
+    "oldPrice": 17,
+    "newPrice": 17,
+    "weight": null
+  },
+  {
+    "barcode": "7141043780337",
+    "name": "OCEANXPRESS PRAWN",
+    "oldPrice": 8.5,
+    "newPrice": 8.5,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "5060110131426",
+    "name": "Frozen iru",
+    "oldPrice": 3,
+    "newPrice": 3,
+    "weight": null
+  },
+  {
+    "barcode": "2000000000411",
+    "name": "MOIMOI LEAF",
+    "oldPrice": 2.5,
+    "newPrice": 2.99,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "2000000000275",
+    "name": "BITTER LEAF",
+    "oldPrice": 2.5,
+    "newPrice": 2.5,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "2000000000725",
+    "name": "Half egg",
+    "oldPrice": 3.25,
+    "newPrice": 3.5,
+    "weight": "1kg"
+  },
+  {
+    "barcode": "50297881703242",
+    "name": "WHOLE EGUSI",
+    "oldPrice": 3.5,
+    "newPrice": 3.5,
+    "weight": null
+  },
+  {
+    "barcode": "6008155009187",
+    "name": "ONGA CUBE",
+    "oldPrice": 1.5,
+    "newPrice": 1.5,
+    "weight": null
+  },
+  {
+    "barcode": "6006506000777",
+    "name": "OLUOLU PALM OIL",
+    "oldPrice": 4.8,
+    "newPrice": 4.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788174180",
+    "name": "T.P VEGETABLE OIL",
+    "oldPrice": 2.3,
+    "newPrice": 2.3,
+    "weight": null
+  },
+  {
+    "barcode": "5029788204726",
+    "name": "TROPICAL SUN POWDERED MILK",
+    "oldPrice": 23.99,
+    "newPrice": 23.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788100363",
+    "name": "ALL PURPOSE SEASONING",
+    "oldPrice": 1.3,
+    "newPrice": 1.3,
+    "weight": null
+  },
+  {
+    "barcode": "5029788603789",
+    "name": "ALL PURPOSE SEASONING",
+    "oldPrice": 4.5,
+    "newPrice": 4.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788602720",
+    "name": "VEGETABLE SEASONING",
+    "oldPrice": 1.5,
+    "newPrice": 1.5,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "5029788179925",
+    "name": "JOLLOF SEASONING",
+    "oldPrice": 1.5,
+    "newPrice": 1.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788172100",
+    "name": "JAMAICAN CURRY",
+    "oldPrice": 1.5,
+    "newPrice": 1.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788192801",
+    "name": "HOT AND SPICY SEASONING",
+    "oldPrice": 1.5,
+    "newPrice": 1.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788603758",
+    "name": "EVERYDAY SEASON",
+    "oldPrice": 4.3,
+    "newPrice": 4.3,
+    "weight": null
+  },
+  {
+    "barcode": "5029788193495",
+    "name": "CRUNCHY BBQ PEANUTS",
+    "oldPrice": 2.3,
+    "newPrice": 2.3,
+    "weight": null
+  },
+  {
+    "barcode": "5029788100226",
+    "name": "MILD CURRY",
+    "oldPrice": 1.5,
+    "newPrice": 1.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788603659",
+    "name": "CARIBBEAN HOT CURRY POWDER",
+    "oldPrice": 4.5,
+    "newPrice": 4.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788100233",
+    "name": "CARIBBEAN HOT CURRY",
+    "oldPrice": 1.5,
+    "newPrice": 1.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788196168",
+    "name": "BASIL 30G",
+    "oldPrice": 1.2,
+    "newPrice": 1.2,
+    "weight": null
+  },
+  {
+    "barcode": "5011157020600",
+    "name": "TILDA RICE 20KG",
+    "oldPrice": 28.99,
+    "newPrice": 28.99,
+    "weight": null
+  },
+  {
+    "barcode": "5011157020501",
+    "name": "TILDA RICE 10KG",
+    "oldPrice": 14.99,
+    "newPrice": 14.99,
+    "weight": null
+  },
+  {
+    "barcode": "5011157020402",
+    "name": "TILDA RICE 5KG",
+    "oldPrice": 11,
+    "newPrice": 11,
+    "weight": null
+  },
+  {
+    "barcode": "5186771373033",
+    "name": "setara Golden Sella Rice",
+    "oldPrice": 11.5,
+    "newPrice": 11.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788189405",
+    "name": "AF CHIN CHIN 250G",
+    "oldPrice": 1.99,
+    "newPrice": 1.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788164662",
+    "name": "PEANUT BUTTER SMOTH",
+    "oldPrice": 2.5,
+    "newPrice": 2.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788183328",
+    "name": "AF JOLLOF SEASONING",
+    "oldPrice": 6.5,
+    "newPrice": 6.5,
+    "weight": null
+  },
+  {
+    "barcode": "502978819518",
+    "name": "bayleaf",
+    "oldPrice": 1.2,
+    "newPrice": 1.2,
+    "weight": null
+  },
+  {
+    "barcode": "2000000000404",
+    "name": "ogiri",
+    "oldPrice": 3.5,
+    "newPrice": 3.5,
+    "weight": "1kg"
+  },
+  {
+    "barcode": "8410100181523",
+    "name": "NASTLE CERELAC MIXED FRUITS 1KG",
+    "oldPrice": 8.9,
+    "newPrice": 8.9,
+    "weight": null
+  },
+  {
+    "barcode": "2000000000398",
+    "name": "SHOMBO HALF",
+    "oldPrice": 9,
+    "newPrice": 9,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "2000000000381",
+    "name": "HALF PLANTAIN",
+    "oldPrice": 21,
+    "newPrice": 25,
+    "weight": "1kg"
+  },
+  {
+    "barcode": "2000000000565",
+    "name": "COWFOOT BONELESS 1KG",
+    "oldPrice": 5.99,
+    "newPrice": 6.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "2000000000374",
+    "name": "COCONUT FRUIT",
+    "oldPrice": 1.5,
+    "newPrice": 1.5,
+    "weight": "1kg"
+  },
+  {
+    "barcode": "33493349",
+    "name": "SCHWEPPES 6 PACKS",
+    "oldPrice": 4.99,
+    "newPrice": 4.99,
+    "weight": null
+  },
+  {
+    "barcode": "33483348",
+    "name": "HONEY BEANS 3kg",
+    "oldPrice": 12.2,
+    "newPrice": 12.5,
+    "weight": null
+  },
+  {
+    "barcode": "33473347",
+    "name": "FAYROUZ half pack",
+    "oldPrice": 8.99,
+    "newPrice": 8.99,
+    "weight": null
+  },
+  {
+    "barcode": "33463346",
+    "name": "HONEY BEANS 1.5KG",
+    "oldPrice": 6.99,
+    "newPrice": 7.5,
+    "weight": null
+  },
+  {
+    "barcode": "2000000000367",
+    "name": "avocado fruit",
+    "oldPrice": 2.5,
+    "newPrice": 2.5,
+    "weight": "1kg"
+  },
+  {
+    "barcode": "2000000000350",
+    "name": "ewedu",
+    "oldPrice": 2.5,
+    "newPrice": 2.5,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "76817395530",
+    "name": "KILISHI",
+    "oldPrice": 4.5,
+    "newPrice": 4.5,
+    "weight": null
+  },
+  {
+    "barcode": "8055510221591",
+    "name": "deric a",
+    "oldPrice": 1.99,
+    "newPrice": 2.1,
+    "weight": null
+  },
+  {
+    "barcode": "33373337",
+    "name": "10kg garri STO SMALL",
+    "oldPrice": 2.6,
+    "newPrice": 2.6,
+    "weight": null
+  },
+  {
+    "barcode": "33363336",
+    "name": "10kg garri ORI BEE",
+    "oldPrice": 3.8,
+    "newPrice": 3.8,
+    "weight": null
+  },
+  {
+    "barcode": "33353335",
+    "name": "10kg garri ORI SMALL",
+    "oldPrice": 3.5,
+    "newPrice": 3.5,
+    "weight": null
+  },
+  {
+    "barcode": "33323332",
+    "name": "prestine bread",
+    "oldPrice": 2.05,
+    "newPrice": 2.05,
+    "weight": null
+  },
+  {
+    "barcode": "33313331",
+    "name": "Hamkaze ventures Yellow Garri",
+    "oldPrice": 3.99,
+    "newPrice": 3.99,
+    "weight": null
+  },
+  {
+    "barcode": "33303330",
+    "name": "Hamkaze Ijebu Garri 2.5kg",
+    "oldPrice": 5.3,
+    "newPrice": 5.3,
+    "weight": null
+  },
+  {
+    "barcode": "2000000000473",
+    "name": "HALF BOX OF OKRA",
+    "oldPrice": 13,
+    "newPrice": 13,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "2000000000732",
+    "name": "ponmo cowskin",
+    "oldPrice": 5.99,
+    "newPrice": 6.5,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "2000000000312",
+    "name": "Utazi Leafs",
+    "oldPrice": 2.5,
+    "newPrice": 2.5,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "2000000000305",
+    "name": "ugwu leaf",
+    "oldPrice": 2.5,
+    "newPrice": 3,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "2000000000299",
+    "name": "uziza leaf",
+    "oldPrice": 2.5,
+    "newPrice": 2.5,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "2000000000282",
+    "name": "oha leaf",
+    "oldPrice": 2.5,
+    "newPrice": 2.5,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "33213321",
+    "name": "Lagos Braid Expression 3X pre stre...",
+    "oldPrice": 5.99,
+    "newPrice": 5.99,
+    "weight": null
+  },
+  {
+    "barcode": "33203320",
+    "name": "Lagos Braid Expression 2x pre stre...",
+    "oldPrice": 4.99,
+    "newPrice": 4.99,
+    "weight": null
+  },
+  {
+    "barcode": "33153315",
+    "name": "Lagos Braid Expression",
+    "oldPrice": 3.99,
+    "newPrice": 3.99,
+    "weight": null
+  },
+  {
+    "barcode": "33183318",
+    "name": "ULTRA BRAID EXPRESSION",
+    "oldPrice": 4.99,
+    "newPrice": 4.99,
+    "weight": null
+  },
+  {
+    "barcode": "7141043782829",
+    "name": "Small tilapia 500",
+    "oldPrice": 10.99,
+    "newPrice": 11.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "5060128100353",
+    "name": "PRAWN",
+    "oldPrice": 5.5,
+    "newPrice": 5.5,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "6034000296686",
+    "name": "PALMSOUP UNI FRESH",
+    "oldPrice": 3.99,
+    "newPrice": 3.99,
+    "weight": null
+  },
+  {
+    "barcode": "6034000022018",
+    "name": "NKUL PALM SOUP BASE BIG",
+    "oldPrice": 3.99,
+    "newPrice": 3.99,
+    "weight": null
+  },
+  {
+    "barcode": "34000296686",
+    "name": "UNIFRESH PALM SOUP BIG",
+    "oldPrice": 3.99,
+    "newPrice": 3.99,
+    "weight": null
+  },
+  {
+    "barcode": "739601508065",
+    "name": "A M PALM OIL 5LTRS",
+    "oldPrice": 16,
+    "newPrice": 16,
+    "weight": null
+  },
+  {
+    "barcode": "33053305",
+    "name": "SCHWEPPES PACK",
+    "oldPrice": 17,
+    "newPrice": 17,
+    "weight": null
+  },
+  {
+    "barcode": "33043304",
+    "name": "ijebu garri jako 10kg",
+    "oldPrice": 2.5,
+    "newPrice": 2.5,
+    "weight": null
+  },
+  {
+    "barcode": "5449000171351",
+    "name": "SCHWEPPES half",
+    "oldPrice": 8.5,
+    "newPrice": 8.5,
+    "weight": null
+  },
+  {
+    "barcode": "2000000000718",
+    "name": "MACKEREL PACK OF 5",
+    "oldPrice": 12.99,
+    "newPrice": 12.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "2000000000459",
+    "name": "READY MADE FUFU",
+    "oldPrice": 1.5,
+    "newPrice": 1.5,
+    "weight": "1kg"
+  },
+  {
+    "barcode": "8901161105066",
+    "name": "PRESIDENTGOLDEN SELLA",
+    "oldPrice": 14.99,
+    "newPrice": 14.99,
+    "weight": null
+  },
+  {
+    "barcode": "8901161104762",
+    "name": "LAL QILLA RICE",
+    "oldPrice": 13.99,
+    "newPrice": 13.99,
+    "weight": null
+  },
+  {
+    "barcode": "725272230706",
+    "name": "khadus peanut",
+    "oldPrice": 3.5,
+    "newPrice": 3.5,
+    "weight": null
+  },
+  {
+    "barcode": "6156005586705",
+    "name": "KHADUS PEANUTS BIG",
+    "oldPrice": 5.5,
+    "newPrice": 5.5,
+    "weight": null
+  },
+  {
+    "barcode": "8690101095092",
+    "name": "KHADUS ROASTED PEANUT",
+    "oldPrice": 2.75,
+    "newPrice": 2.75,
+    "weight": null
+  },
+  {
+    "barcode": "2000000000787",
+    "name": "TURKEY MID WINGS 10 PACK",
+    "oldPrice": 11.99,
+    "newPrice": 11.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "768173955311",
+    "name": "UGBA AFRICAN OIL BEAN SEED",
+    "oldPrice": 3.8,
+    "newPrice": 3.8,
+    "weight": null
+  },
+  {
+    "barcode": "5029788160909",
+    "name": "TS BLACKEYE BEANS",
+    "oldPrice": 14.5,
+    "newPrice": 14.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788603192",
+    "name": "TROPICAL SUN BLACKEYE BEANS 2KG",
+    "oldPrice": 5,
+    "newPrice": 5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788158524",
+    "name": "TSUN BEAN FLOUR 15KG",
+    "oldPrice": 4.99,
+    "newPrice": 4.99,
+    "weight": null
+  },
+  {
+    "barcode": "739601508003",
+    "name": "IJEBU GARI",
+    "oldPrice": 9.99,
+    "newPrice": 9.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788208755",
+    "name": "PLANTAIN CHIBS BOTTLE",
+    "oldPrice": 4.5,
+    "newPrice": 4.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788206218",
+    "name": "TS PLANTAIN CHIPS SWEET CHILLI",
+    "oldPrice": 4.5,
+    "newPrice": 4.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788174364",
+    "name": "TS VEGETABLE OIL 5 LITRE",
+    "oldPrice": 8.5,
+    "newPrice": 8.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788174937",
+    "name": "10L VEG OIL",
+    "oldPrice": 15.99,
+    "newPrice": 15.99,
+    "weight": null
+  },
+  {
+    "barcode": "8410300348030",
+    "name": "JUMBO CRAYFISH POWER",
+    "oldPrice": 5.99,
+    "newPrice": 5.99,
+    "weight": null
+  },
+  {
+    "barcode": "6156000043708",
+    "name": "DUDU OSUN PER ONE",
+    "oldPrice": 3.5,
+    "newPrice": 3.5,
+    "weight": null
+  },
+  {
+    "barcode": "32753275",
+    "name": "PEPPER CHICKEN NOODLES",
+    "oldPrice": 11.5,
+    "newPrice": 11.5,
+    "weight": null
+  },
+  {
+    "barcode": "5013635101818",
+    "name": "KTC PURE COCONUT OIL",
+    "oldPrice": 3.5,
+    "newPrice": 3.5,
+    "weight": null
+  },
+  {
+    "barcode": "5010115910014",
+    "name": "T LYLE GRANULATED SUGAR",
+    "oldPrice": 1.5,
+    "newPrice": 1.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788175552",
+    "name": "TS COCONUT OIL",
+    "oldPrice": 3.5,
+    "newPrice": 3.5,
+    "weight": null
+  },
+  {
+    "barcode": "8445290227850",
+    "name": "NESTLE NESTLE COFFEE MATE O",
+    "oldPrice": 2.99,
+    "newPrice": 2.99,
+    "weight": null
+  },
+  {
+    "barcode": "8850124007889",
+    "name": "COFFE MATE BIG",
+    "oldPrice": 4.5,
+    "newPrice": 4.5,
+    "weight": null
+  },
+  {
+    "barcode": "2000000000183",
+    "name": "Tomatoes",
+    "oldPrice": 2.65,
+    "newPrice": 16,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "5013635330010",
+    "name": "KTC COCONUT MILK",
+    "oldPrice": 1.5,
+    "newPrice": 1.5,
+    "weight": null
+  },
+  {
+    "barcode": "5015821143350",
+    "name": "THAI HOM MALI FRAGRANTRICE 5KG",
+    "oldPrice": 10.99,
+    "newPrice": 10.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788180990",
+    "name": "TS golden sella basmati rice",
+    "oldPrice": 39.99,
+    "newPrice": 39.99,
+    "weight": null
+  },
+  {
+    "barcode": "5020580071059",
+    "name": "IS EASYCOOCK RICE 10KG",
+    "oldPrice": 18.99,
+    "newPrice": 18.99,
+    "weight": null
+  },
+  {
+    "barcode": "5020580050023",
+    "name": "EASY COOK RICE 5KG",
+    "oldPrice": 9,
+    "newPrice": 9,
+    "weight": null
+  },
+  {
+    "barcode": "6152110065968",
+    "name": "custard VANILLA",
+    "oldPrice": 8.99,
+    "newPrice": 8.99,
+    "weight": null
+  },
+  {
+    "barcode": "714084852690",
+    "name": "BANANA CUSTARD",
+    "oldPrice": 8.99,
+    "newPrice": 8.99,
+    "weight": null
+  },
+  {
+    "barcode": "6151100001092",
+    "name": "AYOOLA POUNDO YAM FLOUR",
+    "oldPrice": 30,
+    "newPrice": 30.99,
+    "weight": null
+  },
+  {
+    "barcode": "5060051927171",
+    "name": "GINGER TEA",
+    "oldPrice": 5.5,
+    "newPrice": 5.5,
+    "weight": null
+  },
+  {
+    "barcode": "5013635312108",
+    "name": "KTC CHOPPED TOMATOES IN JUICE",
+    "oldPrice": 0.95,
+    "newPrice": 0.95,
+    "weight": null
+  },
+  {
+    "barcode": "5061082870245",
+    "name": "JUSTAFRICA POUNDO IYAN",
+    "oldPrice": 5.49,
+    "newPrice": 5.49,
+    "weight": null
+  },
+  {
+    "barcode": "5061082870252",
+    "name": "Just African Poundo Yam",
+    "oldPrice": 13.99,
+    "newPrice": 13.99,
+    "weight": null
+  },
+  {
+    "barcode": "5061082870276",
+    "name": "Just African Plantain fufu",
+    "oldPrice": 12.99,
+    "newPrice": 12.99,
+    "weight": null
+  },
+  {
+    "barcode": "5061082870269",
+    "name": "Just African Plantain Fufu",
+    "oldPrice": 4.99,
+    "newPrice": 4.99,
+    "weight": null
+  },
+  {
+    "barcode": "5025971207215",
+    "name": "IWISA MAIZE MEAL",
+    "oldPrice": 16.5,
+    "newPrice": 18,
+    "weight": null
+  },
+  {
+    "barcode": "32503250",
+    "name": "QUEENJAY CHIN-CHIN",
+    "oldPrice": 2.8,
+    "newPrice": 2.8,
+    "weight": null
+  },
+  {
+    "barcode": "32493249",
+    "name": "HECH&MAX FOODS CRAYFISH",
+    "oldPrice": 8.5,
+    "newPrice": 8.5,
+    "weight": null
+  },
+  {
+    "barcode": "32483248",
+    "name": "HECH&MAX FOODS CRAYFISH",
+    "oldPrice": 4.99,
+    "newPrice": 4.99,
+    "weight": null
+  },
+  {
+    "barcode": "2000000000770",
+    "name": "MACKEREL FISH 4",
+    "oldPrice": 10.99,
+    "newPrice": 10.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "2000000000763",
+    "name": "MACKEREL FISH PACK OF 3",
+    "oldPrice": 8.5,
+    "newPrice": 7.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "6033000680310",
+    "name": "GOLDERN MORN 600G",
+    "oldPrice": 3.6,
+    "newPrice": 3.6,
+    "weight": null
+  },
+  {
+    "barcode": "5060694280015",
+    "name": "FF BUNS MIX",
+    "oldPrice": 5.1,
+    "newPrice": 5.1,
+    "weight": null
+  },
+  {
+    "barcode": "5060694280008",
+    "name": "Puff Puff Mix",
+    "oldPrice": 5.5,
+    "newPrice": 5.5,
+    "weight": null
+  },
+  {
+    "barcode": "5010024111069",
+    "name": "SAXA SALT TABLE DRUM5010024111069",
+    "oldPrice": 2,
+    "newPrice": 2,
+    "weight": null
+  },
+  {
+    "barcode": "5015821121662",
+    "name": "TOLY BOY EASY COOK",
+    "oldPrice": 18,
+    "newPrice": 16.99,
+    "weight": null
+  },
+  {
+    "barcode": "5015821123789",
+    "name": "TOLLY BOY RICE",
+    "oldPrice": 9.5,
+    "newPrice": 8.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788195178",
+    "name": "aani bay leaves",
+    "oldPrice": 1.2,
+    "newPrice": 1.2,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "6111022102017",
+    "name": "SARDINES",
+    "oldPrice": 1.6,
+    "newPrice": 1.6,
+    "weight": null
+  },
+  {
+    "barcode": "5029788161074",
+    "name": "PEGASUS TABLE SALT 750G",
+    "oldPrice": 1.5,
+    "newPrice": 1.5,
+    "weight": null
+  },
+  {
+    "barcode": "8888082117722",
+    "name": "SINGAPORE MILO 400G",
+    "oldPrice": 5.5,
+    "newPrice": 5.5,
+    "weight": null
+  },
+  {
+    "barcode": "6156000051147",
+    "name": "semovita",
+    "oldPrice": 9.99,
+    "newPrice": 10.99,
+    "weight": null
+  },
+  {
+    "barcode": "6156000051154",
+    "name": "GOLDEN SEMOVITA",
+    "oldPrice": 4.5,
+    "newPrice": 5.5,
+    "weight": null
+  },
+  {
+    "barcode": "6156000265124",
+    "name": "WHOLE WHEAT",
+    "oldPrice": 3.99,
+    "newPrice": 4.6,
+    "weight": null
+  },
+  {
+    "barcode": "6156000265100",
+    "name": "HONEYWELL SEMOLINA",
+    "oldPrice": 4.5,
+    "newPrice": 5.99,
+    "weight": null
+  },
+  {
+    "barcode": "5010051017914",
+    "name": "OVALTINE",
+    "oldPrice": 9.4,
+    "newPrice": 9.4,
+    "weight": null
+  },
+  {
+    "barcode": "782706100122",
+    "name": "CHECKER CUSTERD VANNILA",
+    "oldPrice": 6.8,
+    "newPrice": 6.8,
+    "weight": null
+  },
+  {
+    "barcode": "714084860084",
+    "name": "Checkers Milk Custard",
+    "oldPrice": 9.77,
+    "newPrice": 10.5,
+    "weight": null
+  },
+  {
+    "barcode": "6151100001023",
+    "name": "AYOOLA POUNDO",
+    "oldPrice": 3.45,
+    "newPrice": 3.45,
+    "weight": null
+  },
+  {
+    "barcode": "2000000000664",
+    "name": "SMOKE TURKEY WINGS",
+    "oldPrice": 6.99,
+    "newPrice": 6.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "5025866001652",
+    "name": "FAYROUS",
+    "oldPrice": 1,
+    "newPrice": 1,
+    "weight": null
+  },
+  {
+    "barcode": "6151100038289",
+    "name": "MAGGI STAR SMALLN",
+    "oldPrice": 1.2,
+    "newPrice": 1.2,
+    "weight": null
+  },
+  {
+    "barcode": "7622201782832",
+    "name": "TOM TOM",
+    "oldPrice": 1.6,
+    "newPrice": 1.6,
+    "weight": null
+  },
+  {
+    "barcode": "2000000000701",
+    "name": "PANGASIUS STEAKS",
+    "oldPrice": 4.99,
+    "newPrice": 6.5,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "6934487743379",
+    "name": "MIL PEALED COOKED PRAWN",
+    "oldPrice": 5.5,
+    "newPrice": 5.5,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "2000000000756",
+    "name": "Yellow Croaker steak",
+    "oldPrice": 6.8,
+    "newPrice": 6.8,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "7141043777009",
+    "name": "Tilapia steak fish",
+    "oldPrice": 5.8,
+    "newPrice": 6.5,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "715706380065",
+    "name": "Goat bone Cube",
+    "oldPrice": 9,
+    "newPrice": 10.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "715706380072",
+    "name": "Goat boneless meat",
+    "oldPrice": 12.5,
+    "newPrice": 12.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "2000000000589",
+    "name": "BEEF SHIN",
+    "oldPrice": 9.99,
+    "newPrice": 10.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "2000000000749",
+    "name": "TURKEY GIZZARD",
+    "oldPrice": 4.99,
+    "newPrice": 5.5,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "32123212",
+    "name": "ONIONS",
+    "oldPrice": 5.5,
+    "newPrice": 5.5,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "2000000000824",
+    "name": "EGGS",
+    "oldPrice": 6.5,
+    "newPrice": 6.99,
+    "weight": "1kg"
+  },
+  {
+    "barcode": "5029788179123",
+    "name": "AS Stock fish Head -Cod",
+    "oldPrice": 6.99,
+    "newPrice": 6.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "32093209",
+    "name": "ONION CHICKEN NOODLES",
+    "oldPrice": 10.5,
+    "newPrice": 9.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "32083208",
+    "name": "GHANA NOODLE CHICKEN 10001",
+    "oldPrice": 10.5,
+    "newPrice": 10.5,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "7331898742080",
+    "name": "O.F BREAD",
+    "oldPrice": 2,
+    "newPrice": 2,
+    "weight": null
+  },
+  {
+    "barcode": "5010162000164",
+    "name": "MALTA GUINNESS",
+    "oldPrice": 1,
+    "newPrice": 1,
+    "weight": null
+  },
+  {
+    "barcode": "2000000000541",
+    "name": "Smoke Hen Wings",
+    "oldPrice": 3.5,
+    "newPrice": 3.5,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "2000000000640",
+    "name": "Beef Reed",
+    "oldPrice": 4.5,
+    "newPrice": 4.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "7109612865069",
+    "name": "Tilapia 2kg",
+    "oldPrice": 13.99,
+    "newPrice": 14.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "2000000000596",
+    "name": "Beef Honeycomb",
+    "oldPrice": 5.99,
+    "newPrice": 5.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "2000000000626",
+    "name": "Beef Mask",
+    "oldPrice": 4.99,
+    "newPrice": 5.5,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "2000000000633",
+    "name": "Beef Snout",
+    "oldPrice": 4.99,
+    "newPrice": 4.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "2000000000602",
+    "name": "BEEF TRIPE",
+    "oldPrice": 5,
+    "newPrice": 5.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "2000000000619",
+    "name": "BEEF FEET",
+    "oldPrice": 3.8,
+    "newPrice": 4.5,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "2000000000534",
+    "name": "Round About",
+    "oldPrice": 7,
+    "newPrice": 7.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "2000000000527",
+    "name": "CHICKEN DRUMSTICKS",
+    "oldPrice": 7.99,
+    "newPrice": 8.5,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "6006502200157",
+    "name": "OLU OLU PLANTAIN CHIPS SWEETV YELL...",
+    "oldPrice": 0.85,
+    "newPrice": 0.9,
+    "weight": null
+  },
+  {
+    "barcode": "6006502100150",
+    "name": "OLU OLU PLANTAIN CHIPS GREEN",
+    "oldPrice": 0.85,
+    "newPrice": 0.9,
+    "weight": null
+  },
+  {
+    "barcode": "5029788600672",
+    "name": "EASY COOK RICE 5KG",
+    "oldPrice": 7.99,
+    "newPrice": 7.99,
+    "weight": null
+  },
+  {
+    "barcode": "7477945902",
+    "name": "Hamkaze kulikuli chip Spicy and Cr...",
+    "oldPrice": 4.5,
+    "newPrice": 4.5,
+    "weight": null
+  },
+  {
+    "barcode": "5013635606108",
+    "name": "KTC PURE SUNFLOWER OIL",
+    "oldPrice": 2.5,
+    "newPrice": 2.5,
+    "weight": null
+  },
+  {
+    "barcode": "5013635106028",
+    "name": "KTC VEG OIL",
+    "oldPrice": 2.3,
+    "newPrice": 2.3,
+    "weight": null
+  },
+  {
+    "barcode": "5029788162279",
+    "name": "TS PALM OIL",
+    "oldPrice": 16,
+    "newPrice": 16,
+    "weight": null
+  },
+  {
+    "barcode": "2000000000015",
+    "name": "Hamkaze ventures Ijebu Gari 1.5kg",
+    "oldPrice": 3.99,
+    "newPrice": 3.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788203385",
+    "name": "Tropical Sun Milk Pounder",
+    "oldPrice": 4.39,
+    "newPrice": 4.99,
+    "weight": null
+  },
+  {
+    "barcode": "715706380027",
+    "name": "HENKO WHOLE HARD CHICKEN",
+    "oldPrice": 5.5,
+    "newPrice": 5.5,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "715706380010",
+    "name": "HENKO WHOLE HARD CHICKEN",
+    "oldPrice": 4.99,
+    "newPrice": 4.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "2000000000671",
+    "name": "Chicken Wings",
+    "oldPrice": 4.99,
+    "newPrice": 4.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "2000000000688",
+    "name": "chicken gizzard",
+    "oldPrice": 4.5,
+    "newPrice": 4.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "5061082871068",
+    "name": "ground egusi 200g",
+    "oldPrice": 2.99,
+    "newPrice": 2.99,
+    "weight": null
+  },
+  {
+    "barcode": "5061082871075",
+    "name": "ground egusi 400g",
+    "oldPrice": 5.79,
+    "newPrice": 5.79,
+    "weight": null
+  },
+  {
+    "barcode": "8852707200113",
+    "name": "GEISHA MACKERAL TOMATO 425G",
+    "oldPrice": 2.5,
+    "newPrice": 2.5,
+    "weight": null
+  },
+  {
+    "barcode": "8852707200229",
+    "name": "GEISHA MACKEREL 425G255G",
+    "oldPrice": 2.5,
+    "newPrice": 2.5,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "5029788166475",
+    "name": "TROPICAL SUN SELLA BASMATI RICE 10...",
+    "oldPrice": 20.5,
+    "newPrice": 20.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788164235",
+    "name": "TS GOLDEN SELLA BASMATI 5KG",
+    "oldPrice": 10.99,
+    "newPrice": 11.99,
+    "weight": null
+  },
+  {
+    "barcode": "6712670001129",
+    "name": "mango leaf tee",
+    "oldPrice": 2.29,
+    "newPrice": 2.29,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "6712670000610",
+    "name": "CAMOMILE LEMONGRASS TEA",
+    "oldPrice": 2.29,
+    "newPrice": 2.29,
+    "weight": null
+  },
+  {
+    "barcode": "6712670000825",
+    "name": "DALGETY LEMON AND GINGER",
+    "oldPrice": 2.29,
+    "newPrice": 2.29,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "6712670001105",
+    "name": "good night sleap tee",
+    "oldPrice": 2.99,
+    "newPrice": 2.99,
+    "weight": null
+  },
+  {
+    "barcode": "6712670000658",
+    "name": "MORINGA",
+    "oldPrice": 2.99,
+    "newPrice": 2.99,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "6712670000832",
+    "name": "DALGETY HONEY AND GINGER",
+    "oldPrice": 2.99,
+    "newPrice": 2.99,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "6712670000665",
+    "name": "MORINGA",
+    "oldPrice": 2.99,
+    "newPrice": 2.99,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "6712670000634",
+    "name": "green tea",
+    "oldPrice": 2.99,
+    "newPrice": 2.99,
+    "weight": null
+  },
+  {
+    "barcode": "6712670000672",
+    "name": "MORINGA",
+    "oldPrice": 2.99,
+    "newPrice": 2.99,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "6712670000603",
+    "name": "CINNAMON PEPPERMINT HERBAL TEA",
+    "oldPrice": 2.99,
+    "newPrice": 2.99,
+    "weight": null
+  },
+  {
+    "barcode": "6712670000283",
+    "name": "PEPPERMINT",
+    "oldPrice": 2.99,
+    "newPrice": 2.99,
+    "weight": null
+  },
+  {
+    "barcode": "8410100099095",
+    "name": "NESTLE CERELAC 1ST 1ST CEREAL 1KG",
+    "oldPrice": 8.99,
+    "newPrice": 8.99,
+    "weight": null
+  },
+  {
+    "barcode": "6034000022001",
+    "name": "NKULENUS PALM SOUP BASE",
+    "oldPrice": 1.99,
+    "newPrice": 1.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788153710",
+    "name": "GHANA BEST PALM FRUIT 400G",
+    "oldPrice": 1.99,
+    "newPrice": 1.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788188156",
+    "name": "AF BANGA SOUP",
+    "oldPrice": 3.8,
+    "newPrice": 4.5,
+    "weight": null
+  },
+  {
+    "barcode": "8410300102854",
+    "name": "JUMBO CHICKEN STOCK POWDER 1KG",
+    "oldPrice": 4.99,
+    "newPrice": 4.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "6033000085658",
+    "name": "MILO",
+    "oldPrice": 5.5,
+    "newPrice": 6.5,
+    "weight": null
+  },
+  {
+    "barcode": "7612100005569",
+    "name": "OVALTINE ORIGINAL ADD MILK",
+    "oldPrice": 3.8,
+    "newPrice": 3.8,
+    "weight": null
+  },
+  {
+    "barcode": "5010436500017",
+    "name": "CORNED BEEF",
+    "oldPrice": 4.2,
+    "newPrice": 4.2,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "6156000007236",
+    "name": "White Ogi",
+    "oldPrice": 3.5,
+    "newPrice": 3.5,
+    "weight": null
+  },
+  {
+    "barcode": "6156000007564",
+    "name": "OGI YELL MAIZE POWDER",
+    "oldPrice": 3.5,
+    "newPrice": 3.5,
+    "weight": null
+  },
+  {
+    "barcode": "5013635312146",
+    "name": "TOMO PLUM",
+    "oldPrice": 0.99,
+    "newPrice": 0.99,
+    "weight": null
+  },
+  {
+    "barcode": "8716200680783",
+    "name": "PEAK EVAPORATED MILK",
+    "oldPrice": 1.99,
+    "newPrice": 1.99,
+    "weight": null
+  },
+  {
+    "barcode": "6111239500026",
+    "name": "TITUS SARDINE IN VEGI OIL",
+    "oldPrice": 1.99,
+    "newPrice": 1.99,
+    "weight": null
+  },
+  {
+    "barcode": "6156000046105",
+    "name": "ABONIKI BALM",
+    "oldPrice": 1.2,
+    "newPrice": 1.2,
+    "weight": null
+  },
+  {
+    "barcode": "8715000998647",
+    "name": "NIDO MILK POWDER",
+    "oldPrice": 11,
+    "newPrice": 11,
+    "weight": null
+  },
+  {
+    "barcode": "8715000998654",
+    "name": "NIDO 1800G",
+    "oldPrice": 22.2,
+    "newPrice": 22.2,
+    "weight": null
+  },
+  {
+    "barcode": "8715000998630",
+    "name": "NESTLE NIDO",
+    "oldPrice": 5.5,
+    "newPrice": 5.5,
+    "weight": null
+  },
+  {
+    "barcode": "3343114142073",
+    "name": "kuli kuli 100g",
+    "oldPrice": 1.99,
+    "newPrice": 1.99,
+    "weight": null
+  },
+  {
+    "barcode": "754680522573",
+    "name": "OAT POUNDO 4kg",
+    "oldPrice": 12.99,
+    "newPrice": 13.99,
+    "weight": null
+  },
+  {
+    "barcode": "754680522559",
+    "name": "OAT POUNDO 1.5kg",
+    "oldPrice": 4.99,
+    "newPrice": 5.99,
+    "weight": null
+  },
+  {
+    "barcode": "739601507686",
+    "name": "POUNDO YAN",
+    "oldPrice": 14.99,
+    "newPrice": 14.99,
+    "weight": null
+  },
+  {
+    "barcode": "739601507679",
+    "name": "POUNDO IYAN",
+    "oldPrice": 5.99,
+    "newPrice": 5.99,
+    "weight": null
+  },
+  {
+    "barcode": "739601507761",
+    "name": "ijebu garri 4kg",
+    "oldPrice": 10.99,
+    "newPrice": 10.99,
+    "weight": null
+  },
+  {
+    "barcode": "739601507976",
+    "name": "G GARI",
+    "oldPrice": 3.99,
+    "newPrice": 3.99,
+    "weight": null
+  },
+  {
+    "barcode": "739601507969",
+    "name": "IJEBU GARI 1.5kg",
+    "oldPrice": 3.99,
+    "newPrice": 4.5,
+    "weight": null
+  },
+  {
+    "barcode": "739602507982",
+    "name": "ghana garri",
+    "oldPrice": 9.99,
+    "newPrice": 9.99,
+    "weight": null
+  },
+  {
+    "barcode": "739601507945",
+    "name": "Y GARI",
+    "oldPrice": 4.5,
+    "newPrice": 4.5,
+    "weight": null
+  },
+  {
+    "barcode": "739601507952",
+    "name": "YELLOW GARI 4kg",
+    "oldPrice": 10.99,
+    "newPrice": 10.99,
+    "weight": null
+  },
+  {
+    "barcode": "739601508331",
+    "name": "brown beans 1.5kg",
+    "oldPrice": 7,
+    "newPrice": 7,
+    "weight": null
+  },
+  {
+    "barcode": "7845129632519",
+    "name": "ofada rice",
+    "oldPrice": 10.99,
+    "newPrice": 11.99,
+    "weight": null
+  },
+  {
+    "barcode": "5000213011355",
+    "name": "fayrous box",
+    "oldPrice": 16.99,
+    "newPrice": 16.99,
+    "weight": null
+  },
+  {
+    "barcode": "6152110062714",
+    "name": "BANGA PALM OIL 4LTR",
+    "oldPrice": 15.55,
+    "newPrice": 15.55,
+    "weight": null
+  },
+  {
+    "barcode": "6152110062721",
+    "name": "BANGA",
+    "oldPrice": 8.99,
+    "newPrice": 8.99,
+    "weight": null
+  },
+  {
+    "barcode": "714084873077",
+    "name": "MR CHEF JOLLOF RICE SEASONING",
+    "oldPrice": 1.99,
+    "newPrice": 1.99,
+    "weight": null
+  },
+  {
+    "barcode": "6156000169910",
+    "name": "Spicity Stew Jollof",
+    "oldPrice": 1.99,
+    "newPrice": 1.99,
+    "weight": null
+  },
+  {
+    "barcode": "6156000169958",
+    "name": "spicity Fried",
+    "oldPrice": 1.99,
+    "newPrice": 1.99,
+    "weight": null
+  },
+  {
+    "barcode": "2000000000657",
+    "name": "Assorted Meats",
+    "oldPrice": 6.99,
+    "newPrice": 6.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "6006502300154",
+    "name": "OLU-OLU PLANTAIN CHIPS SPICY YELOW...",
+    "oldPrice": 0.85,
+    "newPrice": 0.9,
+    "weight": null
+  },
+  {
+    "barcode": "8410300207627",
+    "name": "JUMBO AROMA SEASONING",
+    "oldPrice": 4.99,
+    "newPrice": 4.99,
+    "weight": null
+  },
+  {
+    "barcode": "10600",
+    "name": "Chicken Flavour Noodles",
+    "oldPrice": 10.5,
+    "newPrice": 8.5,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "2000000000695",
+    "name": "CAT FISH",
+    "oldPrice": 12.7,
+    "newPrice": 15.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "714084873022",
+    "name": "MR CHEF FRIED RICE SEASONING",
+    "oldPrice": 1.5,
+    "newPrice": 1.5,
+    "weight": null
+  },
+  {
+    "barcode": "710154847436",
+    "name": "LADY B CUSTARD POWDER",
+    "oldPrice": 6,
+    "newPrice": 6,
+    "weight": null
+  },
+  {
+    "barcode": "710154847443",
+    "name": "Lady B Custard",
+    "oldPrice": 1.5,
+    "newPrice": 1.5,
+    "weight": null
+  },
+  {
+    "barcode": "8055510221584",
+    "name": "de rica",
+    "oldPrice": 1.5,
+    "newPrice": 1.7,
+    "weight": null
+  },
+  {
+    "barcode": "8055510221577",
+    "name": "DE RICA 70G",
+    "oldPrice": 0.6,
+    "newPrice": 0.8,
+    "weight": null
+  },
+  {
+    "barcode": "8885002835346",
+    "name": "DE RICA",
+    "oldPrice": 1.99,
+    "newPrice": 2.1,
+    "weight": null
+  },
+  {
+    "barcode": "8055510221607",
+    "name": "DE RICA 850g",
+    "oldPrice": 4,
+    "newPrice": 4.2,
+    "weight": null
+  },
+  {
+    "barcode": "7622210492081",
+    "name": "BOURN VITA 500G",
+    "oldPrice": 5.5,
+    "newPrice": 5.5,
+    "weight": null
+  },
+  {
+    "barcode": "6151100034861",
+    "name": "MILO REFILL 800g",
+    "oldPrice": 9,
+    "newPrice": 10.99,
+    "weight": null
+  },
+  {
+    "barcode": "7616100581535",
+    "name": "NESTLE CERELAC 1KG H&W",
+    "oldPrice": 8.9,
+    "newPrice": 8.9,
+    "weight": null
+  },
+  {
+    "barcode": "8716200727730",
+    "name": "PEAK POWDER 900G",
+    "oldPrice": 10.5,
+    "newPrice": 10.5,
+    "weight": null
+  },
+  {
+    "barcode": "8716200727716",
+    "name": "PEAK MILK POWDER 400G",
+    "oldPrice": 5.3,
+    "newPrice": 5.3,
+    "weight": null
+  },
+  {
+    "barcode": "6151100001061",
+    "name": "AYOOLA 1.8KG",
+    "oldPrice": 6.8,
+    "newPrice": 6.8,
+    "weight": null
+  },
+  {
+    "barcode": "650655244856",
+    "name": "OLAOLA 2.267KG",
+    "oldPrice": 19,
+    "newPrice": 19.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788205310",
+    "name": "village pride easy cook 10kg",
+    "oldPrice": 11.99,
+    "newPrice": 11.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788205303",
+    "name": "VILLAGE EASY COOK 5KG",
+    "oldPrice": 6.49,
+    "newPrice": 6.49,
+    "weight": null
+  },
+  {
+    "barcode": "5029788205280",
+    "name": "EASY COOK RICE 1KG",
+    "oldPrice": 1.49,
+    "newPrice": 1.49,
+    "weight": null
+  },
+  {
+    "barcode": "5029788156209",
+    "name": "YELLOW GARI",
+    "oldPrice": 4.09,
+    "newPrice": 4.09,
+    "weight": null
+  },
+  {
+    "barcode": "5029788161678",
+    "name": "GARI",
+    "oldPrice": 10.38,
+    "newPrice": 10.38,
+    "weight": null
+  },
+  {
+    "barcode": "5029788600665",
+    "name": "TROPICAL SUN USA EASY COOK RICE 10...",
+    "oldPrice": 19.99,
+    "newPrice": 19.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788603178",
+    "name": "TS USA EASY COOK 2KG",
+    "oldPrice": 3.99,
+    "newPrice": 3.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788163863",
+    "name": "EASY COOK",
+    "oldPrice": 1,
+    "newPrice": 1,
+    "weight": null
+  },
+  {
+    "barcode": "5029788206201",
+    "name": "ts chips",
+    "oldPrice": 4.5,
+    "newPrice": 4.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788206195",
+    "name": "TS PLANTAIN CHIPS LIGHTLY SALTED",
+    "oldPrice": 4.5,
+    "newPrice": 4.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788154694",
+    "name": "PALM OIL",
+    "oldPrice": 4.5,
+    "newPrice": 4.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788165843",
+    "name": "TS LAMB SEASONING 500G",
+    "oldPrice": 5.33,
+    "newPrice": 5.33,
+    "weight": null
+  },
+  {
+    "barcode": "5029788172209",
+    "name": "TSUN JAMAICAN CURRY POWER",
+    "oldPrice": 5.85,
+    "newPrice": 5.85,
+    "weight": null
+  },
+  {
+    "barcode": "5029788167021",
+    "name": "TS IJEBU GARI 15",
+    "oldPrice": 3.39,
+    "newPrice": 4.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788167069",
+    "name": "TS IJEBU Gari",
+    "oldPrice": 10.99,
+    "newPrice": 10.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788152874",
+    "name": "T S GARLIC POWDER 550G",
+    "oldPrice": 6.6,
+    "newPrice": 6.6,
+    "weight": null
+  },
+  {
+    "barcode": "5029788178430",
+    "name": "GARI",
+    "oldPrice": 9.99,
+    "newPrice": 9.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788603000",
+    "name": "TS GARI",
+    "oldPrice": 3.39,
+    "newPrice": 3.39,
+    "weight": null
+  },
+  {
+    "barcode": "5029788193181",
+    "name": "T S FISH SEASONING 700ge",
+    "oldPrice": 4.33,
+    "newPrice": 4.33,
+    "weight": null
+  },
+  {
+    "barcode": "5029788100332",
+    "name": "TS EVERYDAY SEASONING 100G",
+    "oldPrice": 1.5,
+    "newPrice": 1.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788603765",
+    "name": "TS DRIED THYME 250G",
+    "oldPrice": 4.5,
+    "newPrice": 4.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788185025",
+    "name": "TS CURRY GOAT SEASONING 500G",
+    "oldPrice": 5.99,
+    "newPrice": 5.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788164044",
+    "name": "TS CURRY GOAT SEASONING 100G",
+    "oldPrice": 1.59,
+    "newPrice": 1.59,
+    "weight": null
+  },
+  {
+    "barcode": "5029788189672",
+    "name": "PEANUT",
+    "oldPrice": 0.99,
+    "newPrice": 0.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788164006",
+    "name": "TS COCK FLAVOURED SEASONING 100G",
+    "oldPrice": 1.45,
+    "newPrice": 1.45,
+    "weight": null
+  },
+  {
+    "barcode": "5029788189122",
+    "name": "TS COARSE BLACK PEPPER",
+    "oldPrice": 1.99,
+    "newPrice": 1.99,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "5029788192009",
+    "name": "TS Cinnamon Sugar",
+    "oldPrice": 1.89,
+    "newPrice": 1.89,
+    "weight": null
+  },
+  {
+    "barcode": "5029788166604",
+    "name": "TS CINNAMON STICKS 30G",
+    "oldPrice": 1.99,
+    "newPrice": 1.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788187272",
+    "name": "CHOW MEIN SEASONING 100G",
+    "oldPrice": 1.59,
+    "newPrice": 1.59,
+    "weight": null
+  },
+  {
+    "barcode": "5029788192795",
+    "name": "Chilli Lemon Seasoning",
+    "oldPrice": 1.4,
+    "newPrice": 1.4,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "5029788172803",
+    "name": "TS CHILLI POWDER",
+    "oldPrice": 1.5,
+    "newPrice": 1.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788100257",
+    "name": "TROPICAL SUN CHICKEN SEASONING 100G",
+    "oldPrice": 1.39,
+    "newPrice": 1.39,
+    "weight": null
+  },
+  {
+    "barcode": "5029788603673",
+    "name": "TS CHICKEN SEASONING 600G",
+    "oldPrice": 4.69,
+    "newPrice": 4.69,
+    "weight": null
+  },
+  {
+    "barcode": "5029788161906",
+    "name": "TS CASSAVA FLR 3KG",
+    "oldPrice": 7.99,
+    "newPrice": 7.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788603642",
+    "name": "TS MILD CURRY POWDER",
+    "oldPrice": 4.5,
+    "newPrice": 4.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788185193",
+    "name": "AROMATIC ALL PURPOSE SEASONING",
+    "oldPrice": 1.6,
+    "newPrice": 1.6,
+    "weight": null
+  },
+  {
+    "barcode": "5029788153116",
+    "name": "T S SMOKED BBQ SEASONING 600G",
+    "oldPrice": 5.3,
+    "newPrice": 5.3,
+    "weight": null
+  },
+  {
+    "barcode": "5011157620220",
+    "name": "TILDA ECOOK LGRAIN RICE",
+    "oldPrice": 2.1,
+    "newPrice": 2.1,
+    "weight": null
+  },
+  {
+    "barcode": "5011157620114",
+    "name": "TILDA ECOOK LGRAIN RICE",
+    "oldPrice": 1,
+    "newPrice": 1,
+    "weight": null
+  },
+  {
+    "barcode": "5011157620336",
+    "name": "TILDA RICE",
+    "oldPrice": 3.99,
+    "newPrice": 3.99,
+    "weight": null
+  },
+  {
+    "barcode": "6008155014167",
+    "name": "ONGA CLASSIC",
+    "oldPrice": 1.99,
+    "newPrice": 1.99,
+    "weight": null
+  },
+  {
+    "barcode": "6151100037817",
+    "name": "magi star BIG",
+    "oldPrice": 1.9,
+    "newPrice": 1.9,
+    "weight": null
+  },
+  {
+    "barcode": "5010285157394",
+    "name": "LION DRIED THYME",
+    "oldPrice": 0.7,
+    "newPrice": 0.7,
+    "weight": null
+  },
+  {
+    "barcode": "5010285115226",
+    "name": "LION CURRY POWDER",
+    "oldPrice": 0.7,
+    "newPrice": 0.7,
+    "weight": null
+  },
+  {
+    "barcode": "5000184221241",
+    "name": "KNOW AROMAT SEASONING",
+    "oldPrice": 1.85,
+    "newPrice": 1.85,
+    "weight": null
+  },
+  {
+    "barcode": "5025971207154",
+    "name": "super maize meal",
+    "oldPrice": 3.5,
+    "newPrice": 3.5,
+    "weight": null
+  },
+  {
+    "barcode": "6156000034249",
+    "name": "COCKTAIL PEANUTS",
+    "oldPrice": 3.5,
+    "newPrice": 3.5,
+    "weight": null
+  },
+  {
+    "barcode": "6152110057178",
+    "name": "ELEX PEANUTS",
+    "oldPrice": 3.5,
+    "newPrice": 3.5,
+    "weight": null
+  },
+  {
+    "barcode": "3275920039158",
+    "name": "dried thyme",
+    "oldPrice": 1,
+    "newPrice": 1,
+    "weight": null
+  },
+  {
+    "barcode": "3275920039165",
+    "name": "DUCROS CURRY POWDER 25G",
+    "oldPrice": 0.7,
+    "newPrice": 0.7,
+    "weight": null
+  },
+  {
+    "barcode": "5029788162637",
+    "name": "AS WHOLE OGBONO",
+    "oldPrice": 2.3,
+    "newPrice": 2.3,
+    "weight": null
+  },
+  {
+    "barcode": "5029788178980",
+    "name": "DRIED IRU 100G",
+    "oldPrice": 1.99,
+    "newPrice": 1.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788167236",
+    "name": "AS WHOLE CRAY FISH",
+    "oldPrice": 1.99,
+    "newPrice": 1.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "5029788170007",
+    "name": "Utazi Leafs",
+    "oldPrice": 1.39,
+    "newPrice": 1.39,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "5029788159736",
+    "name": "AS PEPPER SOUP MIX",
+    "oldPrice": 1.99,
+    "newPrice": 1.99,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "5029788157558",
+    "name": "AF DRIED OKAZI LEAVES",
+    "oldPrice": 1.39,
+    "newPrice": 1.39,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "5029788179048",
+    "name": "GROUND NUT 200G",
+    "oldPrice": 2.69,
+    "newPrice": 2.69,
+    "weight": null
+  },
+  {
+    "barcode": "5029788157527",
+    "name": "AF GROUND OGBONO",
+    "oldPrice": 1.97,
+    "newPrice": 1.97,
+    "weight": null
+  },
+  {
+    "barcode": "5029788157510",
+    "name": "AFRICAN SUN GROUND HOT PEPPER",
+    "oldPrice": 1.75,
+    "newPrice": 1.75,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "5029788167113",
+    "name": "AFRICAN SUN GROUND CRAYFISH",
+    "oldPrice": 2.3,
+    "newPrice": 2.3,
+    "weight": null
+  },
+  {
+    "barcode": "5029788167090",
+    "name": "Dried Efirin Scent Leaf",
+    "oldPrice": 1.7,
+    "newPrice": 1.7,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "5029788172667",
+    "name": "SMOKED CATFISH FILLET",
+    "oldPrice": 3.49,
+    "newPrice": 3.49,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "5029788169469",
+    "name": "AFRICA FINEST DRIED ANCHOVIES 80G",
+    "oldPrice": 1.9,
+    "newPrice": 1.9,
+    "weight": null
+  },
+  {
+    "barcode": "5029788179000",
+    "name": "AS CRUSHED CHILLI 100G",
+    "oldPrice": 1.75,
+    "newPrice": 1.75,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "5029788172681",
+    "name": "BONGA FILLET ( SHAWA)",
+    "oldPrice": 3.09,
+    "newPrice": 3.09,
+    "weight": null
+  },
+  {
+    "barcode": "5029788170069",
+    "name": "AFRICA FINEST WHOLE SMOKED PRAWN",
+    "oldPrice": 2.79,
+    "newPrice": 2.79,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "5029788169940",
+    "name": "AF GROUND OGBONO 80G",
+    "oldPrice": 2.15,
+    "newPrice": 2.15,
+    "weight": null
+  },
+  {
+    "barcode": "5029788170328",
+    "name": "WHOLE EGUSI",
+    "oldPrice": 2.3,
+    "newPrice": 2.3,
+    "weight": null
+  },
+  {
+    "barcode": "5029788169629",
+    "name": "WHOLE CRAYFISH",
+    "oldPrice": 3.29,
+    "newPrice": 3.29,
+    "weight": null
+  },
+  {
+    "barcode": "507986000654",
+    "name": "AF UZIZA LEAVES",
+    "oldPrice": 1.65,
+    "newPrice": 1.65,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "5029788170021",
+    "name": "PEPER SOUP MIX",
+    "oldPrice": 1.69,
+    "newPrice": 1.69,
+    "weight": null
+  },
+  {
+    "barcode": "5029788170120",
+    "name": "AF STOCK FISH TUSK",
+    "oldPrice": 3.99,
+    "newPrice": 3.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "5029788170229",
+    "name": "AF STOCK FISH FILLET",
+    "oldPrice": 3.99,
+    "newPrice": 3.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "5029788170182",
+    "name": "AF STOCK FISH COD",
+    "oldPrice": 3.99,
+    "newPrice": 3.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "5029788169704",
+    "name": "AF GROUND EGUSI 100G",
+    "oldPrice": 1.99,
+    "newPrice": 1.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788168837",
+    "name": "A F PURE PALM OIL 2LTR",
+    "oldPrice": 8.99,
+    "newPrice": 8.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788168851",
+    "name": "AF PURE PALM OIL 1L",
+    "oldPrice": 4.5,
+    "newPrice": 4.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788168875",
+    "name": "AF PALM OIL",
+    "oldPrice": 2.29,
+    "newPrice": 2.29,
+    "weight": null
+  },
+  {
+    "barcode": "5029788154687",
+    "name": "TS PALM OIL",
+    "oldPrice": 2.5,
+    "newPrice": 2.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788169889",
+    "name": "AF GROUND HOT PEPPER",
+    "oldPrice": 1.75,
+    "newPrice": 1.99,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "5029788169803",
+    "name": "AF G PRAWN",
+    "oldPrice": 2.7,
+    "newPrice": 2.7,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "5029788170519",
+    "name": "AF GROUND OGBONO",
+    "oldPrice": 1.97,
+    "newPrice": 1.97,
+    "weight": null
+  },
+  {
+    "barcode": "5029788170380",
+    "name": "WHOLEHOTPEPPER",
+    "oldPrice": 1.75,
+    "newPrice": 1.75,
+    "weight": null
+  },
+  {
+    "barcode": "5029788170267",
+    "name": "SMOKED TILAPIA FILLET",
+    "oldPrice": 3.49,
+    "newPrice": 3.49,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "5029788169568",
+    "name": "SMOKED CAT FISH FILLET",
+    "oldPrice": 3.49,
+    "newPrice": 3.49,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "5029788157480",
+    "name": "AFRICAN BITTER LEAVES 25G",
+    "oldPrice": 1.5,
+    "newPrice": 1.5,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "5029788167441",
+    "name": "TSUN COCONUT PEANUT5029788167441",
+    "oldPrice": 2.3,
+    "newPrice": 2.5,
+    "weight": null
+  },
+  {
+    "barcode": "5029788186985",
+    "name": "AF CHIN CHIN 500G",
+    "oldPrice": 3.99,
+    "newPrice": 3.99,
+    "weight": null
+  },
+  {
+    "barcode": "5029788160664",
+    "name": "TROPICAL SUN PENCOCO 330GMS",
+    "oldPrice": 3.3,
+    "newPrice": 3.3,
+    "weight": null
+  },
+  {
+    "barcode": "5029788181973",
+    "name": "AF CRUNCHY ROASTED PEANUTS 150G",
+    "oldPrice": 1.99,
+    "newPrice": 1.99,
+    "weight": null
+  },
+  {
+    "barcode": "2000000000145",
+    "name": "PUNA YAM",
+    "oldPrice": 3.5,
+    "newPrice": 3,
+    "weight": "1kg"
+  },
+  {
+    "barcode": "2000000000510",
+    "name": "HENKO LEG HCF",
+    "oldPrice": 5,
+    "newPrice": 5,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "2000000000190",
+    "name": "Hot Peppers ( Dutch)",
+    "oldPrice": 10.99,
+    "newPrice": 12.99,
+    "weight": "500g"
+  },
+  {
+    "barcode": "2000000000022",
+    "name": "Ripped Plantain",
+    "oldPrice": 3,
+    "newPrice": 3,
+    "weight": "1kg"
+  },
+  {
+    "barcode": "2000000000039",
+    "name": "Sweet Potato",
+    "oldPrice": 5.5,
+    "newPrice": 6.99,
+    "weight": "1kg"
+  },
+  {
+    "barcode": "2000000000176",
+    "name": "Red Long Peppers",
+    "oldPrice": 6.5,
+    "newPrice": 4.99,
+    "weight": "500g"
+  },
+  {
+    "barcode": "2000000000169",
+    "name": "Bell Red Peppers",
+    "oldPrice": 3.5,
+    "newPrice": 3.99,
+    "weight": "500g"
+  },
+  {
+    "barcode": "2000000000152",
+    "name": "OKRA",
+    "oldPrice": 8.5,
+    "newPrice": 8.99,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "2000000000138",
+    "name": "Ginger (Uganda",
+    "oldPrice": 4,
+    "newPrice": 5.5,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "2000000000121",
+    "name": "Green Peppers (Bawa)",
+    "oldPrice": 4.99,
+    "newPrice": 5.5,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "2000000000114",
+    "name": "Green Plantain",
+    "oldPrice": 2.5,
+    "newPrice": 2.5,
+    "weight": "1kg"
+  },
+  {
+    "barcode": "2000000000107",
+    "name": "ONIONS PER KG",
+    "oldPrice": 1.99,
+    "newPrice": 2.5,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "2000000000091",
+    "name": "Chilli Small Red Pepper Tatashe",
+    "oldPrice": 7.99,
+    "newPrice": 6.99,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "2000000000084",
+    "name": "Garlic",
+    "oldPrice": 5.5,
+    "newPrice": 5.5,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "2000000000077",
+    "name": "cocoyam",
+    "oldPrice": 5,
+    "newPrice": 6.5,
+    "weight": "1kg"
+  },
+  {
+    "barcode": "2000000000060",
+    "name": "BREEDER LEG",
+    "oldPrice": 4.8,
+    "newPrice": 4.8,
+    "weight": "1kg"
+  },
+  {
+    "barcode": "2000000000503",
+    "name": "LIVER",
+    "oldPrice": 4,
+    "newPrice": 4,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "2000000000053",
+    "name": "waterleaf vegetable",
+    "oldPrice": 7.99,
+    "newPrice": 10.99,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "2000000000046",
+    "name": "UBE PEAR",
+    "oldPrice": 14.5,
+    "newPrice": 14.5,
+    "weight": "1kg"
+  },
+  {
+    "barcode": "2000000000497",
+    "name": "Hake Fish",
+    "oldPrice": 7.5,
+    "newPrice": 7.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "2000000000480",
+    "name": "Yellow Croaker Fish",
+    "oldPrice": 7.5,
+    "newPrice": 7.5,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "739601507655",
+    "name": "HONEY BEANS",
+    "oldPrice": 8,
+    "newPrice": 7,
+    "weight": null
+  },
+  {
+    "barcode": "7141043776347",
+    "name": "CAT FISH",
+    "oldPrice": 11.99,
+    "newPrice": 5.99,
+    "weight": "per kg"
+  },
+  {
+    "barcode": "5029788192986",
+    "name": "TS EVAPORATED MILK",
+    "oldPrice": 1.99,
+    "newPrice": 1.99,
+    "weight": null
+  },
+  {
+    "barcode": "739601507662",
+    "name": "HONEY BEANS 4KG",
+    "oldPrice": 16,
+    "newPrice": 15,
+    "weight": null
+  },
+  {
+    "barcode": "6154000011291",
+    "name": "knorr chicken",
+    "oldPrice": 3,
+    "newPrice": 3.5,
+    "weight": null
+  },
+  {
+    "barcode": "2000000000343",
+    "name": "BAWA BIG per box",
+    "oldPrice": 18,
+    "newPrice": 18,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "2000000000336",
+    "name": "PEPPER scotch bonnet per box",
+    "oldPrice": 27,
+    "newPrice": 27,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "2000000000435",
+    "name": "Small Red Pepper Tatashes box",
+    "oldPrice": 22,
+    "newPrice": 22,
+    "weight": "per bunch"
+  },
+  {
+    "barcode": "2000000000428",
+    "name": "Tomatoes box",
+    "oldPrice": 15,
+    "newPrice": 16,
+    "weight": "1kg"
+  }
+]

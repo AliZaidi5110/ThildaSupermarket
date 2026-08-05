@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import { STORE } from "@/lib/store";
+import { pageOpenGraph } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageOpenGraph({
   title: "Delivery & Returns",
-  description: `Delivery and returns policy for ${STORE.name}, Aberdeen.`,
-};
+  description: `Delivery and returns for ${STORE.name}, Aberdeen — free delivery over £${STORE.freeDeliveryThreshold}, or collect from Torry.`,
+  path: "/delivery",
+});
 
 export default function DeliveryPage() {
   return (
