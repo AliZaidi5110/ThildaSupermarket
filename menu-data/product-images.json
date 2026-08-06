@@ -70,9 +70,19 @@
     "imageUrl": "/images/products/full/af-pure-palm-oil-1l-800.webp"
   },
   {
+    "name": "AF STOCK FISH COD",
+    "slug": "af-stock-fish-cod",
+    "imageUrl": "/images/products/full/af-stock-fish-cod-800.webp"
+  },
+  {
     "name": "AF STOCK FISH FILLET",
     "slug": "af-stock-fish-fillet",
     "imageUrl": "/images/products/full/af-stock-fish-fillet-800.webp"
+  },
+  {
+    "name": "AF STOCK FISH TUSK",
+    "slug": "af-stock-fish-tusk",
+    "imageUrl": "/images/products/full/af-stock-fish-tusk-800.webp"
   },
   {
     "name": "AF UZIZA LEAVES",
@@ -96,13 +106,13 @@
   },
   {
     "name": "ALL PURPOSE SEASONING",
-    "slug": "all-purpose-seasoning",
-    "imageUrl": "/images/products/full/all-purpose-seasoning-800.webp"
+    "slug": "all-purpose-seasoning-2",
+    "imageUrl": "/images/products/full/all-purpose-seasoning-2-800.webp"
   },
   {
     "name": "ALL PURPOSE SEASONING",
-    "slug": "all-purpose-seasoning-2",
-    "imageUrl": "/images/products/full/all-purpose-seasoning-2-800.webp"
+    "slug": "all-purpose-seasoning",
+    "imageUrl": "/images/products/full/all-purpose-seasoning-800.webp"
   },
   {
     "name": "AMSTEL MALT",
@@ -136,18 +146,23 @@
   },
   {
     "name": "AYOOLA POUNDO",
-    "slug": "ayoola-poundo",
-    "imageUrl": "/images/products/full/ayoola-poundo-800.webp"
+    "slug": "ayoola-poundo-2",
+    "imageUrl": "/images/products/full/ayoola-poundo-2-800.webp"
   },
   {
     "name": "AYOOLA POUNDO",
-    "slug": "ayoola-poundo-2",
-    "imageUrl": "/images/products/full/ayoola-poundo-2-800.webp"
+    "slug": "ayoola-poundo",
+    "imageUrl": "/images/products/full/ayoola-poundo-800.webp"
   },
   {
     "name": "AYOOLA POUNDO YAM FLOUR",
     "slug": "ayoola-poundo-yam-flour",
     "imageUrl": "/images/products/full/ayoola-poundo-yam-flour-800.webp"
+  },
+  {
+    "name": "Abacha",
+    "slug": "abacha",
+    "imageUrl": "/images/products/full/abacha-800.webp"
   },
   {
     "name": "Assorted Meats",
@@ -240,6 +255,11 @@
     "imageUrl": "/images/products/full/caribbean-hot-curry-powder-800.webp"
   },
   {
+    "name": "CASERA APPLE",
+    "slug": "casera-apple",
+    "imageUrl": "/images/products/full/casera-apple-800.webp"
+  },
+  {
     "name": "CASSAVA DOUGH",
     "slug": "cassava-dough",
     "imageUrl": "/images/products/full/cassava-dough-800.webp"
@@ -268,6 +288,11 @@
     "name": "CORNED BEEF",
     "slug": "corned-beef",
     "imageUrl": "/images/products/full/corned-beef-800.webp"
+  },
+  {
+    "name": "COWFOOT BONELESS 1KG",
+    "slug": "cowfoot-boneless-1kg",
+    "imageUrl": "/images/products/full/cowfoot-boneless-1kg-800.webp"
   },
   {
     "name": "CRUNCHY BBQ PEANUTS",
@@ -330,6 +355,11 @@
     "imageUrl": "/images/products/full/ducros-curry-powder-25g-800.webp"
   },
   {
+    "name": "Dried Efirin Scent Leaf",
+    "slug": "dried-efirin-scent-leaf",
+    "imageUrl": "/images/products/full/dried-efirin-scent-leaf-800.webp"
+  },
+  {
     "name": "EASY COOK",
     "slug": "easy-cook",
     "imageUrl": "/images/products/full/easy-cook-800.webp"
@@ -341,13 +371,13 @@
   },
   {
     "name": "EASY COOK RICE 5KG",
-    "slug": "easy-cook-rice-5kg",
-    "imageUrl": "/images/products/full/easy-cook-rice-5kg-800.webp"
+    "slug": "easy-cook-rice-5kg-2",
+    "imageUrl": "/images/products/full/easy-cook-rice-5kg-2-800.webp"
   },
   {
     "name": "EASY COOK RICE 5KG",
-    "slug": "easy-cook-rice-5kg-2",
-    "imageUrl": "/images/products/full/easy-cook-rice-5kg-2-800.webp"
+    "slug": "easy-cook-rice-5kg",
+    "imageUrl": "/images/products/full/easy-cook-rice-5kg-800.webp"
   },
   {
     "name": "EGGS",
@@ -411,13 +441,13 @@
   },
   {
     "name": "GOLDEN MORN",
-    "slug": "golden-morn-2",
-    "imageUrl": "/images/products/full/golden-morn-2-800.webp"
+    "slug": "golden-morn",
+    "imageUrl": "/images/products/full/golden-morn-800.webp"
   },
   {
     "name": "GOLDEN MORN",
-    "slug": "golden-morn",
-    "imageUrl": "/images/products/full/golden-morn-800.webp"
+    "slug": "golden-morn-2",
+    "imageUrl": "/images/products/full/golden-morn-2-800.webp"
   },
   {
     "name": "GOLDEN SEMOVITA",
@@ -431,13 +461,13 @@
   },
   {
     "name": "GROUND CRAYFISH",
-    "slug": "ground-crayfish-4",
-    "imageUrl": "/images/products/full/ground-crayfish-4-800.webp"
+    "slug": "ground-crayfish-2",
+    "imageUrl": "/images/products/full/ground-crayfish-2-800.webp"
   },
   {
     "name": "GROUND CRAYFISH",
-    "slug": "ground-crayfish-2",
-    "imageUrl": "/images/products/full/ground-crayfish-2-800.webp"
+    "slug": "ground-crayfish-3",
+    "imageUrl": "/images/products/full/ground-crayfish-3-800.webp"
   },
   {
     "name": "GROUND CRAYFISH",
@@ -446,8 +476,8 @@
   },
   {
     "name": "GROUND CRAYFISH",
-    "slug": "ground-crayfish-3",
-    "imageUrl": "/images/products/full/ground-crayfish-3-800.webp"
+    "slug": "ground-crayfish-4",
+    "imageUrl": "/images/products/full/ground-crayfish-4-800.webp"
   },
   {
     "name": "GROUND EGUSI",
@@ -458,6 +488,11 @@
     "name": "GROUND OKRA",
     "slug": "ground-okra",
     "imageUrl": "/images/products/full/ground-okra-800.webp"
+  },
+  {
+    "name": "Goat bone Cube",
+    "slug": "goat-bone-cube",
+    "imageUrl": "/images/products/full/goat-bone-cube-800.webp"
   },
   {
     "name": "Goat boneless meat",
@@ -481,13 +516,13 @@
   },
   {
     "name": "HENKO WHOLE HARD CHICKEN",
-    "slug": "henko-whole-hard-chicken-2",
-    "imageUrl": "/images/products/full/henko-whole-hard-chicken-2-800.webp"
+    "slug": "henko-whole-hard-chicken",
+    "imageUrl": "/images/products/full/henko-whole-hard-chicken-800.webp"
   },
   {
     "name": "HENKO WHOLE HARD CHICKEN",
-    "slug": "henko-whole-hard-chicken",
-    "imageUrl": "/images/products/full/henko-whole-hard-chicken-800.webp"
+    "slug": "henko-whole-hard-chicken-2",
+    "imageUrl": "/images/products/full/henko-whole-hard-chicken-2-800.webp"
   },
   {
     "name": "HONEY BEANS",
@@ -511,13 +546,13 @@
   },
   {
     "name": "HONEYWELL SEMOLINA",
-    "slug": "honeywell-semolina-2",
-    "imageUrl": "/images/products/full/honeywell-semolina-2-800.webp"
+    "slug": "honeywell-semolina",
+    "imageUrl": "/images/products/full/honeywell-semolina-800.webp"
   },
   {
     "name": "HONEYWELL SEMOLINA",
-    "slug": "honeywell-semolina",
-    "imageUrl": "/images/products/full/honeywell-semolina-800.webp"
+    "slug": "honeywell-semolina-2",
+    "imageUrl": "/images/products/full/honeywell-semolina-2-800.webp"
   },
   {
     "name": "HOT AND SPICY SEASONING",
@@ -680,6 +715,11 @@
     "imageUrl": "/images/products/full/lady-b-custard-800.webp"
   },
   {
+    "name": "MACKEREL FISH 4",
+    "slug": "mackerel-fish-4",
+    "imageUrl": "/images/products/full/mackerel-fish-4-800.webp"
+  },
+  {
     "name": "MACKEREL FISH PACK OF 3",
     "slug": "mackerel-fish-pack-of-3",
     "imageUrl": "/images/products/full/mackerel-fish-pack-of-3-800.webp"
@@ -738,6 +778,11 @@
     "name": "NASTLE CERELAC MIXED FRUITS 1KG",
     "slug": "nastle-cerelac-mixed-fruits-1kg",
     "imageUrl": "/images/products/full/nastle-cerelac-mixed-fruits-1kg-800.webp"
+  },
+  {
+    "name": "NESTLE CERELAC 1KG H&W",
+    "slug": "nestle-cerelac-1kg-h-and-w",
+    "imageUrl": "/images/products/full/nestle-cerelac-1kg-h-and-w-800.webp"
   },
   {
     "name": "NESTLE CERELAC 1ST 1ST CEREAL 1KG",
@@ -820,6 +865,11 @@
     "imageUrl": "/images/products/full/onion-chicken-noodles-800.webp"
   },
   {
+    "name": "ONION CHICKEN NOODLES half",
+    "slug": "onion-chicken-noodles-half",
+    "imageUrl": "/images/products/full/onion-chicken-noodles-half-800.webp"
+  },
+  {
     "name": "OSOMBEST BROWN BEANS",
     "slug": "osombest-brown-beans",
     "imageUrl": "/images/products/full/osombest-brown-beans-800.webp"
@@ -836,13 +886,13 @@
   },
   {
     "name": "PALM OIL",
-    "slug": "palm-oil-2",
-    "imageUrl": "/images/products/full/palm-oil-2-800.webp"
+    "slug": "palm-oil",
+    "imageUrl": "/images/products/full/palm-oil-800.webp"
   },
   {
     "name": "PALM OIL",
-    "slug": "palm-oil",
-    "imageUrl": "/images/products/full/palm-oil-800.webp"
+    "slug": "palm-oil-2",
+    "imageUrl": "/images/products/full/palm-oil-2-800.webp"
   },
   {
     "name": "PEAK EVAPORATED MILK",
@@ -965,6 +1015,11 @@
     "imageUrl": "/images/products/full/smoked-catfish-fillet-800.webp"
   },
   {
+    "name": "SMOKED TILAPIA FILLET",
+    "slug": "smoked-tilapia-fillet",
+    "imageUrl": "/images/products/full/smoked-tilapia-fillet-800.webp"
+  },
+  {
     "name": "STOCKFISH TRIMMING",
     "slug": "stockfish-trimming",
     "imageUrl": "/images/products/full/stockfish-trimming-800.webp"
@@ -1085,6 +1140,11 @@
     "imageUrl": "/images/products/full/ts-coarse-black-pepper-800.webp"
   },
   {
+    "name": "TS CURRY GOAT SEASONING 100G",
+    "slug": "ts-curry-goat-seasoning-100g",
+    "imageUrl": "/images/products/full/ts-curry-goat-seasoning-100g-800.webp"
+  },
+  {
     "name": "TS CURRY GOAT SEASONING 500G",
     "slug": "ts-curry-goat-seasoning-500g",
     "imageUrl": "/images/products/full/ts-curry-goat-seasoning-500g-800.webp"
@@ -1195,6 +1255,11 @@
     "imageUrl": "/images/products/full/turkey-wings-800.webp"
   },
   {
+    "name": "Tilapia steak fish",
+    "slug": "tilapia-steak-fish",
+    "imageUrl": "/images/products/full/tilapia-steak-fish-800.webp"
+  },
+  {
     "name": "Tropical Sun Milk Pounder",
     "slug": "tropical-sun-milk-pounder",
     "imageUrl": "/images/products/full/tropical-sun-milk-pounder-800.webp"
@@ -1231,13 +1296,18 @@
   },
   {
     "name": "WHOLE EGUSI",
+    "slug": "whole-egusi",
+    "imageUrl": "/images/products/full/whole-egusi-800.webp"
+  },
+  {
+    "name": "WHOLE EGUSI",
     "slug": "whole-egusi-2",
     "imageUrl": "/images/products/full/whole-egusi-2-800.webp"
   },
   {
-    "name": "WHOLE EGUSI",
-    "slug": "whole-egusi",
-    "imageUrl": "/images/products/full/whole-egusi-800.webp"
+    "name": "WHOLE TURKEY FULL WINGS",
+    "slug": "whole-turkey-full-wings",
+    "imageUrl": "/images/products/full/whole-turkey-full-wings-800.webp"
   },
   {
     "name": "WHOLE WHEAT",
@@ -1393,6 +1463,11 @@
     "name": "ofada rice",
     "slug": "ofada-rice",
     "imageUrl": "/images/products/full/ofada-rice-800.webp"
+  },
+  {
+    "name": "ogiri",
+    "slug": "ogiri",
+    "imageUrl": "/images/products/full/ogiri-800.webp"
   },
   {
     "name": "red long pepper per box",
