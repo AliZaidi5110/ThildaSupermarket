@@ -34,5 +34,11 @@
     "slug": "relaxer",
     "imageUrl": "/images/products/full/relaxer-800.webp",
     "label": "Relaxer kit"
+  },
+  {
+    "name": "TETMOSOL MEDICATED SOAP",
+    "slug": "tetmosol-medicated-soap",
+    "imageUrl": "/images/products/full/tetmosol-medicated-soap-800.webp",
+    "label": "Tetmosol Medicated Soap (Gemini)"
   }
 ]

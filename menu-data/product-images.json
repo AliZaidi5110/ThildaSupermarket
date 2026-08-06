@@ -1096,13 +1096,13 @@
   },
   {
     "name": "PALM OIL",
-    "slug": "palm-oil-2",
-    "imageUrl": "/images/products/full/palm-oil-2-800.webp"
+    "slug": "palm-oil",
+    "imageUrl": "/images/products/full/palm-oil-800.webp"
   },
   {
     "name": "PALM OIL",
-    "slug": "palm-oil",
-    "imageUrl": "/images/products/full/palm-oil-800.webp"
+    "slug": "palm-oil-2",
+    "imageUrl": "/images/products/full/palm-oil-2-800.webp"
   },
   {
     "name": "PANGASIUS STEAKS",
@@ -1646,13 +1646,13 @@
   },
   {
     "name": "WHOLE EGUSI",
-    "slug": "whole-egusi",
-    "imageUrl": "/images/products/full/whole-egusi-800.webp"
+    "slug": "whole-egusi-2",
+    "imageUrl": "/images/products/full/whole-egusi-2-800.webp"
   },
   {
     "name": "WHOLE EGUSI",
-    "slug": "whole-egusi-2",
-    "imageUrl": "/images/products/full/whole-egusi-2-800.webp"
+    "slug": "whole-egusi",
+    "imageUrl": "/images/products/full/whole-egusi-800.webp"
   },
   {
     "name": "WHOLE TURKEY FULL WINGS",
@@ -1701,13 +1701,13 @@
   },
   {
     "name": "ZOMI PALM OIL",
-    "slug": "zomi-palm-oil",
-    "imageUrl": "/images/products/full/zomi-palm-oil-800.webp"
+    "slug": "zomi-palm-oil-2",
+    "imageUrl": "/images/products/full/zomi-palm-oil-2-800.webp"
   },
   {
     "name": "ZOMI PALM OIL",
-    "slug": "zomi-palm-oil-2",
-    "imageUrl": "/images/products/full/zomi-palm-oil-2-800.webp"
+    "slug": "zomi-palm-oil",
+    "imageUrl": "/images/products/full/zomi-palm-oil-800.webp"
   },
   {
     "name": "aani bay leaves",
