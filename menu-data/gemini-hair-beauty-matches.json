@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Lagos Braid Expression",
+    "slug": "lagos-braid-expression",
+    "imageUrl": "/images/products/full/lagos-braid-expression-800.webp",
+    "label": "Lagos Braid Expression (standard)"
+  },
+  {
+    "name": "Lagos Braid Expression 3X pre stre...",
+    "slug": "lagos-braid-expression-3x-pre-stre",
+    "imageUrl": "/images/products/full/lagos-braid-expression-3x-pre-stre-800.webp",
+    "label": "Lagos Braid Expression 3X"
+  },
+  {
+    "name": "Lagos Braid Expression 2x pre stre...",
+    "slug": "lagos-braid-expression-2x-pre-stre",
+    "imageUrl": "/images/products/full/lagos-braid-expression-2x-pre-stre-800.webp",
+    "label": "Lagos Braid Expression 2x (from standard)"
+  },
+  {
+    "name": "ULTRA BRAID EXPRESSION",
+    "slug": "ultra-braid-expression",
+    "imageUrl": "/images/products/full/ultra-braid-expression-800.webp",
+    "label": "Ultra Braid Expression"
+  },
+  {
+    "name": "TURA SOAP",
+    "slug": "tura-soap",
+    "imageUrl": "/images/products/full/tura-soap-800.webp",
+    "label": "Tura Soap"
+  },
+  {
+    "name": "RELAXER",
+    "slug": "relaxer",
+    "imageUrl": "/images/products/full/relaxer-800.webp",
+    "label": "Relaxer kit"
+  }
+]

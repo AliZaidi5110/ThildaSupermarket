@@ -76,13 +76,13 @@
   },
   {
     "name": "AF GROUND OGBONO",
-    "slug": "af-ground-ogbono-2",
-    "imageUrl": "/images/products/full/af-ground-ogbono-2-800.webp"
+    "slug": "af-ground-ogbono",
+    "imageUrl": "/images/products/full/af-ground-ogbono-800.webp"
   },
   {
     "name": "AF GROUND OGBONO",
-    "slug": "af-ground-ogbono",
-    "imageUrl": "/images/products/full/af-ground-ogbono-800.webp"
+    "slug": "af-ground-ogbono-2",
+    "imageUrl": "/images/products/full/af-ground-ogbono-2-800.webp"
   },
   {
     "name": "AF GROUND OGBONO 80G",
@@ -146,13 +146,13 @@
   },
   {
     "name": "ALL PURPOSE SEASONING",
-    "slug": "all-purpose-seasoning",
-    "imageUrl": "/images/products/full/all-purpose-seasoning-800.webp"
+    "slug": "all-purpose-seasoning-2",
+    "imageUrl": "/images/products/full/all-purpose-seasoning-2-800.webp"
   },
   {
     "name": "ALL PURPOSE SEASONING",
-    "slug": "all-purpose-seasoning-2",
-    "imageUrl": "/images/products/full/all-purpose-seasoning-2-800.webp"
+    "slug": "all-purpose-seasoning",
+    "imageUrl": "/images/products/full/all-purpose-seasoning-800.webp"
   },
   {
     "name": "AMSTEL MALT",
@@ -331,13 +331,13 @@
   },
   {
     "name": "CAT FISH",
-    "slug": "cat-fish-2",
-    "imageUrl": "/images/products/full/cat-fish-2-800.webp"
+    "slug": "cat-fish",
+    "imageUrl": "/images/products/full/cat-fish-800.webp"
   },
   {
     "name": "CAT FISH",
-    "slug": "cat-fish",
-    "imageUrl": "/images/products/full/cat-fish-800.webp"
+    "slug": "cat-fish-2",
+    "imageUrl": "/images/products/full/cat-fish-2-800.webp"
   },
   {
     "name": "CHICKEN DRUMSTICKS",
@@ -361,13 +361,13 @@
   },
   {
     "name": "CORN DOUGH",
-    "slug": "corn-dough",
-    "imageUrl": "/images/products/full/corn-dough-800.webp"
+    "slug": "corn-dough-2",
+    "imageUrl": "/images/products/full/corn-dough-2-800.webp"
   },
   {
     "name": "CORN DOUGH",
-    "slug": "corn-dough-2",
-    "imageUrl": "/images/products/full/corn-dough-2-800.webp"
+    "slug": "corn-dough",
+    "imageUrl": "/images/products/full/corn-dough-800.webp"
   },
   {
     "name": "CORNED BEEF",
@@ -666,13 +666,13 @@
   },
   {
     "name": "HECH&MAX FOODS CRAYFISH",
-    "slug": "hech-and-max-foods-crayfish",
-    "imageUrl": "/images/products/full/hech-and-max-foods-crayfish-800.webp"
+    "slug": "hech-and-max-foods-crayfish-2",
+    "imageUrl": "/images/products/full/hech-and-max-foods-crayfish-2-800.webp"
   },
   {
     "name": "HECH&MAX FOODS CRAYFISH",
-    "slug": "hech-and-max-foods-crayfish-2",
-    "imageUrl": "/images/products/full/hech-and-max-foods-crayfish-2-800.webp"
+    "slug": "hech-and-max-foods-crayfish",
+    "imageUrl": "/images/products/full/hech-and-max-foods-crayfish-800.webp"
   },
   {
     "name": "HENKO WHOLE HARD CHICKEN",
@@ -885,6 +885,21 @@
     "imageUrl": "/images/products/full/lady-b-custard-800.webp"
   },
   {
+    "name": "Lagos Braid Expression",
+    "slug": "lagos-braid-expression",
+    "imageUrl": "/images/products/full/lagos-braid-expression-800.webp"
+  },
+  {
+    "name": "Lagos Braid Expression 2x pre stre...",
+    "slug": "lagos-braid-expression-2x-pre-stre",
+    "imageUrl": "/images/products/full/lagos-braid-expression-2x-pre-stre-800.webp"
+  },
+  {
+    "name": "Lagos Braid Expression 3X pre stre...",
+    "slug": "lagos-braid-expression-3x-pre-stre",
+    "imageUrl": "/images/products/full/lagos-braid-expression-3x-pre-stre-800.webp"
+  },
+  {
     "name": "MACKEREL FISH 4",
     "slug": "mackerel-fish-4",
     "imageUrl": "/images/products/full/mackerel-fish-4-800.webp"
@@ -1081,13 +1096,13 @@
   },
   {
     "name": "PALM OIL",
-    "slug": "palm-oil",
-    "imageUrl": "/images/products/full/palm-oil-800.webp"
+    "slug": "palm-oil-2",
+    "imageUrl": "/images/products/full/palm-oil-2-800.webp"
   },
   {
     "name": "PALM OIL",
-    "slug": "palm-oil-2",
-    "imageUrl": "/images/products/full/palm-oil-2-800.webp"
+    "slug": "palm-oil",
+    "imageUrl": "/images/products/full/palm-oil-800.webp"
   },
   {
     "name": "PANGASIUS STEAKS",
@@ -1183,6 +1198,11 @@
     "name": "READY MADE FUFU",
     "slug": "ready-made-fufu",
     "imageUrl": "/images/products/full/ready-made-fufu-800.webp"
+  },
+  {
+    "name": "RELAXER",
+    "slug": "relaxer",
+    "imageUrl": "/images/products/full/relaxer-800.webp"
   },
   {
     "name": "Red Long Peppers",
@@ -1550,6 +1570,11 @@
     "imageUrl": "/images/products/full/tsun-bean-flour-15kg-800.webp"
   },
   {
+    "name": "TURA SOAP",
+    "slug": "tura-soap",
+    "imageUrl": "/images/products/full/tura-soap-800.webp"
+  },
+  {
     "name": "TURKEY GIZZARD",
     "slug": "turkey-gizzard",
     "imageUrl": "/images/products/full/turkey-gizzard-800.webp"
@@ -1578,6 +1603,11 @@
     "name": "Tropical Sun Milk Pounder",
     "slug": "tropical-sun-milk-pounder",
     "imageUrl": "/images/products/full/tropical-sun-milk-pounder-800.webp"
+  },
+  {
+    "name": "ULTRA BRAID EXPRESSION",
+    "slug": "ultra-braid-expression",
+    "imageUrl": "/images/products/full/ultra-braid-expression-800.webp"
   },
   {
     "name": "UNIFRESH PALM SOUP BIG",
@@ -1671,13 +1701,13 @@
   },
   {
     "name": "ZOMI PALM OIL",
-    "slug": "zomi-palm-oil-2",
-    "imageUrl": "/images/products/full/zomi-palm-oil-2-800.webp"
+    "slug": "zomi-palm-oil",
+    "imageUrl": "/images/products/full/zomi-palm-oil-800.webp"
   },
   {
     "name": "ZOMI PALM OIL",
-    "slug": "zomi-palm-oil",
-    "imageUrl": "/images/products/full/zomi-palm-oil-800.webp"
+    "slug": "zomi-palm-oil-2",
+    "imageUrl": "/images/products/full/zomi-palm-oil-2-800.webp"
   },
   {
     "name": "aani bay leaves",
