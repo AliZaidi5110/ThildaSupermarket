@@ -48,10 +48,16 @@ public/images/atadana/
 public/images/eyio-drinks/
 public/images/sister-shops/
 
-# scrape scratch
+# scrape scratch / local browser profile
 menu-data/_shop-*.html
+menu-data/_bmp*.txt
+menu-data/_bmp*.html
+menu-data/_more-shops-log.txt
 menu-data/atadana-products.json
 menu-data/atadana-wp-products.json
+menu-data/more-shop-products.json
+menu-data/sister-shop-products.json
+.playwright-bmp-profile/
 
 # vercel
 .vercel

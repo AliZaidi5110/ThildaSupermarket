@@ -15,6 +15,11 @@
     "imageUrl": "/images/products/full/10kg-garri-ori-small-800.webp"
   },
   {
+    "name": "10kg garri STO SMALL",
+    "slug": "10kg-garri-sto-small",
+    "imageUrl": "/images/products/full/10kg-garri-sto-small-800.webp"
+  },
+  {
     "name": "A F PURE PALM OIL 2LTR",
     "slug": "a-f-pure-palm-oil-2ltr",
     "imageUrl": "/images/products/full/a-f-pure-palm-oil-2ltr-800.webp"
@@ -73,6 +78,11 @@
     "name": "AF GROUND OGBONO",
     "slug": "af-ground-ogbono",
     "imageUrl": "/images/products/full/af-ground-ogbono-800.webp"
+  },
+  {
+    "name": "AF GROUND OGBONO",
+    "slug": "af-ground-ogbono-2",
+    "imageUrl": "/images/products/full/af-ground-ogbono-2-800.webp"
   },
   {
     "name": "AF GROUND OGBONO 80G",
@@ -310,6 +320,11 @@
     "imageUrl": "/images/products/full/cassava-dough-800.webp"
   },
   {
+    "name": "CHICKEN DRUMSTICKS",
+    "slug": "chicken-drumsticks",
+    "imageUrl": "/images/products/full/chicken-drumsticks-800.webp"
+  },
+  {
     "name": "CINNAMON PEPPERMINT HERBAL TEA",
     "slug": "cinnamon-peppermint-herbal-tea",
     "imageUrl": "/images/products/full/cinnamon-peppermint-herbal-tea-800.webp"
@@ -431,13 +446,13 @@
   },
   {
     "name": "EASY COOK RICE 5KG",
-    "slug": "easy-cook-rice-5kg-2",
-    "imageUrl": "/images/products/full/easy-cook-rice-5kg-2-800.webp"
+    "slug": "easy-cook-rice-5kg",
+    "imageUrl": "/images/products/full/easy-cook-rice-5kg-800.webp"
   },
   {
     "name": "EASY COOK RICE 5KG",
-    "slug": "easy-cook-rice-5kg",
-    "imageUrl": "/images/products/full/easy-cook-rice-5kg-800.webp"
+    "slug": "easy-cook-rice-5kg-2",
+    "imageUrl": "/images/products/full/easy-cook-rice-5kg-2-800.webp"
   },
   {
     "name": "EGGS",
@@ -455,6 +470,11 @@
     "imageUrl": "/images/products/full/everyday-season-800.webp"
   },
   {
+    "name": "FAYROUZ half pack",
+    "slug": "fayrouz-half-pack",
+    "imageUrl": "/images/products/full/fayrouz-half-pack-800.webp"
+  },
+  {
     "name": "FF BUNS MIX",
     "slug": "ff-buns-mix",
     "imageUrl": "/images/products/full/ff-buns-mix-800.webp"
@@ -463,6 +483,11 @@
     "name": "Frozen iru",
     "slug": "frozen-iru",
     "imageUrl": "/images/products/full/frozen-iru-800.webp"
+  },
+  {
+    "name": "G EGUSI",
+    "slug": "g-egusi",
+    "imageUrl": "/images/products/full/g-egusi-800.webp"
   },
   {
     "name": "GARI",
@@ -506,13 +531,13 @@
   },
   {
     "name": "GOLDEN MORN",
-    "slug": "golden-morn-2",
-    "imageUrl": "/images/products/full/golden-morn-2-800.webp"
+    "slug": "golden-morn",
+    "imageUrl": "/images/products/full/golden-morn-800.webp"
   },
   {
     "name": "GOLDEN MORN",
-    "slug": "golden-morn",
-    "imageUrl": "/images/products/full/golden-morn-800.webp"
+    "slug": "golden-morn-2",
+    "imageUrl": "/images/products/full/golden-morn-2-800.webp"
   },
   {
     "name": "GOLDEN SEMOVITA",
@@ -525,9 +550,9 @@
     "imageUrl": "/images/products/full/grandios-pap-800.webp"
   },
   {
-    "name": "GROUND CRAYFISH",
-    "slug": "ground-crayfish-2",
-    "imageUrl": "/images/products/full/ground-crayfish-2-800.webp"
+    "name": "GRANDIOS Y PAP",
+    "slug": "grandios-y-pap",
+    "imageUrl": "/images/products/full/grandios-y-pap-800.webp"
   },
   {
     "name": "GROUND CRAYFISH",
@@ -543,6 +568,11 @@
     "name": "GROUND CRAYFISH",
     "slug": "ground-crayfish-3",
     "imageUrl": "/images/products/full/ground-crayfish-3-800.webp"
+  },
+  {
+    "name": "GROUND CRAYFISH",
+    "slug": "ground-crayfish-2",
+    "imageUrl": "/images/products/full/ground-crayfish-2-800.webp"
   },
   {
     "name": "GROUND EGUSI",
@@ -575,19 +605,24 @@
     "imageUrl": "/images/products/full/green-plantain-800.webp"
   },
   {
+    "name": "HALF BOX OF OKRA",
+    "slug": "half-box-of-okra",
+    "imageUrl": "/images/products/full/half-box-of-okra-800.webp"
+  },
+  {
     "name": "HALF PLANTAIN",
     "slug": "half-plantain",
     "imageUrl": "/images/products/full/half-plantain-800.webp"
   },
   {
     "name": "HECH&MAX FOODS CRAYFISH",
-    "slug": "hech-and-max-foods-crayfish-2",
-    "imageUrl": "/images/products/full/hech-and-max-foods-crayfish-2-800.webp"
+    "slug": "hech-and-max-foods-crayfish",
+    "imageUrl": "/images/products/full/hech-and-max-foods-crayfish-800.webp"
   },
   {
     "name": "HECH&MAX FOODS CRAYFISH",
-    "slug": "hech-and-max-foods-crayfish",
-    "imageUrl": "/images/products/full/hech-and-max-foods-crayfish-800.webp"
+    "slug": "hech-and-max-foods-crayfish-2",
+    "imageUrl": "/images/products/full/hech-and-max-foods-crayfish-2-800.webp"
   },
   {
     "name": "HENKO WHOLE HARD CHICKEN",
@@ -648,6 +683,11 @@
     "name": "Hamkaze Yellow Garri 2.5kg",
     "slug": "hamkaze-yellow-garri-2-5kg",
     "imageUrl": "/images/products/full/hamkaze-yellow-garri-2-5kg-800.webp"
+  },
+  {
+    "name": "Hamkaze kulikuli chip Spicy and Cr...",
+    "slug": "hamkaze-kulikuli-chip-spicy-and-cr",
+    "imageUrl": "/images/products/full/hamkaze-kulikuli-chip-spicy-and-cr-800.webp"
   },
   {
     "name": "Hamkaze ventures Ijebu Gari 1.5kg",
@@ -733,6 +773,11 @@
     "name": "Just African Poundo Yam",
     "slug": "just-african-poundo-yam",
     "imageUrl": "/images/products/full/just-african-poundo-yam-800.webp"
+  },
+  {
+    "name": "KILISHI",
+    "slug": "kilishi",
+    "imageUrl": "/images/products/full/kilishi-800.webp"
   },
   {
     "name": "KNOW AROMAT SEASONING",
@@ -995,6 +1040,11 @@
     "imageUrl": "/images/products/full/palm-oil-2-800.webp"
   },
   {
+    "name": "PANGASIUS STEAKS",
+    "slug": "pangasius-steaks",
+    "imageUrl": "/images/products/full/pangasius-steaks-800.webp"
+  },
+  {
     "name": "PEAK EVAPORATED MILK",
     "slug": "peak-evaporated-milk",
     "imageUrl": "/images/products/full/peak-evaporated-milk-800.webp"
@@ -1033,6 +1083,11 @@
     "name": "PEPER SOUP MIX",
     "slug": "peper-soup-mix",
     "imageUrl": "/images/products/full/peper-soup-mix-800.webp"
+  },
+  {
+    "name": "PEPPER CHICKEN NOODLES",
+    "slug": "pepper-chicken-noodles",
+    "imageUrl": "/images/products/full/pepper-chicken-noodles-800.webp"
   },
   {
     "name": "PEPPER scotch bonnet per box",
@@ -1125,6 +1180,11 @@
     "imageUrl": "/images/products/full/schweppes-half-800.webp"
   },
   {
+    "name": "SHOMBO HALF",
+    "slug": "shombo-half",
+    "imageUrl": "/images/products/full/shombo-half-800.webp"
+  },
+  {
     "name": "SINGAPORE MILO 400G",
     "slug": "singapore-milo-400g",
     "imageUrl": "/images/products/full/singapore-milo-400g-800.webp"
@@ -1133,6 +1193,11 @@
     "name": "SMOKE TURKEY WINGS",
     "slug": "smoke-turkey-wings",
     "imageUrl": "/images/products/full/smoke-turkey-wings-800.webp"
+  },
+  {
+    "name": "SMOKED CAT FISH FILLET",
+    "slug": "smoked-cat-fish-fillet",
+    "imageUrl": "/images/products/full/smoked-cat-fish-fillet-800.webp"
   },
   {
     "name": "SMOKED CATFISH FILLET",
@@ -1188,6 +1253,11 @@
     "name": "TETMOSOL MEDICATED SOAP",
     "slug": "tetmosol-medicated-soap",
     "imageUrl": "/images/products/full/tetmosol-medicated-soap-800.webp"
+  },
+  {
+    "name": "TILAPIA BIG",
+    "slug": "tilapia-big",
+    "imageUrl": "/images/products/full/tilapia-big-800.webp"
   },
   {
     "name": "TILDA RICE",
@@ -1275,6 +1345,11 @@
     "imageUrl": "/images/products/full/ts-coarse-black-pepper-800.webp"
   },
   {
+    "name": "TS COCONUT OIL",
+    "slug": "ts-coconut-oil",
+    "imageUrl": "/images/products/full/ts-coconut-oil-800.webp"
+  },
+  {
     "name": "TS CURRY GOAT SEASONING 100G",
     "slug": "ts-curry-goat-seasoning-100g",
     "imageUrl": "/images/products/full/ts-curry-goat-seasoning-100g-800.webp"
@@ -1331,13 +1406,13 @@
   },
   {
     "name": "TS PALM OIL",
-    "slug": "ts-palm-oil",
-    "imageUrl": "/images/products/full/ts-palm-oil-800.webp"
+    "slug": "ts-palm-oil-2",
+    "imageUrl": "/images/products/full/ts-palm-oil-2-800.webp"
   },
   {
     "name": "TS PALM OIL",
-    "slug": "ts-palm-oil-2",
-    "imageUrl": "/images/products/full/ts-palm-oil-2-800.webp"
+    "slug": "ts-palm-oil",
+    "imageUrl": "/images/products/full/ts-palm-oil-800.webp"
   },
   {
     "name": "TS PLANTAIN CHIPS LIGHTLY SALTED",
@@ -1555,6 +1630,11 @@
     "imageUrl": "/images/products/full/custard-vanilla-800.webp"
   },
   {
+    "name": "de rica",
+    "slug": "de-rica",
+    "imageUrl": "/images/products/full/de-rica-800.webp"
+  },
+  {
     "name": "deogab palm oil",
     "slug": "deogab-palm-oil",
     "imageUrl": "/images/products/full/deogab-palm-oil-800.webp"
@@ -1568,6 +1648,11 @@
     "name": "dry hake fish",
     "slug": "dry-hake-fish",
     "imageUrl": "/images/products/full/dry-hake-fish-800.webp"
+  },
+  {
+    "name": "fayrous pack of 6",
+    "slug": "fayrous-pack-of-6",
+    "imageUrl": "/images/products/full/fayrous-pack-of-6-800.webp"
   },
   {
     "name": "ghana garri",
