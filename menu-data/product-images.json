@@ -1,5 +1,10 @@
 [
   {
+    "name": "10kg garri ORI BEE",
+    "slug": "10kg-garri-ori-bee",
+    "imageUrl": "/images/products/full/10kg-garri-ori-bee-800.webp"
+  },
+  {
     "name": "A F PURE PALM OIL 2LTR",
     "slug": "a-f-pure-palm-oil-2ltr",
     "imageUrl": "/images/products/full/a-f-pure-palm-oil-2ltr-800.webp"
@@ -48,6 +53,11 @@
     "name": "AF GROUND EGUSI 100G",
     "slug": "af-ground-egusi-100g",
     "imageUrl": "/images/products/full/af-ground-egusi-100g-800.webp"
+  },
+  {
+    "name": "AF GROUND HOT PEPPER",
+    "slug": "af-ground-hot-pepper",
+    "imageUrl": "/images/products/full/af-ground-hot-pepper-800.webp"
   },
   {
     "name": "AF GROUND OGBONO",
@@ -111,13 +121,13 @@
   },
   {
     "name": "ALL PURPOSE SEASONING",
-    "slug": "all-purpose-seasoning",
-    "imageUrl": "/images/products/full/all-purpose-seasoning-800.webp"
+    "slug": "all-purpose-seasoning-2",
+    "imageUrl": "/images/products/full/all-purpose-seasoning-2-800.webp"
   },
   {
     "name": "ALL PURPOSE SEASONING",
-    "slug": "all-purpose-seasoning-2",
-    "imageUrl": "/images/products/full/all-purpose-seasoning-2-800.webp"
+    "slug": "all-purpose-seasoning",
+    "imageUrl": "/images/products/full/all-purpose-seasoning-800.webp"
   },
   {
     "name": "AMSTEL MALT",
@@ -156,13 +166,13 @@
   },
   {
     "name": "AYOOLA POUNDO",
-    "slug": "ayoola-poundo-2",
-    "imageUrl": "/images/products/full/ayoola-poundo-2-800.webp"
+    "slug": "ayoola-poundo",
+    "imageUrl": "/images/products/full/ayoola-poundo-800.webp"
   },
   {
     "name": "AYOOLA POUNDO",
-    "slug": "ayoola-poundo",
-    "imageUrl": "/images/products/full/ayoola-poundo-800.webp"
+    "slug": "ayoola-poundo-2",
+    "imageUrl": "/images/products/full/ayoola-poundo-2-800.webp"
   },
   {
     "name": "AYOOLA POUNDO YAM FLOUR",
@@ -301,13 +311,13 @@
   },
   {
     "name": "CORN DOUGH",
-    "slug": "corn-dough",
-    "imageUrl": "/images/products/full/corn-dough-800.webp"
+    "slug": "corn-dough-2",
+    "imageUrl": "/images/products/full/corn-dough-2-800.webp"
   },
   {
     "name": "CORN DOUGH",
-    "slug": "corn-dough-2",
-    "imageUrl": "/images/products/full/corn-dough-2-800.webp"
+    "slug": "corn-dough",
+    "imageUrl": "/images/products/full/corn-dough-800.webp"
   },
   {
     "name": "CORNED BEEF",
@@ -360,6 +370,11 @@
     "imageUrl": "/images/products/full/dalgety-lemon-and-ginger-800.webp"
   },
   {
+    "name": "DE RICA",
+    "slug": "de-rica-2",
+    "imageUrl": "/images/products/full/de-rica-2-800.webp"
+  },
+  {
     "name": "DE RICA 70G",
     "slug": "de-rica-70g",
     "imageUrl": "/images/products/full/de-rica-70g-800.webp"
@@ -385,6 +400,11 @@
     "imageUrl": "/images/products/full/ducros-curry-powder-25g-800.webp"
   },
   {
+    "name": "DUDU OSUN PER ONE",
+    "slug": "dudu-osun-per-one",
+    "imageUrl": "/images/products/full/dudu-osun-per-one-800.webp"
+  },
+  {
     "name": "Dried Efirin Scent Leaf",
     "slug": "dried-efirin-scent-leaf",
     "imageUrl": "/images/products/full/dried-efirin-scent-leaf-800.webp"
@@ -401,13 +421,13 @@
   },
   {
     "name": "EASY COOK RICE 5KG",
-    "slug": "easy-cook-rice-5kg-2",
-    "imageUrl": "/images/products/full/easy-cook-rice-5kg-2-800.webp"
+    "slug": "easy-cook-rice-5kg",
+    "imageUrl": "/images/products/full/easy-cook-rice-5kg-800.webp"
   },
   {
     "name": "EASY COOK RICE 5KG",
-    "slug": "easy-cook-rice-5kg",
-    "imageUrl": "/images/products/full/easy-cook-rice-5kg-800.webp"
+    "slug": "easy-cook-rice-5kg-2",
+    "imageUrl": "/images/products/full/easy-cook-rice-5kg-2-800.webp"
   },
   {
     "name": "EGGS",
@@ -491,8 +511,13 @@
   },
   {
     "name": "GROUND CRAYFISH",
-    "slug": "ground-crayfish-3",
-    "imageUrl": "/images/products/full/ground-crayfish-3-800.webp"
+    "slug": "ground-crayfish-4",
+    "imageUrl": "/images/products/full/ground-crayfish-4-800.webp"
+  },
+  {
+    "name": "GROUND CRAYFISH",
+    "slug": "ground-crayfish",
+    "imageUrl": "/images/products/full/ground-crayfish-800.webp"
   },
   {
     "name": "GROUND CRAYFISH",
@@ -501,13 +526,8 @@
   },
   {
     "name": "GROUND CRAYFISH",
-    "slug": "ground-crayfish-4",
-    "imageUrl": "/images/products/full/ground-crayfish-4-800.webp"
-  },
-  {
-    "name": "GROUND CRAYFISH",
-    "slug": "ground-crayfish",
-    "imageUrl": "/images/products/full/ground-crayfish-800.webp"
+    "slug": "ground-crayfish-3",
+    "imageUrl": "/images/products/full/ground-crayfish-3-800.webp"
   },
   {
     "name": "GROUND EGUSI",
@@ -541,23 +561,23 @@
   },
   {
     "name": "HECH&MAX FOODS CRAYFISH",
-    "slug": "hech-and-max-foods-crayfish",
-    "imageUrl": "/images/products/full/hech-and-max-foods-crayfish-800.webp"
-  },
-  {
-    "name": "HECH&MAX FOODS CRAYFISH",
     "slug": "hech-and-max-foods-crayfish-2",
     "imageUrl": "/images/products/full/hech-and-max-foods-crayfish-2-800.webp"
   },
   {
-    "name": "HENKO WHOLE HARD CHICKEN",
-    "slug": "henko-whole-hard-chicken",
-    "imageUrl": "/images/products/full/henko-whole-hard-chicken-800.webp"
+    "name": "HECH&MAX FOODS CRAYFISH",
+    "slug": "hech-and-max-foods-crayfish",
+    "imageUrl": "/images/products/full/hech-and-max-foods-crayfish-800.webp"
   },
   {
     "name": "HENKO WHOLE HARD CHICKEN",
     "slug": "henko-whole-hard-chicken-2",
     "imageUrl": "/images/products/full/henko-whole-hard-chicken-2-800.webp"
+  },
+  {
+    "name": "HENKO WHOLE HARD CHICKEN",
+    "slug": "henko-whole-hard-chicken",
+    "imageUrl": "/images/products/full/henko-whole-hard-chicken-800.webp"
   },
   {
     "name": "HONEY BEANS",
@@ -1025,6 +1045,16 @@
     "imageUrl": "/images/products/full/queenjay-chin-chin-800.webp"
   },
   {
+    "name": "Red Long Peppers",
+    "slug": "red-long-peppers",
+    "imageUrl": "/images/products/full/red-long-peppers-800.webp"
+  },
+  {
+    "name": "Ripped Plantain",
+    "slug": "ripped-plantain",
+    "imageUrl": "/images/products/full/ripped-plantain-800.webp"
+  },
+  {
     "name": "SARDINES",
     "slug": "sardines",
     "imageUrl": "/images/products/full/sardines-800.webp"
@@ -1118,6 +1148,11 @@
     "name": "TETMOSOL MEDICATED SOAP",
     "slug": "tetmosol-medicated-soap",
     "imageUrl": "/images/products/full/tetmosol-medicated-soap-800.webp"
+  },
+  {
+    "name": "TILDA RICE",
+    "slug": "tilda-rice",
+    "imageUrl": "/images/products/full/tilda-rice-800.webp"
   },
   {
     "name": "TILDA RICE 10KG",
@@ -1225,6 +1260,11 @@
     "imageUrl": "/images/products/full/ts-everyday-seasoning-100g-800.webp"
   },
   {
+    "name": "TS GARI",
+    "slug": "ts-gari",
+    "imageUrl": "/images/products/full/ts-gari-800.webp"
+  },
+  {
     "name": "TS GOLDEN SELLA BASMATI 5KG",
     "slug": "ts-golden-sella-basmati-5kg",
     "imageUrl": "/images/products/full/ts-golden-sella-basmati-5kg-800.webp"
@@ -1288,6 +1328,11 @@
     "name": "TS VEGETABLE OIL",
     "slug": "ts-vegetable-oil",
     "imageUrl": "/images/products/full/ts-vegetable-oil-800.webp"
+  },
+  {
+    "name": "TS VEGETABLE OIL 5 LITRE",
+    "slug": "ts-vegetable-oil-5-litre",
+    "imageUrl": "/images/products/full/ts-vegetable-oil-5-litre-800.webp"
   },
   {
     "name": "TS golden sella basmati rice",
@@ -1361,13 +1406,13 @@
   },
   {
     "name": "WHOLE EGUSI",
-    "slug": "whole-egusi",
-    "imageUrl": "/images/products/full/whole-egusi-800.webp"
+    "slug": "whole-egusi-2",
+    "imageUrl": "/images/products/full/whole-egusi-2-800.webp"
   },
   {
     "name": "WHOLE EGUSI",
-    "slug": "whole-egusi-2",
-    "imageUrl": "/images/products/full/whole-egusi-2-800.webp"
+    "slug": "whole-egusi",
+    "imageUrl": "/images/products/full/whole-egusi-800.webp"
   },
   {
     "name": "WHOLE TURKEY FULL WINGS",
@@ -1383,6 +1428,11 @@
     "name": "White Ogi",
     "slug": "white-ogi",
     "imageUrl": "/images/products/full/white-ogi-800.webp"
+  },
+  {
+    "name": "Y GARI",
+    "slug": "y-gari",
+    "imageUrl": "/images/products/full/y-gari-800.webp"
   },
   {
     "name": "YAM HALF BAG",
@@ -1488,6 +1538,16 @@
     "name": "green tea",
     "slug": "green-tea",
     "imageUrl": "/images/products/full/green-tea-800.webp"
+  },
+  {
+    "name": "ground egusi 200g",
+    "slug": "ground-egusi-200g",
+    "imageUrl": "/images/products/full/ground-egusi-200g-800.webp"
+  },
+  {
+    "name": "ground egusi 400g",
+    "slug": "ground-egusi-400g",
+    "imageUrl": "/images/products/full/ground-egusi-400g-800.webp"
   },
   {
     "name": "hamkaze Ventures ijebu garri 3kg",
