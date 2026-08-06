@@ -1,0 +1,34 @@
+[
+  {
+    "thildaId": "cmrz4qrg400anmrocm0rtbx59",
+    "thildaName": "NIDO 1800G",
+    "remoteName": "Nestle Nido Instant Full Cream Powder",
+    "source": "fholan",
+    "score": 96,
+    "imageUrl": "/images/products/full/nido-1800g-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qs8n00b9mrocu41n81xl",
+    "thildaName": "Garlic",
+    "remoteName": "Garlic",
+    "source": "kibandani",
+    "score": 100,
+    "imageUrl": "/images/products/full/garlic-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qs8o00bgmroceb9jifg0",
+    "thildaName": "OKRA",
+    "remoteName": "Okra",
+    "source": "kibandani",
+    "score": 100,
+    "imageUrl": "/images/products/full/okra-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qs8o00bjmrochm0nc9i2",
+    "thildaName": "Tomatoes",
+    "remoteName": "Tomatoes",
+    "source": "kibandani",
+    "score": 100,
+    "imageUrl": "/images/products/full/tomatoes-800.webp"
+  }
+]

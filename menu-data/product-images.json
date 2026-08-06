@@ -421,13 +421,13 @@
   },
   {
     "name": "EASY COOK RICE 5KG",
-    "slug": "easy-cook-rice-5kg",
-    "imageUrl": "/images/products/full/easy-cook-rice-5kg-800.webp"
+    "slug": "easy-cook-rice-5kg-2",
+    "imageUrl": "/images/products/full/easy-cook-rice-5kg-2-800.webp"
   },
   {
     "name": "EASY COOK RICE 5KG",
-    "slug": "easy-cook-rice-5kg-2",
-    "imageUrl": "/images/products/full/easy-cook-rice-5kg-2-800.webp"
+    "slug": "easy-cook-rice-5kg",
+    "imageUrl": "/images/products/full/easy-cook-rice-5kg-800.webp"
   },
   {
     "name": "EGGS",
@@ -491,13 +491,13 @@
   },
   {
     "name": "GOLDEN MORN",
-    "slug": "golden-morn-2",
-    "imageUrl": "/images/products/full/golden-morn-2-800.webp"
+    "slug": "golden-morn",
+    "imageUrl": "/images/products/full/golden-morn-800.webp"
   },
   {
     "name": "GOLDEN MORN",
-    "slug": "golden-morn",
-    "imageUrl": "/images/products/full/golden-morn-800.webp"
+    "slug": "golden-morn-2",
+    "imageUrl": "/images/products/full/golden-morn-2-800.webp"
   },
   {
     "name": "GOLDEN SEMOVITA",
@@ -511,8 +511,13 @@
   },
   {
     "name": "GROUND CRAYFISH",
-    "slug": "ground-crayfish-4",
-    "imageUrl": "/images/products/full/ground-crayfish-4-800.webp"
+    "slug": "ground-crayfish-2",
+    "imageUrl": "/images/products/full/ground-crayfish-2-800.webp"
+  },
+  {
+    "name": "GROUND CRAYFISH",
+    "slug": "ground-crayfish-3",
+    "imageUrl": "/images/products/full/ground-crayfish-3-800.webp"
   },
   {
     "name": "GROUND CRAYFISH",
@@ -521,13 +526,8 @@
   },
   {
     "name": "GROUND CRAYFISH",
-    "slug": "ground-crayfish-2",
-    "imageUrl": "/images/products/full/ground-crayfish-2-800.webp"
-  },
-  {
-    "name": "GROUND CRAYFISH",
-    "slug": "ground-crayfish-3",
-    "imageUrl": "/images/products/full/ground-crayfish-3-800.webp"
+    "slug": "ground-crayfish-4",
+    "imageUrl": "/images/products/full/ground-crayfish-4-800.webp"
   },
   {
     "name": "GROUND EGUSI",
@@ -538,6 +538,11 @@
     "name": "GROUND OKRA",
     "slug": "ground-okra",
     "imageUrl": "/images/products/full/ground-okra-800.webp"
+  },
+  {
+    "name": "Garlic",
+    "slug": "garlic",
+    "imageUrl": "/images/products/full/garlic-800.webp"
   },
   {
     "name": "Goat bone Cube",
@@ -571,13 +576,13 @@
   },
   {
     "name": "HENKO WHOLE HARD CHICKEN",
-    "slug": "henko-whole-hard-chicken-2",
-    "imageUrl": "/images/products/full/henko-whole-hard-chicken-2-800.webp"
+    "slug": "henko-whole-hard-chicken",
+    "imageUrl": "/images/products/full/henko-whole-hard-chicken-800.webp"
   },
   {
     "name": "HENKO WHOLE HARD CHICKEN",
-    "slug": "henko-whole-hard-chicken",
-    "imageUrl": "/images/products/full/henko-whole-hard-chicken-800.webp"
+    "slug": "henko-whole-hard-chicken-2",
+    "imageUrl": "/images/products/full/henko-whole-hard-chicken-2-800.webp"
   },
   {
     "name": "HONEY BEANS",
@@ -860,6 +865,11 @@
     "imageUrl": "/images/products/full/nestle-nido-800.webp"
   },
   {
+    "name": "NIDO 1800G",
+    "slug": "nido-1800g",
+    "imageUrl": "/images/products/full/nido-1800g-800.webp"
+  },
+  {
     "name": "NIDO MILK POWDER",
     "slug": "nido-milk-powder",
     "imageUrl": "/images/products/full/nido-milk-powder-800.webp"
@@ -888,6 +898,11 @@
     "name": "OAT POUNDO 4kg",
     "slug": "oat-poundo-4kg",
     "imageUrl": "/images/products/full/oat-poundo-4kg-800.webp"
+  },
+  {
+    "name": "OKRA",
+    "slug": "okra",
+    "imageUrl": "/images/products/full/okra-800.webp"
   },
   {
     "name": "OLU OLU PALM OIL",
@@ -1363,6 +1378,11 @@
     "name": "Tilapia steak fish",
     "slug": "tilapia-steak-fish",
     "imageUrl": "/images/products/full/tilapia-steak-fish-800.webp"
+  },
+  {
+    "name": "Tomatoes",
+    "slug": "tomatoes",
+    "imageUrl": "/images/products/full/tomatoes-800.webp"
   },
   {
     "name": "Tropical Sun Milk Pounder",
