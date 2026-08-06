@@ -20,6 +20,11 @@
     "imageUrl": "/images/products/full/abuja-sweet-bread-slice-800.webp"
   },
   {
+    "name": "ACHI",
+    "slug": "achi",
+    "imageUrl": "/images/products/full/achi-800.webp"
+  },
+  {
     "name": "AF CHIN CHIN 250G",
     "slug": "af-chin-chin-250g",
     "imageUrl": "/images/products/full/af-chin-chin-250g-800.webp"
@@ -106,13 +111,13 @@
   },
   {
     "name": "ALL PURPOSE SEASONING",
-    "slug": "all-purpose-seasoning-2",
-    "imageUrl": "/images/products/full/all-purpose-seasoning-2-800.webp"
+    "slug": "all-purpose-seasoning",
+    "imageUrl": "/images/products/full/all-purpose-seasoning-800.webp"
   },
   {
     "name": "ALL PURPOSE SEASONING",
-    "slug": "all-purpose-seasoning",
-    "imageUrl": "/images/products/full/all-purpose-seasoning-800.webp"
+    "slug": "all-purpose-seasoning-2",
+    "imageUrl": "/images/products/full/all-purpose-seasoning-2-800.webp"
   },
   {
     "name": "AMSTEL MALT",
@@ -138,6 +143,11 @@
     "name": "AS Stock fish Head -Cod",
     "slug": "as-stock-fish-head-cod",
     "imageUrl": "/images/products/full/as-stock-fish-head-cod-800.webp"
+  },
+  {
+    "name": "AS WHOLE CRAY FISH",
+    "slug": "as-whole-cray-fish",
+    "imageUrl": "/images/products/full/as-whole-cray-fish-800.webp"
   },
   {
     "name": "AS WHOLE OGBONO",
@@ -215,9 +225,24 @@
     "imageUrl": "/images/products/full/blue-band-spread-800.webp"
   },
   {
+    "name": "BLUEBAND SPREAD",
+    "slug": "blueband-spread",
+    "imageUrl": "/images/products/full/blueband-spread-800.webp"
+  },
+  {
+    "name": "BONGA FILLET ( SHAWA)",
+    "slug": "bonga-fillet-shawa",
+    "imageUrl": "/images/products/full/bonga-fillet-shawa-800.webp"
+  },
+  {
     "name": "BREEDER LEG",
     "slug": "breeder-leg",
     "imageUrl": "/images/products/full/breeder-leg-800.webp"
+  },
+  {
+    "name": "Beef Honeycomb",
+    "slug": "beef-honeycomb",
+    "imageUrl": "/images/products/full/beef-honeycomb-800.webp"
   },
   {
     "name": "Beef Mask",
@@ -335,6 +360,11 @@
     "imageUrl": "/images/products/full/dalgety-lemon-and-ginger-800.webp"
   },
   {
+    "name": "DE RICA 70G",
+    "slug": "de-rica-70g",
+    "imageUrl": "/images/products/full/de-rica-70g-800.webp"
+  },
+  {
     "name": "DE RICA 850g",
     "slug": "de-rica-850g",
     "imageUrl": "/images/products/full/de-rica-850g-800.webp"
@@ -441,13 +471,13 @@
   },
   {
     "name": "GOLDEN MORN",
-    "slug": "golden-morn",
-    "imageUrl": "/images/products/full/golden-morn-800.webp"
+    "slug": "golden-morn-2",
+    "imageUrl": "/images/products/full/golden-morn-2-800.webp"
   },
   {
     "name": "GOLDEN MORN",
-    "slug": "golden-morn-2",
-    "imageUrl": "/images/products/full/golden-morn-2-800.webp"
+    "slug": "golden-morn",
+    "imageUrl": "/images/products/full/golden-morn-800.webp"
   },
   {
     "name": "GOLDEN SEMOVITA",
@@ -461,23 +491,23 @@
   },
   {
     "name": "GROUND CRAYFISH",
-    "slug": "ground-crayfish-2",
-    "imageUrl": "/images/products/full/ground-crayfish-2-800.webp"
-  },
-  {
-    "name": "GROUND CRAYFISH",
     "slug": "ground-crayfish-3",
     "imageUrl": "/images/products/full/ground-crayfish-3-800.webp"
   },
   {
     "name": "GROUND CRAYFISH",
-    "slug": "ground-crayfish",
-    "imageUrl": "/images/products/full/ground-crayfish-800.webp"
+    "slug": "ground-crayfish-2",
+    "imageUrl": "/images/products/full/ground-crayfish-2-800.webp"
   },
   {
     "name": "GROUND CRAYFISH",
     "slug": "ground-crayfish-4",
     "imageUrl": "/images/products/full/ground-crayfish-4-800.webp"
+  },
+  {
+    "name": "GROUND CRAYFISH",
+    "slug": "ground-crayfish",
+    "imageUrl": "/images/products/full/ground-crayfish-800.webp"
   },
   {
     "name": "GROUND EGUSI",
@@ -513,6 +543,11 @@
     "name": "HECH&MAX FOODS CRAYFISH",
     "slug": "hech-and-max-foods-crayfish",
     "imageUrl": "/images/products/full/hech-and-max-foods-crayfish-800.webp"
+  },
+  {
+    "name": "HECH&MAX FOODS CRAYFISH",
+    "slug": "hech-and-max-foods-crayfish-2",
+    "imageUrl": "/images/products/full/hech-and-max-foods-crayfish-2-800.webp"
   },
   {
     "name": "HENKO WHOLE HARD CHICKEN",
@@ -760,6 +795,11 @@
     "imageUrl": "/images/products/full/mild-curry-800.webp"
   },
   {
+    "name": "MILO",
+    "slug": "milo",
+    "imageUrl": "/images/products/full/milo-800.webp"
+  },
+  {
     "name": "MILO REFILL 800g",
     "slug": "milo-refill-800g",
     "imageUrl": "/images/products/full/milo-refill-800g-800.webp"
@@ -820,6 +860,11 @@
     "imageUrl": "/images/products/full/nkulenus-palm-soup-base-800.webp"
   },
   {
+    "name": "OAT POUNDO 1.5kg",
+    "slug": "oat-poundo-1-5kg",
+    "imageUrl": "/images/products/full/oat-poundo-1-5kg-800.webp"
+  },
+  {
     "name": "OAT POUNDO 4kg",
     "slug": "oat-poundo-4kg",
     "imageUrl": "/images/products/full/oat-poundo-4kg-800.webp"
@@ -848,6 +893,11 @@
     "name": "OLU-OLU PLANTAIN CHIPS SPICY YELOW...",
     "slug": "olu-olu-plantain-chips-spicy-yelow",
     "imageUrl": "/images/products/full/olu-olu-plantain-chips-spicy-yelow-800.webp"
+  },
+  {
+    "name": "OLUOLU PALM OIL",
+    "slug": "oluolu-palm-oil",
+    "imageUrl": "/images/products/full/oluolu-palm-oil-800.webp"
   },
   {
     "name": "ONGA CLASSIC",
@@ -886,13 +936,13 @@
   },
   {
     "name": "PALM OIL",
-    "slug": "palm-oil",
-    "imageUrl": "/images/products/full/palm-oil-800.webp"
+    "slug": "palm-oil-2",
+    "imageUrl": "/images/products/full/palm-oil-2-800.webp"
   },
   {
     "name": "PALM OIL",
-    "slug": "palm-oil-2",
-    "imageUrl": "/images/products/full/palm-oil-2-800.webp"
+    "slug": "palm-oil",
+    "imageUrl": "/images/products/full/palm-oil-800.webp"
   },
   {
     "name": "PEAK EVAPORATED MILK",
@@ -945,9 +995,19 @@
     "imageUrl": "/images/products/full/peppermint-800.webp"
   },
   {
+    "name": "PLANTAIN CHIBS BOTTLE",
+    "slug": "plantain-chibs-bottle",
+    "imageUrl": "/images/products/full/plantain-chibs-bottle-800.webp"
+  },
+  {
     "name": "POUNDO IYAN",
     "slug": "poundo-iyan",
     "imageUrl": "/images/products/full/poundo-iyan-800.webp"
+  },
+  {
+    "name": "POUNDO YAN",
+    "slug": "poundo-yan",
+    "imageUrl": "/images/products/full/poundo-yan-800.webp"
   },
   {
     "name": "PUNA YAM",
@@ -1270,6 +1330,11 @@
     "imageUrl": "/images/products/full/unifresh-palm-soup-big-800.webp"
   },
   {
+    "name": "Uncut Turkey Wings 1kg",
+    "slug": "uncut-turkey-wings-1kg",
+    "imageUrl": "/images/products/full/uncut-turkey-wings-1kg-800.webp"
+  },
+  {
     "name": "Uncut Turkey Wings 2.5kg",
     "slug": "uncut-turkey-wings-2-5kg",
     "imageUrl": "/images/products/full/uncut-turkey-wings-2-5kg-800.webp"
@@ -1346,13 +1411,13 @@
   },
   {
     "name": "ZOMI PALM OIL",
-    "slug": "zomi-palm-oil-2",
-    "imageUrl": "/images/products/full/zomi-palm-oil-2-800.webp"
+    "slug": "zomi-palm-oil",
+    "imageUrl": "/images/products/full/zomi-palm-oil-800.webp"
   },
   {
     "name": "ZOMI PALM OIL",
-    "slug": "zomi-palm-oil",
-    "imageUrl": "/images/products/full/zomi-palm-oil-800.webp"
+    "slug": "zomi-palm-oil-2",
+    "imageUrl": "/images/products/full/zomi-palm-oil-2-800.webp"
   },
   {
     "name": "aani bay leaves",
@@ -1373,6 +1438,11 @@
     "name": "brown beans 4KG5060694280008",
     "slug": "brown-beans-4kg5060694280008",
     "imageUrl": "/images/products/full/brown-beans-4kg5060694280008-800.webp"
+  },
+  {
+    "name": "cerelac box",
+    "slug": "cerelac-box",
+    "imageUrl": "/images/products/full/cerelac-box-800.webp"
   },
   {
     "name": "chicken gizzard",
@@ -1440,6 +1510,11 @@
     "imageUrl": "/images/products/full/ijebu-garri-jako-10kg-800.webp"
   },
   {
+    "name": "knorr",
+    "slug": "knorr",
+    "imageUrl": "/images/products/full/knorr-800.webp"
+  },
+  {
     "name": "knorr chicken",
     "slug": "knorr-chicken",
     "imageUrl": "/images/products/full/knorr-chicken-800.webp"
@@ -1468,6 +1543,11 @@
     "name": "ogiri",
     "slug": "ogiri",
     "imageUrl": "/images/products/full/ogiri-800.webp"
+  },
+  {
+    "name": "oha leaf",
+    "slug": "oha-leaf",
+    "imageUrl": "/images/products/full/oha-leaf-800.webp"
   },
   {
     "name": "red long pepper per box",
