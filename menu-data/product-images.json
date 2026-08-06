@@ -5,6 +5,16 @@
     "imageUrl": "/images/products/full/10kg-garri-ori-bee-800.webp"
   },
   {
+    "name": "10kg garri ORI BIG",
+    "slug": "10kg-garri-ori-big",
+    "imageUrl": "/images/products/full/10kg-garri-ori-big-800.webp"
+  },
+  {
+    "name": "10kg garri ORI SMALL",
+    "slug": "10kg-garri-ori-small",
+    "imageUrl": "/images/products/full/10kg-garri-ori-small-800.webp"
+  },
+  {
     "name": "A F PURE PALM OIL 2LTR",
     "slug": "a-f-pure-palm-oil-2ltr",
     "imageUrl": "/images/products/full/a-f-pure-palm-oil-2ltr-800.webp"
@@ -121,13 +131,13 @@
   },
   {
     "name": "ALL PURPOSE SEASONING",
-    "slug": "all-purpose-seasoning-2",
-    "imageUrl": "/images/products/full/all-purpose-seasoning-2-800.webp"
+    "slug": "all-purpose-seasoning",
+    "imageUrl": "/images/products/full/all-purpose-seasoning-800.webp"
   },
   {
     "name": "ALL PURPOSE SEASONING",
-    "slug": "all-purpose-seasoning",
-    "imageUrl": "/images/products/full/all-purpose-seasoning-800.webp"
+    "slug": "all-purpose-seasoning-2",
+    "imageUrl": "/images/products/full/all-purpose-seasoning-2-800.webp"
   },
   {
     "name": "AMSTEL MALT",
@@ -480,6 +490,11 @@
     "imageUrl": "/images/products/full/ginger-tea-800.webp"
   },
   {
+    "name": "GINO PEPPER",
+    "slug": "gino-pepper",
+    "imageUrl": "/images/products/full/gino-pepper-800.webp"
+  },
+  {
     "name": "GINO TOMATO",
     "slug": "gino-tomato",
     "imageUrl": "/images/products/full/gino-tomato-800.webp"
@@ -491,13 +506,13 @@
   },
   {
     "name": "GOLDEN MORN",
-    "slug": "golden-morn",
-    "imageUrl": "/images/products/full/golden-morn-800.webp"
+    "slug": "golden-morn-2",
+    "imageUrl": "/images/products/full/golden-morn-2-800.webp"
   },
   {
     "name": "GOLDEN MORN",
-    "slug": "golden-morn-2",
-    "imageUrl": "/images/products/full/golden-morn-2-800.webp"
+    "slug": "golden-morn",
+    "imageUrl": "/images/products/full/golden-morn-800.webp"
   },
   {
     "name": "GOLDEN SEMOVITA",
@@ -516,11 +531,6 @@
   },
   {
     "name": "GROUND CRAYFISH",
-    "slug": "ground-crayfish-3",
-    "imageUrl": "/images/products/full/ground-crayfish-3-800.webp"
-  },
-  {
-    "name": "GROUND CRAYFISH",
     "slug": "ground-crayfish",
     "imageUrl": "/images/products/full/ground-crayfish-800.webp"
   },
@@ -528,6 +538,11 @@
     "name": "GROUND CRAYFISH",
     "slug": "ground-crayfish-4",
     "imageUrl": "/images/products/full/ground-crayfish-4-800.webp"
+  },
+  {
+    "name": "GROUND CRAYFISH",
+    "slug": "ground-crayfish-3",
+    "imageUrl": "/images/products/full/ground-crayfish-3-800.webp"
   },
   {
     "name": "GROUND EGUSI",
@@ -576,13 +591,13 @@
   },
   {
     "name": "HENKO WHOLE HARD CHICKEN",
-    "slug": "henko-whole-hard-chicken",
-    "imageUrl": "/images/products/full/henko-whole-hard-chicken-800.webp"
+    "slug": "henko-whole-hard-chicken-2",
+    "imageUrl": "/images/products/full/henko-whole-hard-chicken-2-800.webp"
   },
   {
     "name": "HENKO WHOLE HARD CHICKEN",
-    "slug": "henko-whole-hard-chicken-2",
-    "imageUrl": "/images/products/full/henko-whole-hard-chicken-2-800.webp"
+    "slug": "henko-whole-hard-chicken",
+    "imageUrl": "/images/products/full/henko-whole-hard-chicken-800.webp"
   },
   {
     "name": "HONEY BEANS",
@@ -971,13 +986,13 @@
   },
   {
     "name": "PALM OIL",
-    "slug": "palm-oil-2",
-    "imageUrl": "/images/products/full/palm-oil-2-800.webp"
+    "slug": "palm-oil",
+    "imageUrl": "/images/products/full/palm-oil-800.webp"
   },
   {
     "name": "PALM OIL",
-    "slug": "palm-oil",
-    "imageUrl": "/images/products/full/palm-oil-800.webp"
+    "slug": "palm-oil-2",
+    "imageUrl": "/images/products/full/palm-oil-2-800.webp"
   },
   {
     "name": "PEAK EVAPORATED MILK",
@@ -1060,6 +1075,11 @@
     "imageUrl": "/images/products/full/queenjay-chin-chin-800.webp"
   },
   {
+    "name": "READY MADE FUFU",
+    "slug": "ready-made-fufu",
+    "imageUrl": "/images/products/full/ready-made-fufu-800.webp"
+  },
+  {
     "name": "Red Long Peppers",
     "slug": "red-long-peppers",
     "imageUrl": "/images/products/full/red-long-peppers-800.webp"
@@ -1128,6 +1148,11 @@
     "name": "STOCKFISH TRIMMING",
     "slug": "stockfish-trimming",
     "imageUrl": "/images/products/full/stockfish-trimming-800.webp"
+  },
+  {
+    "name": "Spicity Stew Jollof",
+    "slug": "spicity-stew-jollof",
+    "imageUrl": "/images/products/full/spicity-stew-jollof-800.webp"
   },
   {
     "name": "Suya spice angels",
@@ -1481,13 +1506,13 @@
   },
   {
     "name": "ZOMI PALM OIL",
-    "slug": "zomi-palm-oil",
-    "imageUrl": "/images/products/full/zomi-palm-oil-800.webp"
+    "slug": "zomi-palm-oil-2",
+    "imageUrl": "/images/products/full/zomi-palm-oil-2-800.webp"
   },
   {
     "name": "ZOMI PALM OIL",
-    "slug": "zomi-palm-oil-2",
-    "imageUrl": "/images/products/full/zomi-palm-oil-2-800.webp"
+    "slug": "zomi-palm-oil",
+    "imageUrl": "/images/products/full/zomi-palm-oil-800.webp"
   },
   {
     "name": "aani bay leaves",
