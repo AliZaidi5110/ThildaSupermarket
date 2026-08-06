@@ -1,0 +1,882 @@
+[
+  {
+    "thildaId": "cmrz4qne00055mroce4ympa1s",
+    "thildaName": "AFRICA FINEST DRIED ANCHOVIES 80G",
+    "remoteName": "Africa s Finest Dried Anchovies 80g",
+    "source": "alphanso",
+    "score": 99,
+    "imageUrl": "/images/products/full/africa-finest-dried-anchovies-80g-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qne10058mrocoene1z8g",
+    "thildaName": "GROUND CRAYFISH",
+    "remoteName": "Africa’s Finest Ground Crayfish 40g / 70g",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/ground-crayfish-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2q0086mroc42iqlz0o",
+    "thildaName": "OLU OLU PLANTAIN CHIPS SWEETV YELL...",
+    "remoteName": "Olu Olu Sweet Yellow Plantain Chips 60g",
+    "source": "alphanso",
+    "score": 84,
+    "imageUrl": "/images/products/full/olu-olu-plantain-chips-sweetv-yell-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2r0087mroclsxri487",
+    "thildaName": "OLU-OLU PLANTAIN CHIPS SPICY YELOW...",
+    "remoteName": "Olu Olu Spicy Yellow Plantain Chips 60g",
+    "source": "alphanso",
+    "score": 98,
+    "imageUrl": "/images/products/full/olu-olu-plantain-chips-spicy-yelow-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qkn60001mrocjt2eaheh",
+    "thildaName": "ONION CHICKEN NOODLES",
+    "remoteName": "Indomie Onion Chicken Flavour Instant Noodles – 40 x 70g (Box)",
+    "source": "alphanso",
+    "score": 75,
+    "imageUrl": "/images/products/full/onion-chicken-noodles-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qlhs001hmrocj33jby95",
+    "thildaName": "Hamkaze ventures Ijebu Gari 1.5kg",
+    "remoteName": "Tropical Sun Ijebu Gari 5kg",
+    "source": "alphanso",
+    "score": 99,
+    "imageUrl": "/images/products/full/hamkaze-ventures-ijebu-gari-1-5kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2p007lmrocigud80xd",
+    "thildaName": "ALL PURPOSE SEASONING",
+    "remoteName": "Portland All Purpose Seasoning 250g",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/all-purpose-seasoning-2-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo73006qmrocgro817v5",
+    "thildaName": "HOT AND SPICY SEASONING",
+    "remoteName": "Rajah Hot and Spicy Seasoning 100g",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/hot-and-spicy-seasoning-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2p007hmroc2m2iighg",
+    "thildaName": "CARIBBEAN HOT CURRY POWDER",
+    "remoteName": "Rajah Hot Caribbean Style Curry Powder 100g",
+    "source": "alphanso",
+    "score": 74,
+    "imageUrl": "/images/products/full/caribbean-hot-curry-powder-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo73006pmroc0vdsn88f",
+    "thildaName": "Chilli Lemon Seasoning",
+    "remoteName": "Rajah Chilli   Lemon Seasoning 100g",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/chilli-lemon-seasoning-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmaj003wmrocze4w7ebu",
+    "thildaName": "ALL PURPOSE SEASONING",
+    "remoteName": "Rajah All Purpose Seasoning 100g",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/all-purpose-seasoning-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmaj003umrocz06im83h",
+    "thildaName": "TROPICAL SUN CHICKEN SEASONING 100G",
+    "remoteName": "Rajah Chicken Seasoning 100g",
+    "source": "alphanso",
+    "score": 89,
+    "imageUrl": "/images/products/full/tropical-sun-chicken-seasoning-100g-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo73006hmroc5qmu5si2",
+    "thildaName": "AROMATIC ALL PURPOSE SEASONING",
+    "remoteName": "Rajah All Purpose Seasoning 400g",
+    "source": "alphanso",
+    "score": 75,
+    "imageUrl": "/images/products/full/aromatic-all-purpose-seasoning-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmak0044mroctvx20ln7",
+    "thildaName": "CORN DOUGH",
+    "remoteName": "Exotic Foods Corn Dough 2kg",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/corn-dough-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qndy004bmrocjej32osz",
+    "thildaName": "CORN DOUGH",
+    "remoteName": "Ghana Best Corn Dough 1kg",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/corn-dough-2-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmak0043mroce1nrxsoz",
+    "thildaName": "CASSAVA DOUGH",
+    "remoteName": "Ghana Best Cassava Dough 1kg",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/cassava-dough-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qlhu0025mroc30t3gp8b",
+    "thildaName": "POUNDO IYAN",
+    "remoteName": "Olu Olu Poundo Iyan 4kg / 8kg",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/poundo-iyan-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo72006cmroc1pfnq6v2",
+    "thildaName": "TS golden sella basmati rice",
+    "remoteName": "Amaara Golden Sella Basmati Rice 5kg",
+    "source": "alphanso",
+    "score": 77,
+    "imageUrl": "/images/products/full/ts-golden-sella-basmati-rice-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2q0081mrocrl3isydj",
+    "thildaName": "setara Golden Sella Rice",
+    "remoteName": "Setara Golden Basmati Sella Rice 5kg",
+    "source": "alphanso",
+    "score": 87,
+    "imageUrl": "/images/products/full/setara-golden-sella-rice-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmaj003kmrocsc93sg5g",
+    "thildaName": "EASY COOK RICE 5KG",
+    "remoteName": "Africa’s Finest Ofada Style Easy Cook Rice 5kg",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/easy-cook-rice-5kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmaj003qmrocyohcmti7",
+    "thildaName": "super maize meal",
+    "remoteName": "Iwisa Super Maize Meal 10kg",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/super-maize-meal-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2p0072mrocofa7n7ks",
+    "thildaName": "village pride easy cook 10kg",
+    "remoteName": "Village Pride Easy Cook Rice 5kg / 10kg",
+    "source": "alphanso",
+    "score": 98,
+    "imageUrl": "/images/products/full/village-pride-easy-cook-10kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2p007bmrocjtvkqxgx",
+    "thildaName": "EASY COOK RICE 5KG",
+    "remoteName": "Island Sun Easy Cook Rice 5kg / 10kg",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/easy-cook-rice-5kg-2-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qkn9000lmroc6qafeowd",
+    "thildaName": "HONEY BEANS 1.5KG",
+    "remoteName": "Papa’s Choice Honey Beans – 1.5kg / 4kg",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/honey-beans-1-5kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qlht001vmrocqhyk07v8",
+    "thildaName": "MR CHEF JOLLOF RICE SEASONING",
+    "remoteName": "Badia Jollof Rice Seasoning 163g",
+    "source": "alphanso",
+    "score": 75,
+    "imageUrl": "/images/products/full/mr-chef-jollof-rice-seasoning-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo72006amrocphp28v39",
+    "thildaName": "JOLLOF SEASONING",
+    "remoteName": "Africa’s Finest Jollof Seasoning 100g",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/jollof-seasoning-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qlhw002qmrocg0ph3b0u",
+    "thildaName": "DUCROS CURRY POWDER 25G",
+    "remoteName": "Lion Curry Powder 25g",
+    "source": "alphanso",
+    "score": 89,
+    "imageUrl": "/images/products/full/ducros-curry-powder-25g-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qlhw002pmrocombgyx5l",
+    "thildaName": "dried thyme",
+    "remoteName": "Lion Dried Thyme 10g",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/dried-thyme-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qqm9008cmrocabwcc5t5",
+    "thildaName": "ONGA CLASSIC",
+    "remoteName": "Onga Classic Seasoning Powder 50g",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/onga-classic-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qqm9008hmroc6fmy0mkp",
+    "thildaName": "GOLDEN MORN",
+    "remoteName": "Nestlé Golden Morn 950g",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/golden-morn-2-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qrfx00aamroc83lxrg5n",
+    "thildaName": "JUMBO CHICKEN STOCK POWDER 1KG",
+    "remoteName": "Tropical Sun Aroma Flavour Stock Powder 1kg",
+    "source": "alphanso",
+    "score": 89,
+    "imageUrl": "/images/products/full/jumbo-chicken-stock-powder-1kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qrg200agmrocf6x2lwqv",
+    "thildaName": "GINO TOMATO PASTE 800G",
+    "remoteName": "Gino Tomato Paste 800g",
+    "source": "alphanso",
+    "score": 100,
+    "imageUrl": "/images/products/full/gino-tomato-paste-800g-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qqm9008imrocgwqt5d7z",
+    "thildaName": "NKULENUS PALM SOUP BASE",
+    "remoteName": "Nkulenu’s Ghana’s Original Palm Soup Base 780g",
+    "source": "alphanso",
+    "score": 76,
+    "imageUrl": "/images/products/full/nkulenus-palm-soup-base-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qqm9008jmrocpc6y6prn",
+    "thildaName": "NKUL PALM SOUP BASE BIG",
+    "remoteName": "Nkulenu’s Prekese   Abedru Palm Soup Base 780g",
+    "source": "alphanso",
+    "score": 76,
+    "imageUrl": "/images/products/full/nkul-palm-soup-base-big-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmaj003zmrocqwbdhzbs",
+    "thildaName": "GHANA BEST PALM FRUIT 400G",
+    "remoteName": "Ghana Best Palm Nut Soup 800g",
+    "source": "alphanso",
+    "score": 76,
+    "imageUrl": "/images/products/full/ghana-best-palm-fruit-400g-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qndz004omrocbj9tdhk3",
+    "thildaName": "PEANUT BUTTER SMOTH",
+    "remoteName": "Africa’s Finest Peanut Butter 500g",
+    "source": "alphanso",
+    "score": 87,
+    "imageUrl": "/images/products/full/peanut-butter-smoth-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmak0042mroctn316v28",
+    "thildaName": "YELLOW GARI",
+    "remoteName": "Tropical Sun Yellow Gari 5kg",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/yellow-gari-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qlhu0029mrocvyjtrd8f",
+    "thildaName": "YELLOW GARI 4kg",
+    "remoteName": "Tropical Sun Yellow Gari 500g",
+    "source": "alphanso",
+    "score": 87,
+    "imageUrl": "/images/products/full/yellow-gari-4kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qlhu002amrocxldmotfh",
+    "thildaName": "IJEBU GARI 1.5kg",
+    "remoteName": "Tropical Sun Gari 500g / 1.5kg",
+    "source": "alphanso",
+    "score": 87,
+    "imageUrl": "/images/products/full/ijebu-gari-1-5kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qlhv002cmroclimcm3sz",
+    "thildaName": "IJEBU GARI",
+    "remoteName": "Tropical Sun Ijebu Gari 500g / 1.5kg",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/ijebu-gari-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2q007tmroc94y0bxx1",
+    "thildaName": "Just African Poundo Yam",
+    "remoteName": "Tropical Sun Poundo Iyan (Yam Flour) – 500g / 1.5kg",
+    "source": "alphanso",
+    "score": 84,
+    "imageUrl": "/images/products/full/just-african-poundo-yam-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo73006mmrockx5hzbpa",
+    "thildaName": "AF CHIN CHIN 250G",
+    "remoteName": "Africa’s Finest Chin Chin 250g",
+    "source": "alphanso",
+    "score": 99,
+    "imageUrl": "/images/products/full/af-chin-chin-250g-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo73006imrocuvjho33x",
+    "thildaName": "AF CHIN CHIN 500G",
+    "remoteName": "Africa’s Finest Peanut Chin Chin – 250g / 500g",
+    "source": "alphanso",
+    "score": 75,
+    "imageUrl": "/images/products/full/af-chin-chin-500g-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qndy004amrocog5ftelm",
+    "thildaName": "AS PEPPER SOUP MIX",
+    "remoteName": "Africa’s Finest Pepper Soup Mix 70g",
+    "source": "alphanso",
+    "score": 99,
+    "imageUrl": "/images/products/full/as-pepper-soup-mix-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qndx0047mroc0lmvnez8",
+    "thildaName": "AF GROUND OGBONO",
+    "remoteName": "Africa’s Finest Ground Ogbono 70g",
+    "source": "alphanso",
+    "score": 87,
+    "imageUrl": "/images/products/full/af-ground-ogbono-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qs8p00bsmrocfeadooc1",
+    "thildaName": "BITTER LEAF",
+    "remoteName": "Africa’s Finest Bitter Leaf 25g",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/bitter-leaf-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qne00057mroc3zkavh4h",
+    "thildaName": "WHOLE CRAYFISH",
+    "remoteName": "Africa’s Finest Whole Crayfish 150g",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/whole-crayfish-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo70005mmrocbu5t6unw",
+    "thildaName": "AF STOCK FISH FILLET",
+    "remoteName": "Africa’s Finest Stock Fish Fillet 100g",
+    "source": "alphanso",
+    "score": 99,
+    "imageUrl": "/images/products/full/af-stock-fish-fillet-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo70005pmrocyh4iymr6",
+    "thildaName": "WHOLE EGUSI",
+    "remoteName": "Africa’s Finest Whole Egusi 200g",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/whole-egusi-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qne1005amrocc0paq1j8",
+    "thildaName": "AF GROUND EGUSI 100G",
+    "remoteName": "Africa’s Finest Ground Egusi – 100g / 200g",
+    "source": "alphanso",
+    "score": 99,
+    "imageUrl": "/images/products/full/af-ground-egusi-100g-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmaj0041mroc0dtlm8qt",
+    "thildaName": "PALM OIL",
+    "remoteName": "Olu Olu Palm Oil 500ml",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/palm-oil-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmai0034mroc4oxr0jm3",
+    "thildaName": "TILDA RICE 10KG",
+    "remoteName": "Tilda Pure Basmati Rice 10kg",
+    "source": "alphanso",
+    "score": 85,
+    "imageUrl": "/images/products/full/tilda-rice-10kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2p007amroc6hfcnbc7",
+    "thildaName": "TROPICAL SUN USA EASY COOK RICE 10...",
+    "remoteName": "Tropical Sun USA Easy Cook Rice 5kg",
+    "source": "alphanso",
+    "score": 99,
+    "imageUrl": "/images/products/full/tropical-sun-usa-easy-cook-rice-10-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmai0033mroc68seenaq",
+    "thildaName": "TILDA RICE 5KG",
+    "remoteName": "Tilda Pure Basmati Rice 5kg",
+    "source": "alphanso",
+    "score": 85,
+    "imageUrl": "/images/products/full/tilda-rice-5kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmai002wmrocm8dbn8nn",
+    "thildaName": "T LYLE GRANULATED SUGAR",
+    "remoteName": "Tate   Lyle Granulated Sugar 1kg",
+    "source": "alphanso",
+    "score": 75,
+    "imageUrl": "/images/products/full/t-lyle-granulated-sugar-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmaj003gmrock5p1umic",
+    "thildaName": "KTC PURE SUNFLOWER OIL",
+    "remoteName": "KTC Pure Sunflower Oil – 1L / 2L / 5L",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/ktc-pure-sunflower-oil-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qlht001umrocqndqy2oa",
+    "thildaName": "MR CHEF FRIED RICE SEASONING",
+    "remoteName": "Chief Fried Rice Seasoning 40g",
+    "source": "alphanso",
+    "score": 75,
+    "imageUrl": "/images/products/full/mr-chef-fried-rice-seasoning-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2p007cmroc5s3pme9n",
+    "thildaName": "VEGETABLE SEASONING",
+    "remoteName": "Tropical Sun Vegetable Seasoning 100g",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/vegetable-seasoning-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo73006gmrocjo5p83p5",
+    "thildaName": "TS CURRY GOAT SEASONING 500G",
+    "remoteName": "Tropical Sun Curry Goat Seasoning 100g",
+    "source": "alphanso",
+    "score": 99,
+    "imageUrl": "/images/products/full/ts-curry-goat-seasoning-500g-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qndz004qmroc5z2a2fqg",
+    "thildaName": "TS LAMB SEASONING 500G",
+    "remoteName": "Tropical Sun Lamb Seasoning 100g",
+    "source": "alphanso",
+    "score": 87,
+    "imageUrl": "/images/products/full/ts-lamb-seasoning-500g-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo74006smrociskmv5wk",
+    "thildaName": "T S FISH SEASONING 700ge",
+    "remoteName": "Tropical Sun Fish Seasoning 100g",
+    "source": "alphanso",
+    "score": 87,
+    "imageUrl": "/images/products/full/t-s-fish-seasoning-700ge-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2p007imrocn993r8dx",
+    "thildaName": "TS CHICKEN SEASONING 600G",
+    "remoteName": "Tropical Sun Chicken Seasoning 100g",
+    "source": "alphanso",
+    "score": 87,
+    "imageUrl": "/images/products/full/ts-chicken-seasoning-600g-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmaj003smrocdjkrxf5y",
+    "thildaName": "MILD CURRY",
+    "remoteName": "Dunn’s River Mild Curry Powder 100g",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/mild-curry-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qrg300ajmrocsld0xe8y",
+    "thildaName": "MAGGI LIQUID hot",
+    "remoteName": "Maggi Liquid Seasoning Hot 125g",
+    "source": "alphanso",
+    "score": 85,
+    "imageUrl": "/images/products/full/maggi-liquid-hot-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qqmb009gmroc1sg2w4wg",
+    "thildaName": "PEPPERMINT",
+    "remoteName": "Dalgety Pure Peppermint 40g",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/peppermint-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2p007jmrocws55gqin",
+    "thildaName": "EVERYDAY SEASON",
+    "remoteName": "Dunn s River Everyday Seasoning 100g",
+    "source": "alphanso",
+    "score": 88,
+    "imageUrl": "/images/products/full/everyday-season-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2p0073mroc170vd4rh",
+    "thildaName": "TS PLANTAIN CHIPS LIGHTLY SALTED",
+    "remoteName": "Grace Green Salted Plantain Chips 85g",
+    "source": "alphanso",
+    "score": 76,
+    "imageUrl": "/images/products/full/ts-plantain-chips-lightly-salted-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2p0075mroc3cz6roc6",
+    "thildaName": "TS PLANTAIN CHIPS SWEET CHILLI",
+    "remoteName": "Tropical Sun Plantain Chips Sweet 450g",
+    "source": "alphanso",
+    "score": 99,
+    "imageUrl": "/images/products/full/ts-plantain-chips-sweet-chilli-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qqmb009omrocc03qh1h7",
+    "thildaName": "DALGETY HONEY AND GINGER",
+    "remoteName": "Dalgety Strong Honey & Ginger 72g",
+    "source": "alphanso",
+    "score": 85,
+    "imageUrl": "/images/products/full/dalgety-honey-and-ginger-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmaj003mmrocbrss4gte",
+    "thildaName": "ABUJA SWEET BREAD SLICE",
+    "remoteName": "The Original Sweet Bread",
+    "source": "alphanso",
+    "score": 99,
+    "imageUrl": "/images/products/full/abuja-sweet-bread-slice-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2r008amrocpq12l4q1",
+    "thildaName": "OLU OLU PALM OIL",
+    "remoteName": "Olu Olu Palm Oil",
+    "source": "alphanso",
+    "score": 100,
+    "imageUrl": "/images/products/full/olu-olu-palm-oil-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qqma008tmroc1zfhvb5m",
+    "thildaName": "NIG MILO 400G",
+    "remoteName": "Nestle Milo 400g",
+    "source": "alphanso",
+    "score": 77,
+    "imageUrl": "/images/products/full/nig-milo-400g-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmaj003omrocnos3b5az",
+    "thildaName": "MALTINA CAN",
+    "remoteName": "Maltina Classic Malt Drink 33cl",
+    "source": "alphanso",
+    "score": 80,
+    "imageUrl": "/images/products/full/maltina-can-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2p007fmroczmllfu8w",
+    "thildaName": "TROPICAL SUN BLACKEYE BEANS 2KG",
+    "remoteName": "Dunn s River Blackeye Beans 400g",
+    "source": "alphanso",
+    "score": 84,
+    "imageUrl": "/images/products/full/tropical-sun-blackeye-beans-2kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2q007zmroczt4xq97o",
+    "thildaName": "JS WHOLE EGUSI",
+    "remoteName": "Africa s Finest Whole Egusi",
+    "source": "alphanso",
+    "score": 99,
+    "imageUrl": "/images/products/full/js-whole-egusi-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qndy004imrocv4vmpll9",
+    "thildaName": "AS WHOLE OGBONO",
+    "remoteName": "Africa s Finest Whole Ogbono 70g",
+    "source": "alphanso",
+    "score": 87,
+    "imageUrl": "/images/products/full/as-whole-ogbono-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2q0085mrocptse1akp",
+    "thildaName": "OLU OLU PLANTAIN CHIPS GREEN",
+    "remoteName": "Olu Olu Yellow Plantain Chips With Chilli",
+    "source": "freshandexotic",
+    "score": 87,
+    "imageUrl": "/images/products/full/olu-olu-plantain-chips-green-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo73006lmrocefir3hlz",
+    "thildaName": "TS COARSE BLACK PEPPER",
+    "remoteName": "Rajah Coarse Black Pepper 100g",
+    "source": "freshandexotic",
+    "score": 75,
+    "imageUrl": "/images/products/full/ts-coarse-black-pepper-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qrfv009qmroct9144pt2",
+    "thildaName": "mango leaf tee",
+    "remoteName": "Mango Leaf 20g",
+    "source": "freshandexotic",
+    "score": 87,
+    "imageUrl": "/images/products/full/mango-leaf-tee-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qndz004smroclbf5wzxx",
+    "thildaName": "TS CINNAMON STICKS 30G",
+    "remoteName": "Greenfields Cinnamon Sticks",
+    "source": "freshandexotic",
+    "score": 77,
+    "imageUrl": "/images/products/full/ts-cinnamon-sticks-30g-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qqma0098mrocejk813pe",
+    "thildaName": "ABONIKI BALM",
+    "remoteName": "Aboniki Balm (Nigerian) 25g",
+    "source": "freshandexotic",
+    "score": 88,
+    "imageUrl": "/images/products/full/aboniki-balm-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo70005tmrocvajgitu0",
+    "thildaName": "JAMAICAN CURRY",
+    "remoteName": "Tropical Sun Jamaican Curry Powder 500g",
+    "source": "freshandexotic",
+    "score": 88,
+    "imageUrl": "/images/products/full/jamaican-curry-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmaj003xmroczr2hr228",
+    "thildaName": "T S GARLIC POWDER 550G",
+    "remoteName": "Tropical Sun Garlic Powder 550g",
+    "source": "freshandexotic",
+    "score": 99,
+    "imageUrl": "/images/products/full/t-s-garlic-powder-550g-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmaj003tmrocml3v2hql",
+    "thildaName": "CARIBBEAN HOT CURRY",
+    "remoteName": "Tropical Sun Caribbean Hot Curry Powder 500g",
+    "source": "freshandexotic",
+    "score": 88,
+    "imageUrl": "/images/products/full/caribbean-hot-curry-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2p007gmrock8rgyvy1",
+    "thildaName": "TS MILD CURRY POWDER",
+    "remoteName": "Tropical Sun Caribbean Mild Curry Powder 500g",
+    "source": "freshandexotic",
+    "score": 75,
+    "imageUrl": "/images/products/full/ts-mild-curry-powder-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo73006fmrocq71fapd4",
+    "thildaName": "AF JOLLOF SEASONING",
+    "remoteName": "Tropical Sun Jollof Seasoning 100g",
+    "source": "freshandexotic",
+    "score": 87,
+    "imageUrl": "/images/products/full/af-jollof-seasoning-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2p007kmrochxjvfw4b",
+    "thildaName": "TS DRIED THYME 250G",
+    "remoteName": "Tropical Sun Dried Thyme 250g",
+    "source": "freshandexotic",
+    "score": 99,
+    "imageUrl": "/images/products/full/ts-dried-thyme-250g-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qqmb009nmrocj9i729z4",
+    "thildaName": "DALGETY LEMON AND GINGER",
+    "remoteName": "Dalgety Strong Lemon & Ginger Tea (18 Herbal Teabags)",
+    "source": "freshandexotic",
+    "score": 76,
+    "imageUrl": "/images/products/full/dalgety-lemon-and-ginger-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qs8o00bcmrocq03dcon9",
+    "thildaName": "Green Plantain",
+    "remoteName": "Green Plantain (Pack of 5)",
+    "source": "freshandexotic",
+    "score": 88,
+    "imageUrl": "/images/products/full/green-plantain-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qrg500b2mroc66ll4tbt",
+    "thildaName": "Chicken Flavour Noodles",
+    "remoteName": "Indomie (Nigerian) Instant Chicken Flavour Noodles 70g",
+    "source": "freshandexotic",
+    "score": 88,
+    "imageUrl": "/images/products/full/chicken-flavour-noodles-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qknb0017mrocnbo3bzpt",
+    "thildaName": "BLACKEYED BEANS 1.5KG UNBRAND",
+    "remoteName": "Tropical Sun Blackeye Beans 500g",
+    "source": "freshandexotic",
+    "score": 80,
+    "imageUrl": "/images/products/full/blackeyed-beans-1-5kg-unbrand-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qkna0011mrocyhqbe9mn",
+    "thildaName": "honey beans 4kg unbrand",
+    "remoteName": "Olu Olu Oloyin Honey Beans (Sweet Cowpeas) 4kg",
+    "source": "rileys",
+    "score": 88,
+    "imageUrl": "/images/products/full/honey-beans-4kg-unbrand-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmai0031mroccfa74r9c",
+    "thildaName": "LION DRIED THYME",
+    "remoteName": "Tropical Sun Dried Thyme 40g",
+    "source": "rileys",
+    "score": 87,
+    "imageUrl": "/images/products/full/lion-dried-thyme-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo74006xmrocssm6j538",
+    "thildaName": "PEELED BEANS",
+    "remoteName": "Peeled Blackeye Beans",
+    "source": "rileys",
+    "score": 87,
+    "imageUrl": "/images/products/full/peeled-beans-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qs8o00bfmroc6143iw6k",
+    "thildaName": "PUNA YAM",
+    "remoteName": "Ghanaian Puna Yam (Appox 0.9 - 1kg)",
+    "source": "rileys",
+    "score": 88,
+    "imageUrl": "/images/products/full/puna-yam-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qndx0046mroc4rt290dn",
+    "thildaName": "AFRICAN SUN GROUND HOT PEPPER",
+    "remoteName": "Ground Hot Pepper 100g",
+    "source": "rileys",
+    "score": 99,
+    "imageUrl": "/images/products/full/african-sun-ground-hot-pepper-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmaj003imrocpdzspsrx",
+    "thildaName": "TOLLY BOY RICE",
+    "remoteName": "Tolly Boy Long Grain Rice",
+    "source": "rileys",
+    "score": 85,
+    "imageUrl": "/images/products/full/tolly-boy-rice-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2p0070mrocp6vbd542",
+    "thildaName": "EASY COOK RICE 1KG",
+    "remoteName": "Tilda Easy Cook Long Grain Rice 1kg",
+    "source": "rileys",
+    "score": 74,
+    "imageUrl": "/images/products/full/easy-cook-rice-1kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo74006tmrocvl03gl6v",
+    "thildaName": "CRUNCHY BBQ PEANUTS",
+    "remoteName": "Tropical Sun Crunchy BBQ Peanuts 140g",
+    "source": "rileys",
+    "score": 88,
+    "imageUrl": "/images/products/full/crunchy-bbq-peanuts-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qkna000nmroc0w8agqip",
+    "thildaName": "HONEY BEANS 3kg",
+    "remoteName": "Tropical Sun Honey Beans (Oloyin) 1.5kg",
+    "source": "rileys",
+    "score": 84,
+    "imageUrl": "/images/products/full/honey-beans-3kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qkna0010mrocccrghs51",
+    "thildaName": "deogab palm oil",
+    "remoteName": "Africa's Finest Palm Oil",
+    "source": "rileys",
+    "score": 99,
+    "imageUrl": "/images/products/full/deogab-palm-oil-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2p0071mroc670e13mw",
+    "thildaName": "VILLAGE EASY COOK 5KG",
+    "remoteName": "Aani Easy Cook Rice 5kg",
+    "source": "rileys",
+    "score": 75,
+    "imageUrl": "/images/products/full/village-easy-cook-5kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qndy0049mrocsbbpyov9",
+    "thildaName": "TSUN BEAN FLOUR 15KG",
+    "remoteName": "Tropical Sun Bean Flour 1.5kg",
+    "source": "rileys",
+    "score": 87,
+    "imageUrl": "/images/products/full/tsun-bean-flour-15kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qkn7000emrockjeszuxj",
+    "thildaName": "Hamkaze Ijebu Garri 2.5kg",
+    "remoteName": "Tropical Sun Ijebu Gari 1.5kg",
+    "source": "rileys",
+    "score": 87,
+    "imageUrl": "/images/products/full/hamkaze-ijebu-garri-2-5kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmaj003rmroc6cwi7r9z",
+    "thildaName": "IWISA MAIZE MEAL",
+    "remoteName": "Iwisa Maize Meal",
+    "source": "rileys",
+    "score": 100,
+    "imageUrl": "/images/products/full/iwisa-maize-meal-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qknb001bmrocvjgn9dpi",
+    "thildaName": "CLOSE UP",
+    "remoteName": "Close Up Deep Action Toothpaste 140g",
+    "source": "rileys",
+    "score": 88,
+    "imageUrl": "/images/products/full/close-up-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo71005xmrocota38gv4",
+    "thildaName": "TS CHILLI POWDER",
+    "remoteName": "Rajah Chilli Powder",
+    "source": "rileys",
+    "score": 77,
+    "imageUrl": "/images/products/full/ts-chilli-powder-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo720066mroc61gn2tp1",
+    "thildaName": "AS CRUSHED CHILLI 100G",
+    "remoteName": "Tropical Sun Chilli Powder 100g",
+    "source": "rileys",
+    "score": 87,
+    "imageUrl": "/images/products/full/as-crushed-chilli-100g-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qne00053mroctpzqew8n",
+    "thildaName": "ZOMI PALM OIL",
+    "remoteName": "Hax Brand Zomi Palm Oil 1 Litre",
+    "source": "rileys",
+    "score": 88,
+    "imageUrl": "/images/products/full/zomi-palm-oil-2-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmai0030mrocihbfb6fq",
+    "thildaName": "LION CURRY POWDER",
+    "remoteName": "EasiSpice Curry Powder",
+    "source": "rileys",
+    "score": 77,
+    "imageUrl": "/images/products/full/lion-curry-powder-800.webp"
+  }
+]

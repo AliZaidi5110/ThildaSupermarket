@@ -1,13 +1,93 @@
 [
   {
+    "name": "ABONIKI BALM",
+    "slug": "aboniki-balm",
+    "imageUrl": "/images/products/full/aboniki-balm-800.webp"
+  },
+  {
+    "name": "ABUJA SWEET BREAD SLICE",
+    "slug": "abuja-sweet-bread-slice",
+    "imageUrl": "/images/products/full/abuja-sweet-bread-slice-800.webp"
+  },
+  {
+    "name": "AF CHIN CHIN 250G",
+    "slug": "af-chin-chin-250g",
+    "imageUrl": "/images/products/full/af-chin-chin-250g-800.webp"
+  },
+  {
+    "name": "AF CHIN CHIN 500G",
+    "slug": "af-chin-chin-500g",
+    "imageUrl": "/images/products/full/af-chin-chin-500g-800.webp"
+  },
+  {
     "name": "AF CRUNCHY ROASTED PEANUTS 150G",
     "slug": "af-crunchy-roasted-peanuts-150g",
     "imageUrl": "/images/products/full/af-crunchy-roasted-peanuts-150g-800.webp"
   },
   {
+    "name": "AF GROUND EGUSI 100G",
+    "slug": "af-ground-egusi-100g",
+    "imageUrl": "/images/products/full/af-ground-egusi-100g-800.webp"
+  },
+  {
+    "name": "AF GROUND OGBONO",
+    "slug": "af-ground-ogbono",
+    "imageUrl": "/images/products/full/af-ground-ogbono-800.webp"
+  },
+  {
+    "name": "AF JOLLOF SEASONING",
+    "slug": "af-jollof-seasoning",
+    "imageUrl": "/images/products/full/af-jollof-seasoning-800.webp"
+  },
+  {
+    "name": "AF STOCK FISH FILLET",
+    "slug": "af-stock-fish-fillet",
+    "imageUrl": "/images/products/full/af-stock-fish-fillet-800.webp"
+  },
+  {
+    "name": "AFRICA FINEST DRIED ANCHOVIES 80G",
+    "slug": "africa-finest-dried-anchovies-80g",
+    "imageUrl": "/images/products/full/africa-finest-dried-anchovies-80g-800.webp"
+  },
+  {
+    "name": "AFRICAN SUN GROUND HOT PEPPER",
+    "slug": "african-sun-ground-hot-pepper",
+    "imageUrl": "/images/products/full/african-sun-ground-hot-pepper-800.webp"
+  },
+  {
+    "name": "ALL PURPOSE SEASONING",
+    "slug": "all-purpose-seasoning",
+    "imageUrl": "/images/products/full/all-purpose-seasoning-800.webp"
+  },
+  {
+    "name": "ALL PURPOSE SEASONING",
+    "slug": "all-purpose-seasoning-2",
+    "imageUrl": "/images/products/full/all-purpose-seasoning-2-800.webp"
+  },
+  {
     "name": "AMSTEL MALT",
     "slug": "amstel-malt",
     "imageUrl": "/images/products/full/amstel-malt-800.webp"
+  },
+  {
+    "name": "AROMATIC ALL PURPOSE SEASONING",
+    "slug": "aromatic-all-purpose-seasoning",
+    "imageUrl": "/images/products/full/aromatic-all-purpose-seasoning-800.webp"
+  },
+  {
+    "name": "AS CRUSHED CHILLI 100G",
+    "slug": "as-crushed-chilli-100g",
+    "imageUrl": "/images/products/full/as-crushed-chilli-100g-800.webp"
+  },
+  {
+    "name": "AS PEPPER SOUP MIX",
+    "slug": "as-pepper-soup-mix",
+    "imageUrl": "/images/products/full/as-pepper-soup-mix-800.webp"
+  },
+  {
+    "name": "AS WHOLE OGBONO",
+    "slug": "as-whole-ogbono",
+    "imageUrl": "/images/products/full/as-whole-ogbono-800.webp"
   },
   {
     "name": "AYOOLA POUNDO YAM FLOUR",
@@ -20,9 +100,34 @@
     "imageUrl": "/images/products/full/basmati-rice-800.webp"
   },
   {
+    "name": "BITTER LEAF",
+    "slug": "bitter-leaf",
+    "imageUrl": "/images/products/full/bitter-leaf-800.webp"
+  },
+  {
+    "name": "BLACKEYED BEANS 1.5KG UNBRAND",
+    "slug": "blackeyed-beans-1-5kg-unbrand",
+    "imageUrl": "/images/products/full/blackeyed-beans-1-5kg-unbrand-800.webp"
+  },
+  {
     "name": "CAMOMILE LEMONGRASS TEA",
     "slug": "camomile-lemongrass-tea",
     "imageUrl": "/images/products/full/camomile-lemongrass-tea-800.webp"
+  },
+  {
+    "name": "CARIBBEAN HOT CURRY",
+    "slug": "caribbean-hot-curry",
+    "imageUrl": "/images/products/full/caribbean-hot-curry-800.webp"
+  },
+  {
+    "name": "CARIBBEAN HOT CURRY POWDER",
+    "slug": "caribbean-hot-curry-powder",
+    "imageUrl": "/images/products/full/caribbean-hot-curry-powder-800.webp"
+  },
+  {
+    "name": "CASSAVA DOUGH",
+    "slug": "cassava-dough",
+    "imageUrl": "/images/products/full/cassava-dough-800.webp"
   },
   {
     "name": "CINNAMON PEPPERMINT HERBAL TEA",
@@ -30,9 +135,29 @@
     "imageUrl": "/images/products/full/cinnamon-peppermint-herbal-tea-800.webp"
   },
   {
+    "name": "CLOSE UP",
+    "slug": "close-up",
+    "imageUrl": "/images/products/full/close-up-800.webp"
+  },
+  {
+    "name": "CORN DOUGH",
+    "slug": "corn-dough",
+    "imageUrl": "/images/products/full/corn-dough-800.webp"
+  },
+  {
+    "name": "CORN DOUGH",
+    "slug": "corn-dough-2",
+    "imageUrl": "/images/products/full/corn-dough-2-800.webp"
+  },
+  {
     "name": "CORNED BEEF",
     "slug": "corned-beef",
     "imageUrl": "/images/products/full/corned-beef-800.webp"
+  },
+  {
+    "name": "CRUNCHY BBQ PEANUTS",
+    "slug": "crunchy-bbq-peanuts",
+    "imageUrl": "/images/products/full/crunchy-bbq-peanuts-800.webp"
   },
   {
     "name": "Checkers Custard Powder",
@@ -45,9 +170,54 @@
     "imageUrl": "/images/products/full/checkers-milk-custard-800.webp"
   },
   {
+    "name": "Chicken Flavour Noodles",
+    "slug": "chicken-flavour-noodles",
+    "imageUrl": "/images/products/full/chicken-flavour-noodles-800.webp"
+  },
+  {
+    "name": "Chilli Lemon Seasoning",
+    "slug": "chilli-lemon-seasoning",
+    "imageUrl": "/images/products/full/chilli-lemon-seasoning-800.webp"
+  },
+  {
+    "name": "DALGETY HONEY AND GINGER",
+    "slug": "dalgety-honey-and-ginger",
+    "imageUrl": "/images/products/full/dalgety-honey-and-ginger-800.webp"
+  },
+  {
+    "name": "DALGETY LEMON AND GINGER",
+    "slug": "dalgety-lemon-and-ginger",
+    "imageUrl": "/images/products/full/dalgety-lemon-and-ginger-800.webp"
+  },
+  {
+    "name": "DUCROS CURRY POWDER 25G",
+    "slug": "ducros-curry-powder-25g",
+    "imageUrl": "/images/products/full/ducros-curry-powder-25g-800.webp"
+  },
+  {
     "name": "EASY COOK",
     "slug": "easy-cook",
     "imageUrl": "/images/products/full/easy-cook-800.webp"
+  },
+  {
+    "name": "EASY COOK RICE 1KG",
+    "slug": "easy-cook-rice-1kg",
+    "imageUrl": "/images/products/full/easy-cook-rice-1kg-800.webp"
+  },
+  {
+    "name": "EASY COOK RICE 5KG",
+    "slug": "easy-cook-rice-5kg-2",
+    "imageUrl": "/images/products/full/easy-cook-rice-5kg-2-800.webp"
+  },
+  {
+    "name": "EASY COOK RICE 5KG",
+    "slug": "easy-cook-rice-5kg",
+    "imageUrl": "/images/products/full/easy-cook-rice-5kg-800.webp"
+  },
+  {
+    "name": "EVERYDAY SEASON",
+    "slug": "everyday-season",
+    "imageUrl": "/images/products/full/everyday-season-800.webp"
   },
   {
     "name": "GEISHA MACKEREL 425G255G",
@@ -55,9 +225,24 @@
     "imageUrl": "/images/products/full/geisha-mackerel-425g255g-800.webp"
   },
   {
+    "name": "GHANA BEST PALM FRUIT 400G",
+    "slug": "ghana-best-palm-fruit-400g",
+    "imageUrl": "/images/products/full/ghana-best-palm-fruit-400g-800.webp"
+  },
+  {
     "name": "GINGER TEA",
     "slug": "ginger-tea",
     "imageUrl": "/images/products/full/ginger-tea-800.webp"
+  },
+  {
+    "name": "GINO TOMATO PASTE 800G",
+    "slug": "gino-tomato-paste-800g",
+    "imageUrl": "/images/products/full/gino-tomato-paste-800g-800.webp"
+  },
+  {
+    "name": "GOLDEN MORN",
+    "slug": "golden-morn-2",
+    "imageUrl": "/images/products/full/golden-morn-2-800.webp"
   },
   {
     "name": "GOLDEN MORN",
@@ -65,14 +250,84 @@
     "imageUrl": "/images/products/full/golden-morn-800.webp"
   },
   {
+    "name": "GROUND CRAYFISH",
+    "slug": "ground-crayfish",
+    "imageUrl": "/images/products/full/ground-crayfish-800.webp"
+  },
+  {
+    "name": "Green Plantain",
+    "slug": "green-plantain",
+    "imageUrl": "/images/products/full/green-plantain-800.webp"
+  },
+  {
     "name": "HONEY BEANS",
     "slug": "honey-beans",
     "imageUrl": "/images/products/full/honey-beans-800.webp"
   },
   {
+    "name": "HONEY BEANS 1.5KG",
+    "slug": "honey-beans-1-5kg",
+    "imageUrl": "/images/products/full/honey-beans-1-5kg-800.webp"
+  },
+  {
+    "name": "HONEY BEANS 3kg",
+    "slug": "honey-beans-3kg",
+    "imageUrl": "/images/products/full/honey-beans-3kg-800.webp"
+  },
+  {
+    "name": "HOT AND SPICY SEASONING",
+    "slug": "hot-and-spicy-seasoning",
+    "imageUrl": "/images/products/full/hot-and-spicy-seasoning-800.webp"
+  },
+  {
+    "name": "Hamkaze Ijebu Garri 2.5kg",
+    "slug": "hamkaze-ijebu-garri-2-5kg",
+    "imageUrl": "/images/products/full/hamkaze-ijebu-garri-2-5kg-800.webp"
+  },
+  {
+    "name": "Hamkaze ventures Ijebu Gari 1.5kg",
+    "slug": "hamkaze-ventures-ijebu-gari-1-5kg",
+    "imageUrl": "/images/products/full/hamkaze-ventures-ijebu-gari-1-5kg-800.webp"
+  },
+  {
     "name": "Hamkaze ventures Yellow Garri",
     "slug": "hamkaze-ventures-yellow-garri",
     "imageUrl": "/images/products/full/hamkaze-ventures-yellow-garri-800.webp"
+  },
+  {
+    "name": "IJEBU GARI",
+    "slug": "ijebu-gari",
+    "imageUrl": "/images/products/full/ijebu-gari-800.webp"
+  },
+  {
+    "name": "IJEBU GARI 1.5kg",
+    "slug": "ijebu-gari-1-5kg",
+    "imageUrl": "/images/products/full/ijebu-gari-1-5kg-800.webp"
+  },
+  {
+    "name": "IWISA MAIZE MEAL",
+    "slug": "iwisa-maize-meal",
+    "imageUrl": "/images/products/full/iwisa-maize-meal-800.webp"
+  },
+  {
+    "name": "JAMAICAN CURRY",
+    "slug": "jamaican-curry",
+    "imageUrl": "/images/products/full/jamaican-curry-800.webp"
+  },
+  {
+    "name": "JOLLOF SEASONING",
+    "slug": "jollof-seasoning",
+    "imageUrl": "/images/products/full/jollof-seasoning-800.webp"
+  },
+  {
+    "name": "JS WHOLE EGUSI",
+    "slug": "js-whole-egusi",
+    "imageUrl": "/images/products/full/js-whole-egusi-800.webp"
+  },
+  {
+    "name": "JUMBO CHICKEN STOCK POWDER 1KG",
+    "slug": "jumbo-chicken-stock-powder-1kg",
+    "imageUrl": "/images/products/full/jumbo-chicken-stock-powder-1kg-800.webp"
   },
   {
     "name": "Just African Plantain Fufu",
@@ -85,14 +340,39 @@
     "imageUrl": "/images/products/full/just-african-plantain-fufu-2-800.webp"
   },
   {
+    "name": "Just African Poundo Yam",
+    "slug": "just-african-poundo-yam",
+    "imageUrl": "/images/products/full/just-african-poundo-yam-800.webp"
+  },
+  {
     "name": "KTC COCONUT MILK",
     "slug": "ktc-coconut-milk",
     "imageUrl": "/images/products/full/ktc-coconut-milk-800.webp"
   },
   {
+    "name": "KTC PURE SUNFLOWER OIL",
+    "slug": "ktc-pure-sunflower-oil",
+    "imageUrl": "/images/products/full/ktc-pure-sunflower-oil-800.webp"
+  },
+  {
+    "name": "LION CURRY POWDER",
+    "slug": "lion-curry-powder",
+    "imageUrl": "/images/products/full/lion-curry-powder-800.webp"
+  },
+  {
+    "name": "LION DRIED THYME",
+    "slug": "lion-dried-thyme",
+    "imageUrl": "/images/products/full/lion-dried-thyme-800.webp"
+  },
+  {
     "name": "Lady B Custard",
     "slug": "lady-b-custard",
     "imageUrl": "/images/products/full/lady-b-custard-800.webp"
+  },
+  {
+    "name": "MAGGI LIQUID hot",
+    "slug": "maggi-liquid-hot",
+    "imageUrl": "/images/products/full/maggi-liquid-hot-800.webp"
   },
   {
     "name": "MALTA GUINESS CAN BOX",
@@ -105,9 +385,29 @@
     "imageUrl": "/images/products/full/malta-guinness-800.webp"
   },
   {
+    "name": "MALTINA CAN",
+    "slug": "maltina-can",
+    "imageUrl": "/images/products/full/maltina-can-800.webp"
+  },
+  {
+    "name": "MILD CURRY",
+    "slug": "mild-curry",
+    "imageUrl": "/images/products/full/mild-curry-800.webp"
+  },
+  {
     "name": "MILO REFILL 800g",
     "slug": "milo-refill-800g",
     "imageUrl": "/images/products/full/milo-refill-800g-800.webp"
+  },
+  {
+    "name": "MR CHEF FRIED RICE SEASONING",
+    "slug": "mr-chef-fried-rice-seasoning",
+    "imageUrl": "/images/products/full/mr-chef-fried-rice-seasoning-800.webp"
+  },
+  {
+    "name": "MR CHEF JOLLOF RICE SEASONING",
+    "slug": "mr-chef-jollof-rice-seasoning",
+    "imageUrl": "/images/products/full/mr-chef-jollof-rice-seasoning-800.webp"
   },
   {
     "name": "NESTLE NIDO",
@@ -120,9 +420,54 @@
     "imageUrl": "/images/products/full/nido-milk-powder-800.webp"
   },
   {
+    "name": "NIG MILO 400G",
+    "slug": "nig-milo-400g",
+    "imageUrl": "/images/products/full/nig-milo-400g-800.webp"
+  },
+  {
+    "name": "NKUL PALM SOUP BASE BIG",
+    "slug": "nkul-palm-soup-base-big",
+    "imageUrl": "/images/products/full/nkul-palm-soup-base-big-800.webp"
+  },
+  {
+    "name": "NKULENUS PALM SOUP BASE",
+    "slug": "nkulenus-palm-soup-base",
+    "imageUrl": "/images/products/full/nkulenus-palm-soup-base-800.webp"
+  },
+  {
+    "name": "OLU OLU PALM OIL",
+    "slug": "olu-olu-palm-oil",
+    "imageUrl": "/images/products/full/olu-olu-palm-oil-800.webp"
+  },
+  {
+    "name": "OLU OLU PLANTAIN CHIPS GREEN",
+    "slug": "olu-olu-plantain-chips-green",
+    "imageUrl": "/images/products/full/olu-olu-plantain-chips-green-800.webp"
+  },
+  {
     "name": "OLU OLU PLANTAIN CHIPS SWEET YELLOW",
     "slug": "olu-olu-plantain-chips-sweet-yellow",
     "imageUrl": "/images/products/full/olu-olu-plantain-chips-sweet-yellow-800.webp"
+  },
+  {
+    "name": "OLU OLU PLANTAIN CHIPS SWEETV YELL...",
+    "slug": "olu-olu-plantain-chips-sweetv-yell",
+    "imageUrl": "/images/products/full/olu-olu-plantain-chips-sweetv-yell-800.webp"
+  },
+  {
+    "name": "OLU-OLU PLANTAIN CHIPS SPICY YELOW...",
+    "slug": "olu-olu-plantain-chips-spicy-yelow",
+    "imageUrl": "/images/products/full/olu-olu-plantain-chips-spicy-yelow-800.webp"
+  },
+  {
+    "name": "ONGA CLASSIC",
+    "slug": "onga-classic",
+    "imageUrl": "/images/products/full/onga-classic-800.webp"
+  },
+  {
+    "name": "ONION CHICKEN NOODLES",
+    "slug": "onion-chicken-noodles",
+    "imageUrl": "/images/products/full/onion-chicken-noodles-800.webp"
   },
   {
     "name": "OVALTINE",
@@ -133,6 +478,11 @@
     "name": "OVALTINE ORIGINAL ADD MILK",
     "slug": "ovaltine-original-add-milk",
     "imageUrl": "/images/products/full/ovaltine-original-add-milk-800.webp"
+  },
+  {
+    "name": "PALM OIL",
+    "slug": "palm-oil",
+    "imageUrl": "/images/products/full/palm-oil-800.webp"
   },
   {
     "name": "PEAK EVAPORATED MILK",
@@ -153,6 +503,31 @@
     "name": "PEAK POWDER 900G",
     "slug": "peak-powder-900g",
     "imageUrl": "/images/products/full/peak-powder-900g-800.webp"
+  },
+  {
+    "name": "PEANUT BUTTER SMOTH",
+    "slug": "peanut-butter-smoth",
+    "imageUrl": "/images/products/full/peanut-butter-smoth-800.webp"
+  },
+  {
+    "name": "PEELED BEANS",
+    "slug": "peeled-beans",
+    "imageUrl": "/images/products/full/peeled-beans-800.webp"
+  },
+  {
+    "name": "PEPPERMINT",
+    "slug": "peppermint",
+    "imageUrl": "/images/products/full/peppermint-800.webp"
+  },
+  {
+    "name": "POUNDO IYAN",
+    "slug": "poundo-iyan",
+    "imageUrl": "/images/products/full/poundo-iyan-800.webp"
+  },
+  {
+    "name": "PUNA YAM",
+    "slug": "puna-yam",
+    "imageUrl": "/images/products/full/puna-yam-800.webp"
   },
   {
     "name": "QUEENJAY CHIN-CHIN",
@@ -200,14 +575,89 @@
     "imageUrl": "/images/products/full/sweet-potato-800.webp"
   },
   {
+    "name": "T LYLE GRANULATED SUGAR",
+    "slug": "t-lyle-granulated-sugar",
+    "imageUrl": "/images/products/full/t-lyle-granulated-sugar-800.webp"
+  },
+  {
+    "name": "T S FISH SEASONING 700ge",
+    "slug": "t-s-fish-seasoning-700ge",
+    "imageUrl": "/images/products/full/t-s-fish-seasoning-700ge-800.webp"
+  },
+  {
+    "name": "T S GARLIC POWDER 550G",
+    "slug": "t-s-garlic-powder-550g",
+    "imageUrl": "/images/products/full/t-s-garlic-powder-550g-800.webp"
+  },
+  {
+    "name": "TILDA RICE 10KG",
+    "slug": "tilda-rice-10kg",
+    "imageUrl": "/images/products/full/tilda-rice-10kg-800.webp"
+  },
+  {
+    "name": "TILDA RICE 5KG",
+    "slug": "tilda-rice-5kg",
+    "imageUrl": "/images/products/full/tilda-rice-5kg-800.webp"
+  },
+  {
+    "name": "TOLLY BOY RICE",
+    "slug": "tolly-boy-rice",
+    "imageUrl": "/images/products/full/tolly-boy-rice-800.webp"
+  },
+  {
+    "name": "TROPICAL SUN BLACKEYE BEANS 2KG",
+    "slug": "tropical-sun-blackeye-beans-2kg",
+    "imageUrl": "/images/products/full/tropical-sun-blackeye-beans-2kg-800.webp"
+  },
+  {
+    "name": "TROPICAL SUN CHICKEN SEASONING 100G",
+    "slug": "tropical-sun-chicken-seasoning-100g",
+    "imageUrl": "/images/products/full/tropical-sun-chicken-seasoning-100g-800.webp"
+  },
+  {
     "name": "TROPICAL SUN SELLA BASMATI RICE 10...",
     "slug": "tropical-sun-sella-basmati-rice-10",
     "imageUrl": "/images/products/full/tropical-sun-sella-basmati-rice-10-800.webp"
   },
   {
+    "name": "TROPICAL SUN USA EASY COOK RICE 10...",
+    "slug": "tropical-sun-usa-easy-cook-rice-10",
+    "imageUrl": "/images/products/full/tropical-sun-usa-easy-cook-rice-10-800.webp"
+  },
+  {
     "name": "TS BLACKEYE BEANS",
     "slug": "ts-blackeye-beans",
     "imageUrl": "/images/products/full/ts-blackeye-beans-800.webp"
+  },
+  {
+    "name": "TS CHICKEN SEASONING 600G",
+    "slug": "ts-chicken-seasoning-600g",
+    "imageUrl": "/images/products/full/ts-chicken-seasoning-600g-800.webp"
+  },
+  {
+    "name": "TS CHILLI POWDER",
+    "slug": "ts-chilli-powder",
+    "imageUrl": "/images/products/full/ts-chilli-powder-800.webp"
+  },
+  {
+    "name": "TS CINNAMON STICKS 30G",
+    "slug": "ts-cinnamon-sticks-30g",
+    "imageUrl": "/images/products/full/ts-cinnamon-sticks-30g-800.webp"
+  },
+  {
+    "name": "TS COARSE BLACK PEPPER",
+    "slug": "ts-coarse-black-pepper",
+    "imageUrl": "/images/products/full/ts-coarse-black-pepper-800.webp"
+  },
+  {
+    "name": "TS CURRY GOAT SEASONING 500G",
+    "slug": "ts-curry-goat-seasoning-500g",
+    "imageUrl": "/images/products/full/ts-curry-goat-seasoning-500g-800.webp"
+  },
+  {
+    "name": "TS DRIED THYME 250G",
+    "slug": "ts-dried-thyme-250g",
+    "imageUrl": "/images/products/full/ts-dried-thyme-250g-800.webp"
   },
   {
     "name": "TS EVAPORATED MILK",
@@ -220,9 +670,39 @@
     "imageUrl": "/images/products/full/ts-golden-sella-basmati-5kg-800.webp"
   },
   {
+    "name": "TS LAMB SEASONING 500G",
+    "slug": "ts-lamb-seasoning-500g",
+    "imageUrl": "/images/products/full/ts-lamb-seasoning-500g-800.webp"
+  },
+  {
+    "name": "TS MILD CURRY POWDER",
+    "slug": "ts-mild-curry-powder",
+    "imageUrl": "/images/products/full/ts-mild-curry-powder-800.webp"
+  },
+  {
+    "name": "TS PLANTAIN CHIPS LIGHTLY SALTED",
+    "slug": "ts-plantain-chips-lightly-salted",
+    "imageUrl": "/images/products/full/ts-plantain-chips-lightly-salted-800.webp"
+  },
+  {
+    "name": "TS PLANTAIN CHIPS SWEET CHILLI",
+    "slug": "ts-plantain-chips-sweet-chilli",
+    "imageUrl": "/images/products/full/ts-plantain-chips-sweet-chilli-800.webp"
+  },
+  {
     "name": "TS PREMIUM COCONUT MILK",
     "slug": "ts-premium-coconut-milk",
     "imageUrl": "/images/products/full/ts-premium-coconut-milk-800.webp"
+  },
+  {
+    "name": "TS golden sella basmati rice",
+    "slug": "ts-golden-sella-basmati-rice",
+    "imageUrl": "/images/products/full/ts-golden-sella-basmati-rice-800.webp"
+  },
+  {
+    "name": "TSUN BEAN FLOUR 15KG",
+    "slug": "tsun-bean-flour-15kg",
+    "imageUrl": "/images/products/full/tsun-bean-flour-15kg-800.webp"
   },
   {
     "name": "Tropical Sun Milk Pounder",
@@ -240,6 +720,41 @@
     "imageUrl": "/images/products/full/vamino-soymilk-300ml-800.webp"
   },
   {
+    "name": "VEGETABLE SEASONING",
+    "slug": "vegetable-seasoning",
+    "imageUrl": "/images/products/full/vegetable-seasoning-800.webp"
+  },
+  {
+    "name": "VILLAGE EASY COOK 5KG",
+    "slug": "village-easy-cook-5kg",
+    "imageUrl": "/images/products/full/village-easy-cook-5kg-800.webp"
+  },
+  {
+    "name": "WHOLE CRAYFISH",
+    "slug": "whole-crayfish",
+    "imageUrl": "/images/products/full/whole-crayfish-800.webp"
+  },
+  {
+    "name": "WHOLE EGUSI",
+    "slug": "whole-egusi",
+    "imageUrl": "/images/products/full/whole-egusi-800.webp"
+  },
+  {
+    "name": "YELLOW GARI",
+    "slug": "yellow-gari",
+    "imageUrl": "/images/products/full/yellow-gari-800.webp"
+  },
+  {
+    "name": "YELLOW GARI 4kg",
+    "slug": "yellow-gari-4kg",
+    "imageUrl": "/images/products/full/yellow-gari-4kg-800.webp"
+  },
+  {
+    "name": "ZOMI PALM OIL",
+    "slug": "zomi-palm-oil-2",
+    "imageUrl": "/images/products/full/zomi-palm-oil-2-800.webp"
+  },
+  {
     "name": "bitter kola",
     "slug": "bitter-kola",
     "imageUrl": "/images/products/full/bitter-kola-800.webp"
@@ -250,9 +765,24 @@
     "imageUrl": "/images/products/full/custard-vanilla-800.webp"
   },
   {
+    "name": "deogab palm oil",
+    "slug": "deogab-palm-oil",
+    "imageUrl": "/images/products/full/deogab-palm-oil-800.webp"
+  },
+  {
+    "name": "dried thyme",
+    "slug": "dried-thyme",
+    "imageUrl": "/images/products/full/dried-thyme-800.webp"
+  },
+  {
     "name": "green tea",
     "slug": "green-tea",
     "imageUrl": "/images/products/full/green-tea-800.webp"
+  },
+  {
+    "name": "honey beans 4kg unbrand",
+    "slug": "honey-beans-4kg-unbrand",
+    "imageUrl": "/images/products/full/honey-beans-4kg-unbrand-800.webp"
   },
   {
     "name": "knorr chicken",
@@ -270,8 +800,28 @@
     "imageUrl": "/images/products/full/malt-pack-of-6-800.webp"
   },
   {
+    "name": "mango leaf tee",
+    "slug": "mango-leaf-tee",
+    "imageUrl": "/images/products/full/mango-leaf-tee-800.webp"
+  },
+  {
     "name": "semovita",
     "slug": "semovita",
     "imageUrl": "/images/products/full/semovita-800.webp"
+  },
+  {
+    "name": "setara Golden Sella Rice",
+    "slug": "setara-golden-sella-rice",
+    "imageUrl": "/images/products/full/setara-golden-sella-rice-800.webp"
+  },
+  {
+    "name": "super maize meal",
+    "slug": "super-maize-meal",
+    "imageUrl": "/images/products/full/super-maize-meal-800.webp"
+  },
+  {
+    "name": "village pride easy cook 10kg",
+    "slug": "village-pride-easy-cook-10kg",
+    "imageUrl": "/images/products/full/village-pride-easy-cook-10kg-800.webp"
   }
 ]
