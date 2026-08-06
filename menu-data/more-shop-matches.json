@@ -1,0 +1,994 @@
+[
+  {
+    "thildaId": "cmrz4qrg500b1mroc6fezucf7",
+    "thildaName": "WHOLE EGUSI",
+    "remoteName": "Hax Whole Egusi 200g",
+    "source": "wosiwosi",
+    "score": 88,
+    "imageUrl": "/images/products/full/whole-egusi-2-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qqma009cmrocfvdyv1k8",
+    "thildaName": "spicity Fried",
+    "remoteName": "Spicity Fried Rice 10g x 10",
+    "source": "wosiwosi",
+    "score": 88,
+    "imageUrl": "/images/products/full/spicity-fried-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2r0089mroc61f30ymm",
+    "thildaName": "PALM OIL",
+    "remoteName": "Olobe Palm Oil 3L",
+    "source": "wosiwosi",
+    "score": 88,
+    "imageUrl": "/images/products/full/palm-oil-2-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qqm9008mmroc8cmdo7dr",
+    "thildaName": "BLUE BAND SPREAD",
+    "remoteName": "Blue Band 250g",
+    "source": "wosiwosi",
+    "score": 87,
+    "imageUrl": "/images/products/full/blue-band-spread-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qs8n00b7mrochksf51bd",
+    "thildaName": "BREEDER LEG",
+    "remoteName": "Breeder Legs and Thigh 10kg",
+    "source": "wosiwosi",
+    "score": 88,
+    "imageUrl": "/images/products/full/breeder-leg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qs8p00bmmroca8eddtyq",
+    "thildaName": "scent leaf",
+    "remoteName": "Ogaoga Frozen Scent Leaf 200g",
+    "source": "wosiwosi",
+    "score": 88,
+    "imageUrl": "/images/products/full/scent-leaf-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qt1900d4mrockee2o2tw",
+    "thildaName": "Yellow Croaker steak",
+    "remoteName": "Yellow Croaker Steak1kg",
+    "source": "wosiwosi",
+    "score": 88,
+    "imageUrl": "/images/products/full/yellow-croaker-steak-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2r008bmrocenab5jli",
+    "thildaName": "ONGA CUBE",
+    "remoteName": "Onga Cube 200g",
+    "source": "wosiwosi",
+    "score": 88,
+    "imageUrl": "/images/products/full/onga-cube-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qs8q00cemroc3h7jhpnl",
+    "thildaName": "Hake Fish",
+    "remoteName": "Hake Fish Steak 1kg",
+    "source": "wosiwosi",
+    "score": 88,
+    "imageUrl": "/images/products/full/hake-fish-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qrg200admroc0v4cwwbx",
+    "thildaName": "GINO TOMATO",
+    "remoteName": "Gino Tomato Mix 50g x5",
+    "source": "wosiwosi",
+    "score": 88,
+    "imageUrl": "/images/products/full/gino-tomato-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qlht001wmrocakv7vmil",
+    "thildaName": "HENKO WHOLE HARD CHICKEN",
+    "remoteName": "Whole Henko Box",
+    "source": "wosiwosi",
+    "score": 99,
+    "imageUrl": "/images/products/full/henko-whole-hard-chicken-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2p0079mroc3cpyi7e1",
+    "thildaName": "GROUND CRAYFISH",
+    "remoteName": "Hax Ground Crayfish 70g",
+    "source": "wosiwosi",
+    "score": 88,
+    "imageUrl": "/images/products/full/ground-crayfish-4-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2p0078mrocuctpq0g2",
+    "thildaName": "GROUND CRAYFISH",
+    "remoteName": "Hax Ground Crayfish 40g",
+    "source": "wosiwosi",
+    "score": 88,
+    "imageUrl": "/images/products/full/ground-crayfish-3-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qndy004emrocnes91298",
+    "thildaName": "PEGASUS TABLE SALT 750G",
+    "remoteName": "Pegasus Cooking Salt 750g",
+    "source": "wosiwosi",
+    "score": 99,
+    "imageUrl": "/images/products/full/pegasus-table-salt-750g-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmaj003vmrocg2rumhrw",
+    "thildaName": "TS EVERYDAY SEASONING 100G",
+    "remoteName": "Tropical Sun Everyday Seasoning 100g",
+    "source": "wosiwosi",
+    "score": 99,
+    "imageUrl": "/images/products/full/ts-everyday-seasoning-100g-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmai003bmrocck73r46e",
+    "thildaName": "KTC PURE COCONUT OIL",
+    "remoteName": "KTC 100% Coconut Cooking Oil 1L",
+    "source": "wosiwosi",
+    "score": 85,
+    "imageUrl": "/images/products/full/ktc-pure-coconut-oil-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qne00050mroc7fqznclo",
+    "thildaName": "AF PURE PALM OIL 1L",
+    "remoteName": "Carotino Palm Oil 1L",
+    "source": "wosiwosi",
+    "score": 89,
+    "imageUrl": "/images/products/full/af-pure-palm-oil-1l-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qs8q00c9mrockg2ach0z",
+    "thildaName": "YAM HALF BAG",
+    "remoteName": "Yam Half Box",
+    "source": "wosiwosi",
+    "score": 99,
+    "imageUrl": "/images/products/full/yam-half-bag-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qs8q00c3mrocj0enkwsk",
+    "thildaName": "HALF PLANTAIN",
+    "remoteName": "Plantain Unripe Half Box",
+    "source": "wosiwosi",
+    "score": 87,
+    "imageUrl": "/images/products/full/half-plantain-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qs8q00bymrocmv1weotk",
+    "thildaName": "PEPPER scotch bonnet per box",
+    "remoteName": "Scotch Bonnet Hot Pepper (Ata Rodo) Full Box 3.6kg",
+    "source": "wosiwosi",
+    "score": 88,
+    "imageUrl": "/images/products/full/pepper-scotch-bonnet-per-box-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qs8q00cdmrocrfq912gh",
+    "thildaName": "Yellow Croaker Fish",
+    "remoteName": "Yellow Croaker Fish 6kg",
+    "source": "wosiwosi",
+    "score": 88,
+    "imageUrl": "/images/products/full/yellow-croaker-fish-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qt1900d9mrocl1dxbfcz",
+    "thildaName": "Uncut Turkey Wings 2.5kg",
+    "remoteName": "Smoked Turkey Wings 2.5kg",
+    "source": "wosiwosi",
+    "score": 89,
+    "imageUrl": "/images/products/full/uncut-turkey-wings-2-5kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qt1800cwmrocm6v21ics",
+    "thildaName": "Chicken Wings",
+    "remoteName": "Smoked Chicken Wings 5kg",
+    "source": "wosiwosi",
+    "score": 88,
+    "imageUrl": "/images/products/full/chicken-wings-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qt1800cnmroclp9crs8s",
+    "thildaName": "BEEF SHIN",
+    "remoteName": "Shin Beef 10kg",
+    "source": "wosiwosi",
+    "score": 87,
+    "imageUrl": "/images/products/full/beef-shin-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qkna000rmrockcs0zdp8",
+    "thildaName": "dry hake fish",
+    "remoteName": "Hake Fish 10kg",
+    "source": "wosiwosi",
+    "score": 87,
+    "imageUrl": "/images/products/full/dry-hake-fish-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qlht001zmrocduebagfj",
+    "thildaName": "Goat boneless meat",
+    "remoteName": "Goat Meat 10kg",
+    "source": "wosiwosi",
+    "score": 87,
+    "imageUrl": "/images/products/full/goat-boneless-meat-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qt1800cmmroczly7hxem",
+    "thildaName": "TURKEY WINGS",
+    "remoteName": "Fresh Turkey Wings 5kg",
+    "source": "wosiwosi",
+    "score": 88,
+    "imageUrl": "/images/products/full/turkey-wings-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qt1900d7mroc91tyqev2",
+    "thildaName": "TURKEY MID WINGS 10 PACK",
+    "remoteName": "Fresh Turkey Mid Wings 10kg",
+    "source": "wosiwosi",
+    "score": 99,
+    "imageUrl": "/images/products/full/turkey-mid-wings-10-pack-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qndz004tmrocqzzgy4j0",
+    "thildaName": "TS IJEBU GARI 15",
+    "remoteName": "Wosiwosi Ijebu Gari 1.5Kg",
+    "source": "wosiwosi",
+    "score": 84,
+    "imageUrl": "/images/products/full/ts-ijebu-gari-15-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qlhu0024mrocmturxb01",
+    "thildaName": "HONEY BEANS 4KG",
+    "remoteName": "Wosiwosi Honey Beans 2Kg",
+    "source": "wosiwosi",
+    "score": 84,
+    "imageUrl": "/images/products/full/honey-beans-4kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qqma008smroc1qdd4yif",
+    "thildaName": "AYOOLA POUNDO",
+    "remoteName": "Ayoola Poundo 4.5Kg",
+    "source": "wosiwosi",
+    "score": 88,
+    "imageUrl": "/images/products/full/ayoola-poundo-2-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qne00052mrocwpmsjjxh",
+    "thildaName": "ZOMI PALM OIL",
+    "remoteName": "Ena zomi Palm Oil 2L",
+    "source": "wosiwosi",
+    "score": 88,
+    "imageUrl": "/images/products/full/zomi-palm-oil-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qt1800ckmrocyzbq2bq9",
+    "thildaName": "goat head cut",
+    "remoteName": "Goat Head 1kg",
+    "source": "wosiwosi",
+    "score": 87,
+    "imageUrl": "/images/products/full/goat-head-cut-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qrfw00a3mroccf5nt5ar",
+    "thildaName": "ofada rice",
+    "remoteName": "Wosiwosi Ofada Rice 4kg",
+    "source": "wosiwosi",
+    "score": 88,
+    "imageUrl": "/images/products/full/ofada-rice-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qrfw00a7mrocela3lywu",
+    "thildaName": "DE RICA 850g",
+    "remoteName": "De Rica 850g",
+    "source": "wosiwosi",
+    "score": 100,
+    "imageUrl": "/images/products/full/de-rica-850g-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qrg300ahmrocee5wcy4r",
+    "thildaName": "NESTLE NESTLE COFFEE MATE O",
+    "remoteName": "Coffee Mate 550g",
+    "source": "wosiwosi",
+    "score": 87,
+    "imageUrl": "/images/products/full/nestle-nestle-coffee-mate-o-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qqm9008pmroclvcjesm8",
+    "thildaName": "AYOOLA POUNDO",
+    "remoteName": "Ayoola Poundo Yam 900g",
+    "source": "wosiwosi",
+    "score": 88,
+    "imageUrl": "/images/products/full/ayoola-poundo-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmai003dmrocxtw3lkkt",
+    "thildaName": "KTC CHOPPED TOMATOES IN JUICE",
+    "remoteName": "KTC chopped tomatoes 400g",
+    "source": "wosiwosi",
+    "score": 99,
+    "imageUrl": "/images/products/full/ktc-chopped-tomatoes-in-juice-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2p007emroc31d7kk77",
+    "thildaName": "TS USA EASY COOK 2KG",
+    "remoteName": "Tropical Sun USA Easy Cook Rice 10kg",
+    "source": "wosiwosi",
+    "score": 85,
+    "imageUrl": "/images/products/full/ts-usa-easy-cook-2kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qrg500azmrocze0c5lsy",
+    "thildaName": "LAL QILLA RICE",
+    "remoteName": "Lal qilla Basmati Rice 20kg",
+    "source": "wosiwosi",
+    "score": 85,
+    "imageUrl": "/images/products/full/lal-qilla-rice-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qrfx00abmrocts91jgdo",
+    "thildaName": "JUMBO AROMA SEASONING",
+    "remoteName": "Jumbo Aroma (1kg)",
+    "source": "wosiwosi",
+    "score": 87,
+    "imageUrl": "/images/products/full/jumbo-aroma-seasoning-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qlhv002imrocpm1wwk1q",
+    "thildaName": "OAT POUNDO 4kg",
+    "remoteName": "Odua Poundo 4kg",
+    "source": "wosiwosi",
+    "score": 77,
+    "imageUrl": "/images/products/full/oat-poundo-4kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qlht001qmrocnszl0omm",
+    "thildaName": "LADY B CUSTARD POWDER",
+    "remoteName": "Lady B Custard 1.6kg",
+    "source": "wosiwosi",
+    "score": 87,
+    "imageUrl": "/images/products/full/lady-b-custard-powder-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qt1800cvmroca5bfl2zd",
+    "thildaName": "SMOKE TURKEY WINGS",
+    "remoteName": "Fresh Turkey wings 1kg",
+    "source": "wosiwosi",
+    "score": 87,
+    "imageUrl": "/images/products/full/smoke-turkey-wings-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qs8q00bumroc873efucv",
+    "thildaName": "uziza leaf",
+    "remoteName": "Fresh Uziza Leaf Bunch",
+    "source": "wosiwosi",
+    "score": 88,
+    "imageUrl": "/images/products/full/uziza-leaf-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2q007qmrocghfncncg",
+    "thildaName": "Puff Puff Mix",
+    "remoteName": "Puff Puff Mix 650g",
+    "source": "wosiwosi",
+    "score": 88,
+    "imageUrl": "/images/products/full/puff-puff-mix-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2q007rmrocgzeulj7k",
+    "thildaName": "FF BUNS MIX",
+    "remoteName": "Buns Mix",
+    "source": "wosiwosi",
+    "score": 88,
+    "imageUrl": "/images/products/full/ff-buns-mix-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qrfx00a9mroc0qymz2w1",
+    "thildaName": "NASTLE CERELAC MIXED FRUITS 1KG",
+    "remoteName": "Cerelac Mixed Fruit and Wheat- 7months 1kg",
+    "source": "wosiwosi",
+    "score": 76,
+    "imageUrl": "/images/products/full/nastle-cerelac-mixed-fruits-1kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qlht001xmrockwgo0zv3",
+    "thildaName": "HENKO WHOLE HARD CHICKEN",
+    "remoteName": "Henko Whole Chicken",
+    "source": "wosiwosi",
+    "score": 99,
+    "imageUrl": "/images/products/full/henko-whole-hard-chicken-2-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qrg500aymrocnys3u51z",
+    "thildaName": "SINGAPORE MILO 400G",
+    "remoteName": "Milo 400g",
+    "source": "aytfoods",
+    "score": 88,
+    "imageUrl": "/images/products/full/singapore-milo-400g-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qs8n00b8mrocac4ny2fx",
+    "thildaName": "cocoyam",
+    "remoteName": "Cocoyam",
+    "source": "aytfoods",
+    "score": 100,
+    "imageUrl": "/images/products/full/cocoyam-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qknb0015mrocc344i924",
+    "thildaName": "tasty palm oil 1ltre",
+    "remoteName": "POA Palm oil",
+    "source": "aytfoods",
+    "score": 77,
+    "imageUrl": "/images/products/full/tasty-palm-oil-1ltre-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2q007nmrocxi9rkv5j",
+    "thildaName": "Frozen iru",
+    "remoteName": "Frozen Iru per kg",
+    "source": "aytfoods",
+    "score": 88,
+    "imageUrl": "/images/products/full/frozen-iru-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2q007smrocqrlsc8tz",
+    "thildaName": "JUSTAFRICA POUNDO IYAN",
+    "remoteName": "Tropical Sun Poundo iyan 5kg",
+    "source": "aytfoods",
+    "score": 87,
+    "imageUrl": "/images/products/full/justafrica-poundo-iyan-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qkna000qmrocl4kg4nqd",
+    "thildaName": "Hamkaze white Garri 3kg",
+    "remoteName": "POA White Garri",
+    "source": "aytfoods",
+    "score": 77,
+    "imageUrl": "/images/products/full/hamkaze-white-garri-3kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qkn70008mrocztbhr9ha",
+    "thildaName": "ijebu garri jako 10kg",
+    "remoteName": "POA Ijebu Garri",
+    "source": "aytfoods",
+    "score": 77,
+    "imageUrl": "/images/products/full/ijebu-garri-jako-10kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qlhv002fmrocqsuhmbih",
+    "thildaName": "ghana garri",
+    "remoteName": "Disha Ghana Garri 1.5kg",
+    "source": "aytfoods",
+    "score": 88,
+    "imageUrl": "/images/products/full/ghana-garri-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qlhu0027mroctz9t8d0a",
+    "thildaName": "ijebu garri 4kg",
+    "remoteName": "African harvest Ijebu garri",
+    "source": "aytfoods",
+    "score": 84,
+    "imageUrl": "/images/products/full/ijebu-garri-4kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmai002umroc0xrjrdwb",
+    "thildaName": "SAXA SALT TABLE DRUM5010024111069",
+    "remoteName": "SAXA salt",
+    "source": "aytfoods",
+    "score": 88,
+    "imageUrl": "/images/products/full/saxa-salt-table-drum5010024111069-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qlhv002kmroczuzfdo5l",
+    "thildaName": "Suya spice angels",
+    "remoteName": "POA suya spice",
+    "source": "aytfoods",
+    "score": 77,
+    "imageUrl": "/images/products/full/suya-spice-angels-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qrfx00acmrocc9x6juwo",
+    "thildaName": "JUMBO CRAYFISH POWER",
+    "remoteName": "Jumbo crayfish flavour stock",
+    "source": "aytfoods",
+    "score": 87,
+    "imageUrl": "/images/products/full/jumbo-crayfish-power-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo720069mrocnxs38sq7",
+    "thildaName": "AS Stock fish Head -Cod",
+    "remoteName": "Home taste stock fish cod head",
+    "source": "aytfoods",
+    "score": 77,
+    "imageUrl": "/images/products/full/as-stock-fish-head-cod-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qlhv002lmroculfdctvf",
+    "thildaName": "IK PEPPER SOUP SPICE",
+    "remoteName": "Africa finest(pepper soup seasoning)",
+    "source": "aytfoods",
+    "score": 87,
+    "imageUrl": "/images/products/full/ik-pepper-soup-spice-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo71005ymrocgbbhohyd",
+    "thildaName": "T.P VEGETABLE OIL",
+    "remoteName": "DISHA Vegetable Oil",
+    "source": "aytfoods",
+    "score": 77,
+    "imageUrl": "/images/products/full/t-p-vegetable-oil-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo71005zmroclrbzew9o",
+    "thildaName": "TS SUNFLOWER OIL",
+    "remoteName": "DISHA Sunflower Oil",
+    "source": "aytfoods",
+    "score": 77,
+    "imageUrl": "/images/products/full/ts-sunflower-oil-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmai003cmroczgh1c5md",
+    "thildaName": "KTC VEG OIL",
+    "remoteName": "KTC Vegetable Oil",
+    "source": "aytfoods",
+    "score": 87,
+    "imageUrl": "/images/products/full/ktc-veg-oil-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qknb0018mroc4npifunv",
+    "thildaName": "BLACKEYED BEANS 3KG UNBRAND",
+    "remoteName": "Island Best – Blackeye Beans",
+    "source": "aytfoods",
+    "score": 80,
+    "imageUrl": "/images/products/full/blackeyed-beans-3kg-unbrand-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qknb0016mroc4yzxjlxu",
+    "thildaName": "tasty palm oil 2ltre",
+    "remoteName": "Zomi Palm Oil",
+    "source": "aytfoods",
+    "score": 77,
+    "imageUrl": "/images/products/full/tasty-palm-oil-2ltre-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qne0004zmroc5sractax",
+    "thildaName": "A F PURE PALM OIL 2LTR",
+    "remoteName": "Royal Nigeria   Nigerian Style Pure Red Palm Oil",
+    "source": "aytfoods",
+    "score": 76,
+    "imageUrl": "/images/products/full/a-f-pure-palm-oil-2ltr-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qqm9008omroctkkz4bq5",
+    "thildaName": "TITUS SARDINE IN VEGI OIL",
+    "remoteName": "Titus Sardine 125g",
+    "source": "aytfoods",
+    "score": 87,
+    "imageUrl": "/images/products/full/titus-sardine-in-vegi-oil-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qqma0093mrocsot3xmaf",
+    "thildaName": "White Ogi",
+    "remoteName": "POA WHITE OGI 1kg",
+    "source": "aytfoods",
+    "score": 88,
+    "imageUrl": "/images/products/full/white-ogi-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qlhs001imroc0khbke68",
+    "thildaName": "Hamkaze Yellow Garri 2.5kg",
+    "remoteName": "Pride Of Africa Yellow Garri",
+    "source": "aytfoods",
+    "score": 77,
+    "imageUrl": "/images/products/full/hamkaze-yellow-garri-2-5kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qt1800ctmroczwpkuqtu",
+    "thildaName": "Beef Reed",
+    "remoteName": "Beef Reed (Abodi) 1KG",
+    "source": "aytfoods",
+    "score": 88,
+    "imageUrl": "/images/products/full/beef-reed-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qqma008xmroc7131di5n",
+    "thildaName": "ELEX PEANUTS",
+    "remoteName": "ELEX PEANUTS",
+    "source": "aytfoods",
+    "score": 100,
+    "imageUrl": "/images/products/full/elex-peanuts-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qknb001dmrocqdpj4i5e",
+    "thildaName": "hamkaze Ventures ijebu garri 3kg",
+    "remoteName": "TROPICAL SUN GARRI IJEBU",
+    "source": "aytfoods",
+    "score": 99,
+    "imageUrl": "/images/products/full/hamkaze-ventures-ijebu-garri-3kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qt1800cxmrock2eol4r2",
+    "thildaName": "chicken gizzard",
+    "remoteName": "FROZEN CHICKEN GIZZARD 1KG",
+    "source": "aytfoods",
+    "score": 88,
+    "imageUrl": "/images/products/full/chicken-gizzard-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmai003amroctswjuz2e",
+    "thildaName": "DR BEEF & STEAK SEASON",
+    "remoteName": "TROPICAL SUN  BEEF & STEAK SEASONING",
+    "source": "aytfoods",
+    "score": 87,
+    "imageUrl": "/images/products/full/dr-beef-and-steak-season-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qt1800csmrocb2qeghoy",
+    "thildaName": "Beef Snout",
+    "remoteName": "FROZEN BEEF SNOUT 1KG",
+    "source": "aytfoods",
+    "score": 88,
+    "imageUrl": "/images/products/full/beef-snout-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmaj003hmroc56uioodm",
+    "thildaName": "TOLY BOY EASY COOK",
+    "remoteName": "TOLLY BOY EASY COOK",
+    "source": "aytfoods",
+    "score": 89,
+    "imageUrl": "/images/products/full/toly-boy-easy-cook-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qrg400avmrocfpx84st7",
+    "thildaName": "GEISHA MACKERAL TOMATO 425G",
+    "remoteName": "GEISHA IN TOMATO SAUCE",
+    "source": "aytfoods",
+    "score": 87,
+    "imageUrl": "/images/products/full/geisha-mackeral-tomato-425g-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qlhv002emroctaqnw372",
+    "thildaName": "brown beans 1.5kg",
+    "remoteName": "TROPICAL SUN BROWN BEANS",
+    "source": "aytfoods",
+    "score": 99,
+    "imageUrl": "/images/products/full/brown-beans-1-5kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qqma009amrocsakphz53",
+    "thildaName": "GOLDEN SEMOVITA",
+    "remoteName": "GOLDEN PENNY SEMOVITA",
+    "source": "aytfoods",
+    "score": 87,
+    "imageUrl": "/images/products/full/golden-semovita-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qqma009emrocjolyx1x3",
+    "thildaName": "WHOLE WHEAT",
+    "remoteName": "HONEYWELL WHOLE WHEAT 1.8kg",
+    "source": "aytfoods",
+    "score": 88,
+    "imageUrl": "/images/products/full/whole-wheat-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qqma0095mrocfo21fn5p",
+    "thildaName": "HONEYWELL SEMOLINA",
+    "remoteName": "HONEYWELL SEMOLINA 1.8kg",
+    "source": "aytfoods",
+    "score": 88,
+    "imageUrl": "/images/products/full/honeywell-semolina-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qndy004gmrocict6exv4",
+    "thildaName": "TS CASSAVA FLR 3KG",
+    "remoteName": "TS CASSAVA FLOUR",
+    "source": "aytfoods",
+    "score": 87,
+    "imageUrl": "/images/products/full/ts-cassava-flr-3kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmah002smroc25d50ays",
+    "thildaName": "KNOW AROMAT SEASONING",
+    "remoteName": "Aromat Original Seasoning 3x67g",
+    "source": "hardyz",
+    "score": 87,
+    "imageUrl": "/images/products/full/know-aromat-seasoning-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qrfw00a1mrocnfaeltxd",
+    "thildaName": "TOM TOM",
+    "remoteName": "Tom Tom 152g",
+    "source": "niyis",
+    "score": 87,
+    "imageUrl": "/images/products/full/tom-tom-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qne1005fmrocse9xzfqx",
+    "thildaName": "AF GROUND OGBONO 80G",
+    "remoteName": "Niyis Ground Ogbono — Finely Ground & Ready to Cook",
+    "source": "niyis",
+    "score": 76,
+    "imageUrl": "/images/products/full/af-ground-ogbono-80g-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qknb0019mroc632db5k6",
+    "thildaName": "OSOMBEST BROWN BEANS",
+    "remoteName": "Niyis Brown Beans",
+    "source": "niyis",
+    "score": 77,
+    "imageUrl": "/images/products/full/osombest-brown-beans-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo710060mrocurnzd981",
+    "thildaName": "TS VEGETABLE OIL",
+    "remoteName": "Vegetable Oil",
+    "source": "niyis",
+    "score": 88,
+    "imageUrl": "/images/products/full/ts-vegetable-oil-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qt1800cqmroc1vj7bx2t",
+    "thildaName": "BEEF FEET",
+    "remoteName": "Frozen Beef Feet 1kg — Cleaned, Chopped & Ready to Cook",
+    "source": "niyis",
+    "score": 88,
+    "imageUrl": "/images/products/full/beef-feet-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qt1900dbmrockl5qjgsf",
+    "thildaName": "EGGS",
+    "remoteName": "Fresh Medium Eggs Crate. (30 eggs)",
+    "source": "niyis",
+    "score": 87,
+    "imageUrl": "/images/products/full/eggs-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo720068mroc87e85hu4",
+    "thildaName": "STOCKFISH TRIMMING",
+    "remoteName": "Stockfish Trimmings 100g",
+    "source": "niyis",
+    "score": 88,
+    "imageUrl": "/images/products/full/stockfish-trimming-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qne1005cmroco45mc6y0",
+    "thildaName": "GROUND OKRA",
+    "remoteName": "African Sun Ground Okra 100g — Fine, Authentic & Ready to Use",
+    "source": "niyis",
+    "score": 88,
+    "imageUrl": "/images/products/full/ground-okra-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qne1005bmrocta6kfsn7",
+    "thildaName": "GROUND EGUSI",
+    "remoteName": "Niyis Ground Egusi Seeds — Premium Quality",
+    "source": "niyis",
+    "score": 88,
+    "imageUrl": "/images/products/full/ground-egusi-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qt1900d3mroco957jump",
+    "thildaName": "TURKEY GIZZARD",
+    "remoteName": "Frozen Turkey Gizzard – 1kg Cleaned & Packed",
+    "source": "niyis",
+    "score": 88,
+    "imageUrl": "/images/products/full/turkey-gizzard-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qqma008ymroc8bkxnfge",
+    "thildaName": "BANGA PALM OIL 4LTR",
+    "remoteName": "Banga Red Palm Oil",
+    "source": "niyis",
+    "score": 99,
+    "imageUrl": "/images/products/full/banga-palm-oil-4ltr-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qqma009dmroc8ob9kekf",
+    "thildaName": "HONEYWELL SEMOLINA",
+    "remoteName": "Honeywell Semolina Sack",
+    "source": "niyis",
+    "score": 88,
+    "imageUrl": "/images/products/full/honeywell-semolina-2-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qne10059mroccxfk4b2g",
+    "thildaName": "GROUND CRAYFISH",
+    "remoteName": "Niyis Ground Crayfish 200g",
+    "source": "niyis",
+    "score": 88,
+    "imageUrl": "/images/products/full/ground-crayfish-2-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qqm9008dmrocytfsxxmc",
+    "thildaName": "TETMOSOL MEDICATED SOAP",
+    "remoteName": "Tetmosol Soap 75g",
+    "source": "niyis",
+    "score": 87,
+    "imageUrl": "/images/products/full/tetmosol-medicated-soap-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qt1800cpmroco7ng6twd",
+    "thildaName": "BEEF TRIPE",
+    "remoteName": "Frozen Beef Tripe (Shaki) 1kg | Cleaned & Ready to Cook",
+    "source": "niyis",
+    "score": 88,
+    "imageUrl": "/images/products/full/beef-tripe-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qlhv002dmrocn6xv1s9s",
+    "thildaName": "A M PALM OIL 5LTRS",
+    "remoteName": "Niyis Palm Oil",
+    "source": "niyis",
+    "score": 77,
+    "imageUrl": "/images/products/full/a-m-palm-oil-5ltrs-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qqma008wmrocynmolhb9",
+    "thildaName": "MAGGI STAR SMALLN",
+    "remoteName": "Maggi Star Seasoning",
+    "source": "niyis",
+    "score": 87,
+    "imageUrl": "/images/products/full/maggi-star-smalln-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qt1800crmrocwmud4xx3",
+    "thildaName": "Beef Mask",
+    "remoteName": "Frozen Beef Mask 1kg — Cleaned & Ready to Cook",
+    "source": "niyis",
+    "score": 88,
+    "imageUrl": "/images/products/full/beef-mask-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qndy004fmroc7hqq44ef",
+    "thildaName": "GARI",
+    "remoteName": "Gari",
+    "source": "afrifoods",
+    "score": 100,
+    "imageUrl": "/images/products/full/gari-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qkn60003mroc03nilv03",
+    "thildaName": "HECH&MAX FOODS CRAYFISH",
+    "remoteName": "Crayfish",
+    "source": "afrifoods",
+    "score": 88,
+    "imageUrl": "/images/products/full/hech-and-max-foods-crayfish-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmaj0040mrocl1y1x5ls",
+    "thildaName": "TS PALM OIL",
+    "remoteName": "Palm Oil - Zomi",
+    "source": "afrifoods",
+    "score": 87,
+    "imageUrl": "/images/products/full/ts-palm-oil-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qs8p00bnmrocb593bvr7",
+    "thildaName": "red long pepper per box",
+    "remoteName": "Long Red Pepper (Romero Pepper/Tatashe) | BOX 2KG",
+    "source": "afrobuy",
+    "score": 84,
+    "imageUrl": "/images/products/full/red-long-pepper-per-box-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qt1800cumrocfzbfmeat",
+    "thildaName": "Assorted Meats",
+    "remoteName": "ASSORTED MEATS 1KG",
+    "source": "afrobuy",
+    "score": 88,
+    "imageUrl": "/images/products/full/assorted-meats-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qlhu0021mrocecunf4zd",
+    "thildaName": "GRANDIOS PAP",
+    "remoteName": "GRANDIOS PAP (OGI) 500G",
+    "source": "afrobuy",
+    "score": 88,
+    "imageUrl": "/images/products/full/grandios-pap-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo720065mrockxe0yryq",
+    "thildaName": "DRIED IRU 100G",
+    "remoteName": "AF DRIED IRU 100G",
+    "source": "afrobuy",
+    "score": 88,
+    "imageUrl": "/images/products/full/dried-iru-100g-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qne1005imrocazko13yx",
+    "thildaName": "PEPER SOUP MIX",
+    "remoteName": "Pepper Soup Mix",
+    "source": "afrobuy",
+    "score": 77,
+    "imageUrl": "/images/products/full/peper-soup-mix-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qrfx00a8mrocs843bpuk",
+    "thildaName": "NESTLE CERELAC 1ST 1ST CEREAL 1KG",
+    "remoteName": "Nestlé CERELAC Wheat with Milk Infant Cereal 1kg & 400g 6 months+",
+    "source": "afrobuy",
+    "score": 76,
+    "imageUrl": "/images/products/full/nestle-cerelac-1st-1st-cereal-1kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qrg400akmroch862yd79",
+    "thildaName": "MAGGI LIQUID MILD",
+    "remoteName": "Maggi Liquid Seasoning",
+    "source": "afrobuy",
+    "score": 87,
+    "imageUrl": "/images/products/full/maggi-liquid-mild-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qndz004umrocnqhmfcld",
+    "thildaName": "TS IJEBU Gari",
+    "remoteName": "Afrobuy Ijebu Gari",
+    "source": "afrobuy",
+    "score": 77,
+    "imageUrl": "/images/products/full/ts-ijebu-gari-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qne0004wmroc4uph7peq",
+    "thildaName": "AFRICAN SUN GROUND CRAYFISH",
+    "remoteName": "Ground Crayfish",
+    "source": "afrobuy",
+    "score": 88,
+    "imageUrl": "/images/products/full/african-sun-ground-crayfish-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qs8o00bhmrochwks1sjn",
+    "thildaName": "Bell Red Peppers",
+    "remoteName": "Fresh Peppers (Red Bell Pepper) Red Capsicum.",
+    "source": "afrobuy",
+    "score": 87,
+    "imageUrl": "/images/products/full/bell-red-peppers-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qndy0048mroc504ju4xc",
+    "thildaName": "AF DRIED OKAZI LEAVES",
+    "remoteName": "Dried Ugu Leaves.",
+    "source": "afrobuy",
+    "score": 87,
+    "imageUrl": "/images/products/full/af-dried-okazi-leaves-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qlhs001nmroch0fm7ilr",
+    "thildaName": "AF UZIZA LEAVES",
+    "remoteName": "Fresh Uziza Leaves  x 1 bunch",
+    "source": "afrobuy",
+    "score": 87,
+    "imageUrl": "/images/products/full/af-uziza-leaves-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qndy004hmroc6n049bbi",
+    "thildaName": "TS PALM OIL",
+    "remoteName": "Tropical Sun Pure Palm Oil",
+    "source": "afrobuy",
+    "score": 77,
+    "imageUrl": "/images/products/full/ts-palm-oil-2-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qkna000vmrocj8922t0y",
+    "thildaName": "brown beans 4KG5060694280008",
+    "remoteName": "Nigerian Brown Beans",
+    "source": "afrobuy",
+    "score": 77,
+    "imageUrl": "/images/products/full/brown-beans-4kg5060694280008-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo74006umrocju9sex34",
+    "thildaName": "aani bay leaves",
+    "remoteName": "Bay Leaves 25g",
+    "source": "afrobuy",
+    "score": 87,
+    "imageUrl": "/images/products/full/aani-bay-leaves-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qt1900d5mrocxky03g6t",
+    "thildaName": "MACKEREL FISH PACK OF 3",
+    "remoteName": "Mackerel Fish (Titus) | Pack of 3",
+    "source": "afrobuy",
+    "score": 87,
+    "imageUrl": "/images/products/full/mackerel-fish-pack-of-3-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qne00051mrocrk0hvgu0",
+    "thildaName": "AF PALM OIL",
+    "remoteName": "Carotino Palm Oil",
+    "source": "afrobuy",
+    "score": 77,
+    "imageUrl": "/images/products/full/af-palm-oil-800.webp"
+  }
+]
