@@ -44,6 +44,13 @@ menu-data/resources/
 public/images/lifestyle/_raw/
 public/images/lifestyle/_probe/
 public/images/shop-collage/_raw/
+public/images/atadana/
+public/images/eyio-drinks/
+
+# scrape scratch
+menu-data/_shop-*.html
+menu-data/atadana-products.json
+menu-data/atadana-wp-products.json
 
 # vercel
 .vercel

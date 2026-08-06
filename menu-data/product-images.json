@@ -1,8 +1,23 @@
 [
   {
+    "name": "AF CRUNCHY ROASTED PEANUTS 150G",
+    "slug": "af-crunchy-roasted-peanuts-150g",
+    "imageUrl": "/images/products/full/af-crunchy-roasted-peanuts-150g-800.webp"
+  },
+  {
     "name": "AMSTEL MALT",
     "slug": "amstel-malt",
     "imageUrl": "/images/products/full/amstel-malt-800.webp"
+  },
+  {
+    "name": "AYOOLA POUNDO YAM FLOUR",
+    "slug": "ayoola-poundo-yam-flour",
+    "imageUrl": "/images/products/full/ayoola-poundo-yam-flour-800.webp"
+  },
+  {
+    "name": "BASMATI RICE",
+    "slug": "basmati-rice",
+    "imageUrl": "/images/products/full/basmati-rice-800.webp"
   },
   {
     "name": "CAMOMILE LEMONGRASS TEA",
@@ -15,9 +30,29 @@
     "imageUrl": "/images/products/full/cinnamon-peppermint-herbal-tea-800.webp"
   },
   {
+    "name": "CORNED BEEF",
+    "slug": "corned-beef",
+    "imageUrl": "/images/products/full/corned-beef-800.webp"
+  },
+  {
+    "name": "Checkers Custard Powder",
+    "slug": "checkers-custard-powder",
+    "imageUrl": "/images/products/full/checkers-custard-powder-800.webp"
+  },
+  {
     "name": "Checkers Milk Custard",
     "slug": "checkers-milk-custard",
     "imageUrl": "/images/products/full/checkers-milk-custard-800.webp"
+  },
+  {
+    "name": "EASY COOK",
+    "slug": "easy-cook",
+    "imageUrl": "/images/products/full/easy-cook-800.webp"
+  },
+  {
+    "name": "GEISHA MACKEREL 425G255G",
+    "slug": "geisha-mackerel-425g255g",
+    "imageUrl": "/images/products/full/geisha-mackerel-425g255g-800.webp"
   },
   {
     "name": "GINGER TEA",
@@ -25,9 +60,39 @@
     "imageUrl": "/images/products/full/ginger-tea-800.webp"
   },
   {
+    "name": "GOLDEN MORN",
+    "slug": "golden-morn",
+    "imageUrl": "/images/products/full/golden-morn-800.webp"
+  },
+  {
+    "name": "HONEY BEANS",
+    "slug": "honey-beans",
+    "imageUrl": "/images/products/full/honey-beans-800.webp"
+  },
+  {
+    "name": "Hamkaze ventures Yellow Garri",
+    "slug": "hamkaze-ventures-yellow-garri",
+    "imageUrl": "/images/products/full/hamkaze-ventures-yellow-garri-800.webp"
+  },
+  {
+    "name": "Just African Plantain Fufu",
+    "slug": "just-african-plantain-fufu",
+    "imageUrl": "/images/products/full/just-african-plantain-fufu-800.webp"
+  },
+  {
+    "name": "Just African Plantain fufu",
+    "slug": "just-african-plantain-fufu-2",
+    "imageUrl": "/images/products/full/just-african-plantain-fufu-2-800.webp"
+  },
+  {
     "name": "KTC COCONUT MILK",
     "slug": "ktc-coconut-milk",
     "imageUrl": "/images/products/full/ktc-coconut-milk-800.webp"
+  },
+  {
+    "name": "Lady B Custard",
+    "slug": "lady-b-custard",
+    "imageUrl": "/images/products/full/lady-b-custard-800.webp"
   },
   {
     "name": "MALTA GUINESS CAN BOX",
@@ -40,16 +105,6 @@
     "imageUrl": "/images/products/full/malta-guinness-800.webp"
   },
   {
-    "name": "MALTINA CAN",
-    "slug": "maltina-can",
-    "imageUrl": "/images/products/full/maltina-can-800.webp"
-  },
-  {
-    "name": "MILO",
-    "slug": "milo",
-    "imageUrl": "/images/products/full/milo-800.webp"
-  },
-  {
     "name": "MILO REFILL 800g",
     "slug": "milo-refill-800g",
     "imageUrl": "/images/products/full/milo-refill-800g-800.webp"
@@ -60,19 +115,14 @@
     "imageUrl": "/images/products/full/nestle-nido-800.webp"
   },
   {
-    "name": "NIDO 1800G",
-    "slug": "nido-1800g",
-    "imageUrl": "/images/products/full/nido-1800g-800.webp"
-  },
-  {
     "name": "NIDO MILK POWDER",
     "slug": "nido-milk-powder",
     "imageUrl": "/images/products/full/nido-milk-powder-800.webp"
   },
   {
-    "name": "NIG MILO 400G",
-    "slug": "nig-milo-400g",
-    "imageUrl": "/images/products/full/nig-milo-400g-800.webp"
+    "name": "OLU OLU PLANTAIN CHIPS SWEET YELLOW",
+    "slug": "olu-olu-plantain-chips-sweet-yellow",
+    "imageUrl": "/images/products/full/olu-olu-plantain-chips-sweet-yellow-800.webp"
   },
   {
     "name": "OVALTINE",
@@ -105,6 +155,16 @@
     "imageUrl": "/images/products/full/peak-powder-900g-800.webp"
   },
   {
+    "name": "QUEENJAY CHIN-CHIN",
+    "slug": "queenjay-chin-chin",
+    "imageUrl": "/images/products/full/queenjay-chin-chin-800.webp"
+  },
+  {
+    "name": "SARDINES",
+    "slug": "sardines",
+    "imageUrl": "/images/products/full/sardines-800.webp"
+  },
+  {
     "name": "SCHWEPPES",
     "slug": "schweppes",
     "imageUrl": "/images/products/full/schweppes-800.webp"
@@ -130,19 +190,34 @@
     "imageUrl": "/images/products/full/schweppes-half-800.webp"
   },
   {
-    "name": "SINGAPORE MILO 400G",
-    "slug": "singapore-milo-400g",
-    "imageUrl": "/images/products/full/singapore-milo-400g-800.webp"
+    "name": "SMOKED CATFISH FILLET",
+    "slug": "smoked-catfish-fillet",
+    "imageUrl": "/images/products/full/smoked-catfish-fillet-800.webp"
   },
   {
-    "name": "TROPICAL SUN POWDERED MILK",
-    "slug": "tropical-sun-powdered-milk",
-    "imageUrl": "/images/products/full/tropical-sun-powdered-milk-800.webp"
+    "name": "Sweet Potato",
+    "slug": "sweet-potato",
+    "imageUrl": "/images/products/full/sweet-potato-800.webp"
+  },
+  {
+    "name": "TROPICAL SUN SELLA BASMATI RICE 10...",
+    "slug": "tropical-sun-sella-basmati-rice-10",
+    "imageUrl": "/images/products/full/tropical-sun-sella-basmati-rice-10-800.webp"
+  },
+  {
+    "name": "TS BLACKEYE BEANS",
+    "slug": "ts-blackeye-beans",
+    "imageUrl": "/images/products/full/ts-blackeye-beans-800.webp"
   },
   {
     "name": "TS EVAPORATED MILK",
     "slug": "ts-evaporated-milk",
     "imageUrl": "/images/products/full/ts-evaporated-milk-800.webp"
+  },
+  {
+    "name": "TS GOLDEN SELLA BASMATI 5KG",
+    "slug": "ts-golden-sella-basmati-5kg",
+    "imageUrl": "/images/products/full/ts-golden-sella-basmati-5kg-800.webp"
   },
   {
     "name": "TS PREMIUM COCONUT MILK",
@@ -155,14 +230,34 @@
     "imageUrl": "/images/products/full/tropical-sun-milk-pounder-800.webp"
   },
   {
+    "name": "UNIFRESH PALM SOUP BIG",
+    "slug": "unifresh-palm-soup-big",
+    "imageUrl": "/images/products/full/unifresh-palm-soup-big-800.webp"
+  },
+  {
     "name": "VAMINO SOYMILK 300ML",
     "slug": "vamino-soymilk-300ml",
     "imageUrl": "/images/products/full/vamino-soymilk-300ml-800.webp"
   },
   {
+    "name": "bitter kola",
+    "slug": "bitter-kola",
+    "imageUrl": "/images/products/full/bitter-kola-800.webp"
+  },
+  {
+    "name": "custard VANILLA",
+    "slug": "custard-vanilla",
+    "imageUrl": "/images/products/full/custard-vanilla-800.webp"
+  },
+  {
     "name": "green tea",
     "slug": "green-tea",
     "imageUrl": "/images/products/full/green-tea-800.webp"
+  },
+  {
+    "name": "knorr chicken",
+    "slug": "knorr-chicken",
+    "imageUrl": "/images/products/full/knorr-chicken-800.webp"
   },
   {
     "name": "malt half",
@@ -173,5 +268,10 @@
     "name": "malt pack of 6",
     "slug": "malt-pack-of-6",
     "imageUrl": "/images/products/full/malt-pack-of-6-800.webp"
+  },
+  {
+    "name": "semovita",
+    "slug": "semovita",
+    "imageUrl": "/images/products/full/semovita-800.webp"
   }
 ]
