@@ -45,6 +45,11 @@
     "imageUrl": "/images/products/full/achi-800.webp"
   },
   {
+    "name": "AF BANGA SOUP",
+    "slug": "af-banga-soup",
+    "imageUrl": "/images/products/full/af-banga-soup-800.webp"
+  },
+  {
     "name": "AF CHIN CHIN 250G",
     "slug": "af-chin-chin-250g",
     "imageUrl": "/images/products/full/af-chin-chin-250g-800.webp"
@@ -146,13 +151,13 @@
   },
   {
     "name": "ALL PURPOSE SEASONING",
-    "slug": "all-purpose-seasoning-2",
-    "imageUrl": "/images/products/full/all-purpose-seasoning-2-800.webp"
+    "slug": "all-purpose-seasoning",
+    "imageUrl": "/images/products/full/all-purpose-seasoning-800.webp"
   },
   {
     "name": "ALL PURPOSE SEASONING",
-    "slug": "all-purpose-seasoning",
-    "imageUrl": "/images/products/full/all-purpose-seasoning-800.webp"
+    "slug": "all-purpose-seasoning-2",
+    "imageUrl": "/images/products/full/all-purpose-seasoning-2-800.webp"
   },
   {
     "name": "AMSTEL MALT",
@@ -191,13 +196,13 @@
   },
   {
     "name": "AYOOLA POUNDO",
-    "slug": "ayoola-poundo-2",
-    "imageUrl": "/images/products/full/ayoola-poundo-2-800.webp"
+    "slug": "ayoola-poundo",
+    "imageUrl": "/images/products/full/ayoola-poundo-800.webp"
   },
   {
     "name": "AYOOLA POUNDO",
-    "slug": "ayoola-poundo",
-    "imageUrl": "/images/products/full/ayoola-poundo-800.webp"
+    "slug": "ayoola-poundo-2",
+    "imageUrl": "/images/products/full/ayoola-poundo-2-800.webp"
   },
   {
     "name": "AYOOLA POUNDO YAM FLOUR",
@@ -280,6 +285,11 @@
     "imageUrl": "/images/products/full/breeder-leg-800.webp"
   },
   {
+    "name": "BROWN B 1.5KG",
+    "slug": "brown-b-1-5kg",
+    "imageUrl": "/images/products/full/brown-b-1-5kg-800.webp"
+  },
+  {
     "name": "Beef Honeycomb",
     "slug": "beef-honeycomb",
     "imageUrl": "/images/products/full/beef-honeycomb-800.webp"
@@ -331,13 +341,18 @@
   },
   {
     "name": "CAT FISH",
+    "slug": "cat-fish-2",
+    "imageUrl": "/images/products/full/cat-fish-2-800.webp"
+  },
+  {
+    "name": "CAT FISH",
     "slug": "cat-fish",
     "imageUrl": "/images/products/full/cat-fish-800.webp"
   },
   {
-    "name": "CAT FISH",
-    "slug": "cat-fish-2",
-    "imageUrl": "/images/products/full/cat-fish-2-800.webp"
+    "name": "CHECKER CUSTERD VANNILA",
+    "slug": "checker-custerd-vannila",
+    "imageUrl": "/images/products/full/checker-custerd-vannila-800.webp"
   },
   {
     "name": "CHICKEN DRUMSTICKS",
@@ -360,14 +375,29 @@
     "imageUrl": "/images/products/full/close-up-800.webp"
   },
   {
-    "name": "CORN DOUGH",
-    "slug": "corn-dough-2",
-    "imageUrl": "/images/products/full/corn-dough-2-800.webp"
+    "name": "COCKTAIL PEANUTS",
+    "slug": "cocktail-peanuts",
+    "imageUrl": "/images/products/full/cocktail-peanuts-800.webp"
+  },
+  {
+    "name": "COCONUT FRUIT",
+    "slug": "coconut-fruit",
+    "imageUrl": "/images/products/full/coconut-fruit-800.webp"
+  },
+  {
+    "name": "COFFE MATE BIG",
+    "slug": "coffe-mate-big",
+    "imageUrl": "/images/products/full/coffe-mate-big-800.webp"
   },
   {
     "name": "CORN DOUGH",
     "slug": "corn-dough",
     "imageUrl": "/images/products/full/corn-dough-800.webp"
+  },
+  {
+    "name": "CORN DOUGH",
+    "slug": "corn-dough-2",
+    "imageUrl": "/images/products/full/corn-dough-2-800.webp"
   },
   {
     "name": "CORNED BEEF",
@@ -425,6 +455,11 @@
     "imageUrl": "/images/products/full/dalgety-lemon-and-ginger-800.webp"
   },
   {
+    "name": "DAWN GROUND PRAWN",
+    "slug": "dawn-ground-prawn",
+    "imageUrl": "/images/products/full/dawn-ground-prawn-800.webp"
+  },
+  {
     "name": "DE RICA",
     "slug": "de-rica-2",
     "imageUrl": "/images/products/full/de-rica-2-800.webp"
@@ -448,6 +483,11 @@
     "name": "DRIED IRU 100G",
     "slug": "dried-iru-100g",
     "imageUrl": "/images/products/full/dried-iru-100g-800.webp"
+  },
+  {
+    "name": "DRIED SHAWA FISH 1KG",
+    "slug": "dried-shawa-fish-1kg",
+    "imageUrl": "/images/products/full/dried-shawa-fish-1kg-800.webp"
   },
   {
     "name": "DRY UGWU",
@@ -601,23 +641,23 @@
   },
   {
     "name": "GROUND CRAYFISH",
-    "slug": "ground-crayfish",
-    "imageUrl": "/images/products/full/ground-crayfish-800.webp"
-  },
-  {
-    "name": "GROUND CRAYFISH",
     "slug": "ground-crayfish-2",
     "imageUrl": "/images/products/full/ground-crayfish-2-800.webp"
   },
   {
     "name": "GROUND CRAYFISH",
-    "slug": "ground-crayfish-4",
-    "imageUrl": "/images/products/full/ground-crayfish-4-800.webp"
+    "slug": "ground-crayfish",
+    "imageUrl": "/images/products/full/ground-crayfish-800.webp"
   },
   {
     "name": "GROUND CRAYFISH",
     "slug": "ground-crayfish-3",
     "imageUrl": "/images/products/full/ground-crayfish-3-800.webp"
+  },
+  {
+    "name": "GROUND CRAYFISH",
+    "slug": "ground-crayfish-4",
+    "imageUrl": "/images/products/full/ground-crayfish-4-800.webp"
   },
   {
     "name": "GROUND EGUSI",
@@ -676,13 +716,13 @@
   },
   {
     "name": "HENKO WHOLE HARD CHICKEN",
-    "slug": "henko-whole-hard-chicken-2",
-    "imageUrl": "/images/products/full/henko-whole-hard-chicken-2-800.webp"
+    "slug": "henko-whole-hard-chicken",
+    "imageUrl": "/images/products/full/henko-whole-hard-chicken-800.webp"
   },
   {
     "name": "HENKO WHOLE HARD CHICKEN",
-    "slug": "henko-whole-hard-chicken",
-    "imageUrl": "/images/products/full/henko-whole-hard-chicken-800.webp"
+    "slug": "henko-whole-hard-chicken-2",
+    "imageUrl": "/images/products/full/henko-whole-hard-chicken-2-800.webp"
   },
   {
     "name": "HONEY BEANS",
@@ -1096,13 +1136,13 @@
   },
   {
     "name": "PALM OIL",
-    "slug": "palm-oil-2",
-    "imageUrl": "/images/products/full/palm-oil-2-800.webp"
+    "slug": "palm-oil",
+    "imageUrl": "/images/products/full/palm-oil-800.webp"
   },
   {
     "name": "PALM OIL",
-    "slug": "palm-oil",
-    "imageUrl": "/images/products/full/palm-oil-800.webp"
+    "slug": "palm-oil-2",
+    "imageUrl": "/images/products/full/palm-oil-2-800.webp"
   },
   {
     "name": "PANGASIUS STEAKS",
@@ -1511,13 +1551,13 @@
   },
   {
     "name": "TS PALM OIL",
-    "slug": "ts-palm-oil",
-    "imageUrl": "/images/products/full/ts-palm-oil-800.webp"
+    "slug": "ts-palm-oil-2",
+    "imageUrl": "/images/products/full/ts-palm-oil-2-800.webp"
   },
   {
     "name": "TS PALM OIL",
-    "slug": "ts-palm-oil-2",
-    "imageUrl": "/images/products/full/ts-palm-oil-2-800.webp"
+    "slug": "ts-palm-oil",
+    "imageUrl": "/images/products/full/ts-palm-oil-800.webp"
   },
   {
     "name": "TS PLANTAIN CHIPS LIGHTLY SALTED",
@@ -1646,13 +1686,13 @@
   },
   {
     "name": "WHOLE EGUSI",
-    "slug": "whole-egusi",
-    "imageUrl": "/images/products/full/whole-egusi-800.webp"
+    "slug": "whole-egusi-2",
+    "imageUrl": "/images/products/full/whole-egusi-2-800.webp"
   },
   {
     "name": "WHOLE EGUSI",
-    "slug": "whole-egusi-2",
-    "imageUrl": "/images/products/full/whole-egusi-2-800.webp"
+    "slug": "whole-egusi",
+    "imageUrl": "/images/products/full/whole-egusi-800.webp"
   },
   {
     "name": "WHOLE TURKEY FULL WINGS",

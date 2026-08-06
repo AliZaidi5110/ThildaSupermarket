@@ -1,0 +1,50 @@
+[
+  {
+    "name": "AF BANGA SOUP",
+    "slug": "af-banga-soup",
+    "imageUrl": "/images/products/full/af-banga-soup-800.webp",
+    "label": "AF Banga Soup seasoning"
+  },
+  {
+    "name": "DAWN GROUND PRAWN",
+    "slug": "dawn-ground-prawn",
+    "imageUrl": "/images/products/full/dawn-ground-prawn-800.webp",
+    "label": "Dawn Ground Prawn"
+  },
+  {
+    "name": "DRIED SHAWA FISH 1KG",
+    "slug": "dried-shawa-fish-1kg",
+    "imageUrl": "/images/products/full/dried-shawa-fish-1kg-800.webp",
+    "label": "Dried Shawa Fish 1kg"
+  },
+  {
+    "name": "COCONUT FRUIT",
+    "slug": "coconut-fruit",
+    "imageUrl": "/images/products/full/coconut-fruit-800.webp",
+    "label": "Coconut Fruit"
+  },
+  {
+    "name": "COFFE MATE BIG",
+    "slug": "coffe-mate-big",
+    "imageUrl": "/images/products/full/coffe-mate-big-800.webp",
+    "label": "Coffee Mate Big"
+  },
+  {
+    "name": "COCKTAIL PEANUTS",
+    "slug": "cocktail-peanuts",
+    "imageUrl": "/images/products/full/cocktail-peanuts-800.webp",
+    "label": "Cocktail Peanuts"
+  },
+  {
+    "name": "CHECKER CUSTERD VANNILA",
+    "slug": "checker-custerd-vannila",
+    "imageUrl": "/images/products/full/checker-custerd-vannila-800.webp",
+    "label": "Checker Vanilla Custard"
+  },
+  {
+    "name": "BROWN B 1.5KG",
+    "slug": "brown-b-1-5kg",
+    "imageUrl": "/images/products/full/brown-b-1-5kg-800.webp",
+    "label": "Brown Beans 1.5kg"
+  }
+]
