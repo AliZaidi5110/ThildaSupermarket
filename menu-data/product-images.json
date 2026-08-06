@@ -196,13 +196,13 @@
   },
   {
     "name": "AYOOLA POUNDO",
-    "slug": "ayoola-poundo",
-    "imageUrl": "/images/products/full/ayoola-poundo-800.webp"
+    "slug": "ayoola-poundo-2",
+    "imageUrl": "/images/products/full/ayoola-poundo-2-800.webp"
   },
   {
     "name": "AYOOLA POUNDO",
-    "slug": "ayoola-poundo-2",
-    "imageUrl": "/images/products/full/ayoola-poundo-2-800.webp"
+    "slug": "ayoola-poundo",
+    "imageUrl": "/images/products/full/ayoola-poundo-800.webp"
   },
   {
     "name": "AYOOLA POUNDO YAM FLOUR",
@@ -228,6 +228,11 @@
     "name": "BANGA PALM OIL 4LTR",
     "slug": "banga-palm-oil-4ltr",
     "imageUrl": "/images/products/full/banga-palm-oil-4ltr-800.webp"
+  },
+  {
+    "name": "BASIL 30G",
+    "slug": "basil-30g",
+    "imageUrl": "/images/products/full/basil-30g-800.webp"
   },
   {
     "name": "BASMATI RICE",
@@ -391,13 +396,13 @@
   },
   {
     "name": "CORN DOUGH",
-    "slug": "corn-dough",
-    "imageUrl": "/images/products/full/corn-dough-800.webp"
+    "slug": "corn-dough-2",
+    "imageUrl": "/images/products/full/corn-dough-2-800.webp"
   },
   {
     "name": "CORN DOUGH",
-    "slug": "corn-dough-2",
-    "imageUrl": "/images/products/full/corn-dough-2-800.webp"
+    "slug": "corn-dough",
+    "imageUrl": "/images/products/full/corn-dough-800.webp"
   },
   {
     "name": "CORNED BEEF",
@@ -521,13 +526,13 @@
   },
   {
     "name": "EASY COOK RICE 5KG",
-    "slug": "easy-cook-rice-5kg-2",
-    "imageUrl": "/images/products/full/easy-cook-rice-5kg-2-800.webp"
+    "slug": "easy-cook-rice-5kg",
+    "imageUrl": "/images/products/full/easy-cook-rice-5kg-800.webp"
   },
   {
     "name": "EASY COOK RICE 5KG",
-    "slug": "easy-cook-rice-5kg",
-    "imageUrl": "/images/products/full/easy-cook-rice-5kg-800.webp"
+    "slug": "easy-cook-rice-5kg-2",
+    "imageUrl": "/images/products/full/easy-cook-rice-5kg-2-800.webp"
   },
   {
     "name": "EGGS",
@@ -706,23 +711,23 @@
   },
   {
     "name": "HECH&MAX FOODS CRAYFISH",
-    "slug": "hech-and-max-foods-crayfish-2",
-    "imageUrl": "/images/products/full/hech-and-max-foods-crayfish-2-800.webp"
-  },
-  {
-    "name": "HECH&MAX FOODS CRAYFISH",
     "slug": "hech-and-max-foods-crayfish",
     "imageUrl": "/images/products/full/hech-and-max-foods-crayfish-800.webp"
   },
   {
-    "name": "HENKO WHOLE HARD CHICKEN",
-    "slug": "henko-whole-hard-chicken",
-    "imageUrl": "/images/products/full/henko-whole-hard-chicken-800.webp"
+    "name": "HECH&MAX FOODS CRAYFISH",
+    "slug": "hech-and-max-foods-crayfish-2",
+    "imageUrl": "/images/products/full/hech-and-max-foods-crayfish-2-800.webp"
   },
   {
     "name": "HENKO WHOLE HARD CHICKEN",
     "slug": "henko-whole-hard-chicken-2",
     "imageUrl": "/images/products/full/henko-whole-hard-chicken-2-800.webp"
+  },
+  {
+    "name": "HENKO WHOLE HARD CHICKEN",
+    "slug": "henko-whole-hard-chicken",
+    "imageUrl": "/images/products/full/henko-whole-hard-chicken-800.webp"
   },
   {
     "name": "HONEY BEANS",
@@ -746,13 +751,13 @@
   },
   {
     "name": "HONEYWELL SEMOLINA",
-    "slug": "honeywell-semolina-2",
-    "imageUrl": "/images/products/full/honeywell-semolina-2-800.webp"
+    "slug": "honeywell-semolina",
+    "imageUrl": "/images/products/full/honeywell-semolina-800.webp"
   },
   {
     "name": "HONEYWELL SEMOLINA",
-    "slug": "honeywell-semolina",
-    "imageUrl": "/images/products/full/honeywell-semolina-800.webp"
+    "slug": "honeywell-semolina-2",
+    "imageUrl": "/images/products/full/honeywell-semolina-2-800.webp"
   },
   {
     "name": "HOT AND SPICY SEASONING",
@@ -1551,13 +1556,13 @@
   },
   {
     "name": "TS PALM OIL",
-    "slug": "ts-palm-oil-2",
-    "imageUrl": "/images/products/full/ts-palm-oil-2-800.webp"
+    "slug": "ts-palm-oil",
+    "imageUrl": "/images/products/full/ts-palm-oil-800.webp"
   },
   {
     "name": "TS PALM OIL",
-    "slug": "ts-palm-oil",
-    "imageUrl": "/images/products/full/ts-palm-oil-800.webp"
+    "slug": "ts-palm-oil-2",
+    "imageUrl": "/images/products/full/ts-palm-oil-2-800.webp"
   },
   {
     "name": "TS PLANTAIN CHIPS LIGHTLY SALTED",
@@ -1686,13 +1691,13 @@
   },
   {
     "name": "WHOLE EGUSI",
-    "slug": "whole-egusi-2",
-    "imageUrl": "/images/products/full/whole-egusi-2-800.webp"
+    "slug": "whole-egusi",
+    "imageUrl": "/images/products/full/whole-egusi-800.webp"
   },
   {
     "name": "WHOLE EGUSI",
-    "slug": "whole-egusi",
-    "imageUrl": "/images/products/full/whole-egusi-800.webp"
+    "slug": "whole-egusi-2",
+    "imageUrl": "/images/products/full/whole-egusi-2-800.webp"
   },
   {
     "name": "WHOLE TURKEY FULL WINGS",
