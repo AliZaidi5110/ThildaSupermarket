@@ -1,0 +1,58 @@
+[
+  {
+    "thildaId": "cmrz4qo74006vmrocu59jk5i7",
+    "thildaName": "BEVELINI PASTA",
+    "remoteName": "Bevelini Spaghetti 500g",
+    "source": "surulere",
+    "imageUrl": "/images/products/full/bevelini-pasta-800.webp",
+    "note": "bevelini.com pasta line via Surulere catalog"
+  },
+  {
+    "thildaId": "cmrz4qkna000umrocn2w3oz8y",
+    "thildaName": "COCACOLA",
+    "remoteName": "Coca-Cola Original Taste 330ml",
+    "source": "fourway",
+    "imageUrl": "/images/products/full/cocacola-800.webp",
+    "note": "coca-cola.com classic via 4 Way Foods"
+  },
+  {
+    "thildaId": "cmrz4qmai0036mrocxevq4mak",
+    "thildaName": "TILDA ECOOK LGRAIN RICE",
+    "remoteName": "Tilda Easy Cook Long Grain Rice 20kg",
+    "source": "fourway",
+    "imageUrl": "/images/products/full/tilda-ecook-lgrain-rice-800.webp",
+    "note": "tilda.com easy cook via 4 Way Foods"
+  },
+  {
+    "thildaId": "cmrz4qmai0037mrocw0t9ucwb",
+    "thildaName": "TILDA ECOOK LGRAIN RICE",
+    "remoteName": "Tilda Easy Cook Long Grain Rice 5kg",
+    "source": "fourway",
+    "imageUrl": "/images/products/full/tilda-ecook-lgrain-rice-2-800.webp",
+    "note": "tilda.com easy cook via 4 Way Foods"
+  },
+  {
+    "thildaId": "cmrz4qne1005dmroc8ejcxlfc",
+    "thildaName": "AF G PRAWN",
+    "remoteName": "Niyis Ground Prawn 200g",
+    "source": "niyis",
+    "imageUrl": "/images/products/full/af-g-prawn-800.webp",
+    "note": "ground prawn seasoning pack"
+  },
+  {
+    "thildaId": "cmrz4qndy004cmrocpai1qcc7",
+    "thildaName": "TROPICAL SUN PENCOCO 330GMS",
+    "remoteName": "Tropical Sun Crunchy Coconut Peanuts 330g",
+    "source": "gemini",
+    "imageUrl": "/images/products/full/tropical-sun-pencoco-330gms-800.webp",
+    "note": "PENCOCO 330g ≈ Tropical Sun Crunchy Coconut Peanuts 330g"
+  },
+  {
+    "thildaId": "cmrz4qs8p00bqmroc9vtd0kvd",
+    "thildaName": "FUFU PACK OF 5",
+    "remoteName": "Plantain Fufu Flour",
+    "source": "tropicalsun",
+    "imageUrl": "/images/products/full/fufu-pack-of-5-800.webp",
+    "note": "tropicalsunfoods.com Plantain Fufu Flour"
+  }
+]

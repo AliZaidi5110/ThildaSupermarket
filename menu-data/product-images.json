@@ -75,6 +75,11 @@
     "imageUrl": "/images/products/full/af-dried-okazi-leaves-800.webp"
   },
   {
+    "name": "AF G PRAWN",
+    "slug": "af-g-prawn",
+    "imageUrl": "/images/products/full/af-g-prawn-800.webp"
+  },
+  {
     "name": "AF GROUND EGUSI 100G",
     "slug": "af-ground-egusi-100g",
     "imageUrl": "/images/products/full/af-ground-egusi-100g-800.webp"
@@ -161,13 +166,13 @@
   },
   {
     "name": "ALL PURPOSE SEASONING",
-    "slug": "all-purpose-seasoning-2",
-    "imageUrl": "/images/products/full/all-purpose-seasoning-2-800.webp"
+    "slug": "all-purpose-seasoning",
+    "imageUrl": "/images/products/full/all-purpose-seasoning-800.webp"
   },
   {
     "name": "ALL PURPOSE SEASONING",
-    "slug": "all-purpose-seasoning",
-    "imageUrl": "/images/products/full/all-purpose-seasoning-800.webp"
+    "slug": "all-purpose-seasoning-2",
+    "imageUrl": "/images/products/full/all-purpose-seasoning-2-800.webp"
   },
   {
     "name": "AMSTEL MALT",
@@ -280,6 +285,11 @@
     "imageUrl": "/images/products/full/beef-tripe-800.webp"
   },
   {
+    "name": "BEVELINI PASTA",
+    "slug": "bevelini-pasta",
+    "imageUrl": "/images/products/full/bevelini-pasta-800.webp"
+  },
+  {
     "name": "BITTER LEAF",
     "slug": "bitter-leaf",
     "imageUrl": "/images/products/full/bitter-leaf-800.webp"
@@ -376,13 +386,13 @@
   },
   {
     "name": "CAT FISH",
-    "slug": "cat-fish",
-    "imageUrl": "/images/products/full/cat-fish-800.webp"
+    "slug": "cat-fish-2",
+    "imageUrl": "/images/products/full/cat-fish-2-800.webp"
   },
   {
     "name": "CAT FISH",
-    "slug": "cat-fish-2",
-    "imageUrl": "/images/products/full/cat-fish-2-800.webp"
+    "slug": "cat-fish",
+    "imageUrl": "/images/products/full/cat-fish-800.webp"
   },
   {
     "name": "CHECKER CUSTERD VANNILA",
@@ -408,6 +418,11 @@
     "name": "CLOSE UP",
     "slug": "close-up",
     "imageUrl": "/images/products/full/close-up-800.webp"
+  },
+  {
+    "name": "COCACOLA",
+    "slug": "cocacola",
+    "imageUrl": "/images/products/full/cocacola-800.webp"
   },
   {
     "name": "COCKTAIL PEANUTS",
@@ -561,13 +576,13 @@
   },
   {
     "name": "EASY COOK RICE 5KG",
-    "slug": "easy-cook-rice-5kg",
-    "imageUrl": "/images/products/full/easy-cook-rice-5kg-800.webp"
+    "slug": "easy-cook-rice-5kg-2",
+    "imageUrl": "/images/products/full/easy-cook-rice-5kg-2-800.webp"
   },
   {
     "name": "EASY COOK RICE 5KG",
-    "slug": "easy-cook-rice-5kg-2",
-    "imageUrl": "/images/products/full/easy-cook-rice-5kg-2-800.webp"
+    "slug": "easy-cook-rice-5kg",
+    "imageUrl": "/images/products/full/easy-cook-rice-5kg-800.webp"
   },
   {
     "name": "EGGS",
@@ -598,6 +613,11 @@
     "name": "FF BUNS MIX",
     "slug": "ff-buns-mix",
     "imageUrl": "/images/products/full/ff-buns-mix-800.webp"
+  },
+  {
+    "name": "FUFU PACK OF 5",
+    "slug": "fufu-pack-of-5",
+    "imageUrl": "/images/products/full/fufu-pack-of-5-800.webp"
   },
   {
     "name": "Frozen iru",
@@ -706,11 +726,6 @@
   },
   {
     "name": "GROUND CRAYFISH",
-    "slug": "ground-crayfish-4",
-    "imageUrl": "/images/products/full/ground-crayfish-4-800.webp"
-  },
-  {
-    "name": "GROUND CRAYFISH",
     "slug": "ground-crayfish-2",
     "imageUrl": "/images/products/full/ground-crayfish-2-800.webp"
   },
@@ -718,6 +733,11 @@
     "name": "GROUND CRAYFISH",
     "slug": "ground-crayfish",
     "imageUrl": "/images/products/full/ground-crayfish-800.webp"
+  },
+  {
+    "name": "GROUND CRAYFISH",
+    "slug": "ground-crayfish-4",
+    "imageUrl": "/images/products/full/ground-crayfish-4-800.webp"
   },
   {
     "name": "GROUND EGUSI",
@@ -771,13 +791,13 @@
   },
   {
     "name": "HECH&MAX FOODS CRAYFISH",
-    "slug": "hech-and-max-foods-crayfish-2",
-    "imageUrl": "/images/products/full/hech-and-max-foods-crayfish-2-800.webp"
+    "slug": "hech-and-max-foods-crayfish",
+    "imageUrl": "/images/products/full/hech-and-max-foods-crayfish-800.webp"
   },
   {
     "name": "HECH&MAX FOODS CRAYFISH",
-    "slug": "hech-and-max-foods-crayfish",
-    "imageUrl": "/images/products/full/hech-and-max-foods-crayfish-800.webp"
+    "slug": "hech-and-max-foods-crayfish-2",
+    "imageUrl": "/images/products/full/hech-and-max-foods-crayfish-2-800.webp"
   },
   {
     "name": "HENKO LEG HCF",
@@ -786,13 +806,13 @@
   },
   {
     "name": "HENKO WHOLE HARD CHICKEN",
-    "slug": "henko-whole-hard-chicken",
-    "imageUrl": "/images/products/full/henko-whole-hard-chicken-800.webp"
+    "slug": "henko-whole-hard-chicken-2",
+    "imageUrl": "/images/products/full/henko-whole-hard-chicken-2-800.webp"
   },
   {
     "name": "HENKO WHOLE HARD CHICKEN",
-    "slug": "henko-whole-hard-chicken-2",
-    "imageUrl": "/images/products/full/henko-whole-hard-chicken-2-800.webp"
+    "slug": "henko-whole-hard-chicken",
+    "imageUrl": "/images/products/full/henko-whole-hard-chicken-800.webp"
   },
   {
     "name": "HONEY BEANS",
@@ -1116,8 +1136,8 @@
   },
   {
     "name": "MORINGA",
-    "slug": "moringa-2",
-    "imageUrl": "/images/products/full/moringa-2-800.webp"
+    "slug": "moringa-3",
+    "imageUrl": "/images/products/full/moringa-3-800.webp"
   },
   {
     "name": "MORINGA",
@@ -1126,8 +1146,8 @@
   },
   {
     "name": "MORINGA",
-    "slug": "moringa-3",
-    "imageUrl": "/images/products/full/moringa-3-800.webp"
+    "slug": "moringa-2",
+    "imageUrl": "/images/products/full/moringa-2-800.webp"
   },
   {
     "name": "MR CHEF FRIED RICE SEASONING",
@@ -1291,13 +1311,13 @@
   },
   {
     "name": "PALM OIL",
-    "slug": "palm-oil",
-    "imageUrl": "/images/products/full/palm-oil-800.webp"
+    "slug": "palm-oil-2",
+    "imageUrl": "/images/products/full/palm-oil-2-800.webp"
   },
   {
     "name": "PALM OIL",
-    "slug": "palm-oil-2",
-    "imageUrl": "/images/products/full/palm-oil-2-800.webp"
+    "slug": "palm-oil",
+    "imageUrl": "/images/products/full/palm-oil-800.webp"
   },
   {
     "name": "PALMSOUP UNI FRESH",
@@ -1575,6 +1595,16 @@
     "imageUrl": "/images/products/full/tilapia-big-800.webp"
   },
   {
+    "name": "TILDA ECOOK LGRAIN RICE",
+    "slug": "tilda-ecook-lgrain-rice",
+    "imageUrl": "/images/products/full/tilda-ecook-lgrain-rice-800.webp"
+  },
+  {
+    "name": "TILDA ECOOK LGRAIN RICE",
+    "slug": "tilda-ecook-lgrain-rice-2",
+    "imageUrl": "/images/products/full/tilda-ecook-lgrain-rice-2-800.webp"
+  },
+  {
     "name": "TILDA RICE",
     "slug": "tilda-rice",
     "imageUrl": "/images/products/full/tilda-rice-800.webp"
@@ -1623,6 +1653,11 @@
     "name": "TROPICAL SUN CHICKEN SEASONING 100G",
     "slug": "tropical-sun-chicken-seasoning-100g",
     "imageUrl": "/images/products/full/tropical-sun-chicken-seasoning-100g-800.webp"
+  },
+  {
+    "name": "TROPICAL SUN PENCOCO 330GMS",
+    "slug": "tropical-sun-pencoco-330gms",
+    "imageUrl": "/images/products/full/tropical-sun-pencoco-330gms-800.webp"
   },
   {
     "name": "TROPICAL SUN POWDERED MILK",
@@ -1746,13 +1781,13 @@
   },
   {
     "name": "TS PALM OIL",
-    "slug": "ts-palm-oil-2",
-    "imageUrl": "/images/products/full/ts-palm-oil-2-800.webp"
+    "slug": "ts-palm-oil",
+    "imageUrl": "/images/products/full/ts-palm-oil-800.webp"
   },
   {
     "name": "TS PALM OIL",
-    "slug": "ts-palm-oil",
-    "imageUrl": "/images/products/full/ts-palm-oil-800.webp"
+    "slug": "ts-palm-oil-2",
+    "imageUrl": "/images/products/full/ts-palm-oil-2-800.webp"
   },
   {
     "name": "TS PLANTAIN CHIPS LIGHTLY SALTED",
@@ -1896,13 +1931,13 @@
   },
   {
     "name": "Utazi Leafs",
-    "slug": "utazi-leafs-2",
-    "imageUrl": "/images/products/full/utazi-leafs-2-800.webp"
+    "slug": "utazi-leafs",
+    "imageUrl": "/images/products/full/utazi-leafs-800.webp"
   },
   {
     "name": "Utazi Leafs",
-    "slug": "utazi-leafs",
-    "imageUrl": "/images/products/full/utazi-leafs-800.webp"
+    "slug": "utazi-leafs-2",
+    "imageUrl": "/images/products/full/utazi-leafs-2-800.webp"
   },
   {
     "name": "VAMINO SOYMILK 300ML",
@@ -1926,13 +1961,13 @@
   },
   {
     "name": "WHOLE EGUSI",
-    "slug": "whole-egusi",
-    "imageUrl": "/images/products/full/whole-egusi-800.webp"
+    "slug": "whole-egusi-2",
+    "imageUrl": "/images/products/full/whole-egusi-2-800.webp"
   },
   {
     "name": "WHOLE EGUSI",
-    "slug": "whole-egusi-2",
-    "imageUrl": "/images/products/full/whole-egusi-2-800.webp"
+    "slug": "whole-egusi",
+    "imageUrl": "/images/products/full/whole-egusi-800.webp"
   },
   {
     "name": "WHOLE TURKEY FULL WINGS",
@@ -1991,13 +2026,13 @@
   },
   {
     "name": "ZOMI PALM OIL",
-    "slug": "zomi-palm-oil",
-    "imageUrl": "/images/products/full/zomi-palm-oil-800.webp"
+    "slug": "zomi-palm-oil-2",
+    "imageUrl": "/images/products/full/zomi-palm-oil-2-800.webp"
   },
   {
     "name": "ZOMI PALM OIL",
-    "slug": "zomi-palm-oil-2",
-    "imageUrl": "/images/products/full/zomi-palm-oil-2-800.webp"
+    "slug": "zomi-palm-oil",
+    "imageUrl": "/images/products/full/zomi-palm-oil-800.webp"
   },
   {
     "name": "aani bay leaves",
