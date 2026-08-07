@@ -1,12 +1,10 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   images: {
-    // Serve AVIF/WebP via /_next/image (Vercel Image CDN in production)
-    formats: ["image/avif", "image/webp"],
-    // Match real layout: product grid ~2–4 cols, category tiles, hero
-    deviceSizes: [640, 750, 828, 1080, 1200, 1600, 1920],
-    imageSizes: [96, 128, 192, 256, 384, 400, 640],
-    minimumCacheTTL: 60 * 60 * 24 * 30, // 30 days
+    // Product assets are already optimized WebP (400/800). Serving via
+    // /_next/image hits Vercel's Image Optimization quota (402 once exhausted)
+    // and breaks the shop grid even though /images/products/* files exist.
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: "https",
