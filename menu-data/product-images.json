@@ -1,5 +1,10 @@
 [
   {
+    "name": "10L VEG OIL",
+    "slug": "10l-veg-oil",
+    "imageUrl": "/images/products/full/10l-veg-oil-800.webp"
+  },
+  {
     "name": "10kg garri ORI BEE",
     "slug": "10kg-garri-ori-bee",
     "imageUrl": "/images/products/full/10kg-garri-ori-bee-800.webp"
@@ -135,6 +140,11 @@
     "imageUrl": "/images/products/full/africa-finest-dried-anchovies-80g-800.webp"
   },
   {
+    "name": "AFRICA FINEST WHOLE SMOKED PRAWN",
+    "slug": "africa-finest-whole-smoked-prawn",
+    "imageUrl": "/images/products/full/africa-finest-whole-smoked-prawn-800.webp"
+  },
+  {
     "name": "AFRICAN BITTER LEAVES 25G",
     "slug": "african-bitter-leaves-25g",
     "imageUrl": "/images/products/full/african-bitter-leaves-25g-800.webp"
@@ -195,6 +205,11 @@
     "imageUrl": "/images/products/full/as-whole-ogbono-800.webp"
   },
   {
+    "name": "AYOOLA 1.8KG",
+    "slug": "ayoola-1-8kg",
+    "imageUrl": "/images/products/full/ayoola-1-8kg-800.webp"
+  },
+  {
     "name": "AYOOLA POUNDO",
     "slug": "ayoola-poundo-2",
     "imageUrl": "/images/products/full/ayoola-poundo-2-800.webp"
@@ -225,6 +240,11 @@
     "imageUrl": "/images/products/full/banana-custard-800.webp"
   },
   {
+    "name": "BANGA",
+    "slug": "banga",
+    "imageUrl": "/images/products/full/banga-800.webp"
+  },
+  {
     "name": "BANGA PALM OIL 4LTR",
     "slug": "banga-palm-oil-4ltr",
     "imageUrl": "/images/products/full/banga-palm-oil-4ltr-800.webp"
@@ -238,6 +258,11 @@
     "name": "BASMATI RICE",
     "slug": "basmati-rice",
     "imageUrl": "/images/products/full/basmati-rice-800.webp"
+  },
+  {
+    "name": "BAWA BIG per box",
+    "slug": "bawa-big-per-box",
+    "imageUrl": "/images/products/full/bawa-big-per-box-800.webp"
   },
   {
     "name": "BEEF FEET",
@@ -396,13 +421,13 @@
   },
   {
     "name": "CORN DOUGH",
-    "slug": "corn-dough-2",
-    "imageUrl": "/images/products/full/corn-dough-2-800.webp"
+    "slug": "corn-dough",
+    "imageUrl": "/images/products/full/corn-dough-800.webp"
   },
   {
     "name": "CORN DOUGH",
-    "slug": "corn-dough",
-    "imageUrl": "/images/products/full/corn-dough-800.webp"
+    "slug": "corn-dough-2",
+    "imageUrl": "/images/products/full/corn-dough-2-800.webp"
   },
   {
     "name": "CORNED BEEF",
@@ -621,13 +646,13 @@
   },
   {
     "name": "GOLDEN MORN",
-    "slug": "golden-morn",
-    "imageUrl": "/images/products/full/golden-morn-800.webp"
+    "slug": "golden-morn-2",
+    "imageUrl": "/images/products/full/golden-morn-2-800.webp"
   },
   {
     "name": "GOLDEN MORN",
-    "slug": "golden-morn-2",
-    "imageUrl": "/images/products/full/golden-morn-2-800.webp"
+    "slug": "golden-morn",
+    "imageUrl": "/images/products/full/golden-morn-800.webp"
   },
   {
     "name": "GOLDEN SEMOVITA",
@@ -646,23 +671,23 @@
   },
   {
     "name": "GROUND CRAYFISH",
-    "slug": "ground-crayfish-2",
-    "imageUrl": "/images/products/full/ground-crayfish-2-800.webp"
-  },
-  {
-    "name": "GROUND CRAYFISH",
     "slug": "ground-crayfish",
     "imageUrl": "/images/products/full/ground-crayfish-800.webp"
   },
   {
     "name": "GROUND CRAYFISH",
-    "slug": "ground-crayfish-3",
-    "imageUrl": "/images/products/full/ground-crayfish-3-800.webp"
+    "slug": "ground-crayfish-4",
+    "imageUrl": "/images/products/full/ground-crayfish-4-800.webp"
   },
   {
     "name": "GROUND CRAYFISH",
-    "slug": "ground-crayfish-4",
-    "imageUrl": "/images/products/full/ground-crayfish-4-800.webp"
+    "slug": "ground-crayfish-2",
+    "imageUrl": "/images/products/full/ground-crayfish-2-800.webp"
+  },
+  {
+    "name": "GROUND CRAYFISH",
+    "slug": "ground-crayfish-3",
+    "imageUrl": "/images/products/full/ground-crayfish-3-800.webp"
   },
   {
     "name": "GROUND EGUSI",
@@ -721,13 +746,13 @@
   },
   {
     "name": "HENKO WHOLE HARD CHICKEN",
-    "slug": "henko-whole-hard-chicken-2",
-    "imageUrl": "/images/products/full/henko-whole-hard-chicken-2-800.webp"
+    "slug": "henko-whole-hard-chicken",
+    "imageUrl": "/images/products/full/henko-whole-hard-chicken-800.webp"
   },
   {
     "name": "HENKO WHOLE HARD CHICKEN",
-    "slug": "henko-whole-hard-chicken",
-    "imageUrl": "/images/products/full/henko-whole-hard-chicken-800.webp"
+    "slug": "henko-whole-hard-chicken-2",
+    "imageUrl": "/images/products/full/henko-whole-hard-chicken-2-800.webp"
   },
   {
     "name": "HONEY BEANS",
@@ -1141,13 +1166,13 @@
   },
   {
     "name": "PALM OIL",
-    "slug": "palm-oil",
-    "imageUrl": "/images/products/full/palm-oil-800.webp"
+    "slug": "palm-oil-2",
+    "imageUrl": "/images/products/full/palm-oil-2-800.webp"
   },
   {
     "name": "PALM OIL",
-    "slug": "palm-oil-2",
-    "imageUrl": "/images/products/full/palm-oil-2-800.webp"
+    "slug": "palm-oil",
+    "imageUrl": "/images/products/full/palm-oil-800.webp"
   },
   {
     "name": "PANGASIUS STEAKS",

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "BANGA",
+    "slug": "banga",
+    "imageUrl": "/images/products/full/banga-800.webp",
+    "label": "Banga Palm Fruit Concentrate"
+  },
+  {
+    "name": "BAWA BIG per box",
+    "slug": "bawa-big-per-box",
+    "imageUrl": "/images/products/full/bawa-big-per-box-800.webp",
+    "label": "Bawa Premium Grains box"
+  },
+  {
+    "name": "AFRICA FINEST WHOLE SMOKED PRAWN",
+    "slug": "africa-finest-whole-smoked-prawn",
+    "imageUrl": "/images/products/full/africa-finest-whole-smoked-prawn-800.webp",
+    "label": "Africa Finest Whole Smoked Prawns"
+  },
+  {
+    "name": "AYOOLA 1.8KG",
+    "slug": "ayoola-1-8kg",
+    "imageUrl": "/images/products/full/ayoola-1-8kg-800.webp",
+    "label": "Ayoola Poundo Yam 1.8kg"
+  },
+  {
+    "name": "10L VEG OIL",
+    "slug": "10l-veg-oil",
+    "imageUrl": "/images/products/full/10l-veg-oil-800.webp",
+    "label": "10L Vegetable Oil"
+  }
+]
