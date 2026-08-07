@@ -211,13 +211,13 @@
   },
   {
     "name": "AYOOLA POUNDO",
-    "slug": "ayoola-poundo-2",
-    "imageUrl": "/images/products/full/ayoola-poundo-2-800.webp"
+    "slug": "ayoola-poundo",
+    "imageUrl": "/images/products/full/ayoola-poundo-800.webp"
   },
   {
     "name": "AYOOLA POUNDO",
-    "slug": "ayoola-poundo",
-    "imageUrl": "/images/products/full/ayoola-poundo-800.webp"
+    "slug": "ayoola-poundo-2",
+    "imageUrl": "/images/products/full/ayoola-poundo-2-800.webp"
   },
   {
     "name": "AYOOLA POUNDO YAM FLOUR",
@@ -308,6 +308,11 @@
     "name": "BONGA FILLET ( SHAWA)",
     "slug": "bonga-fillet-shawa",
     "imageUrl": "/images/products/full/bonga-fillet-shawa-800.webp"
+  },
+  {
+    "name": "BOURN VITA 500G",
+    "slug": "bourn-vita-500g",
+    "imageUrl": "/images/products/full/bourn-vita-500g-800.webp"
   },
   {
     "name": "BREEDER LEG",
@@ -510,6 +515,11 @@
     "imageUrl": "/images/products/full/dr-beef-and-steak-season-800.webp"
   },
   {
+    "name": "DR EVERYDAY SEASON",
+    "slug": "dr-everyday-season",
+    "imageUrl": "/images/products/full/dr-everyday-season-800.webp"
+  },
+  {
     "name": "DRIED IRU 100G",
     "slug": "dried-iru-100g",
     "imageUrl": "/images/products/full/dried-iru-100g-800.webp"
@@ -601,6 +611,11 @@
   },
   {
     "name": "GARI",
+    "slug": "gari-2",
+    "imageUrl": "/images/products/full/gari-2-800.webp"
+  },
+  {
+    "name": "GARI",
     "slug": "gari",
     "imageUrl": "/images/products/full/gari-800.webp"
   },
@@ -645,6 +660,11 @@
     "imageUrl": "/images/products/full/gino-tomato-paste-800g-800.webp"
   },
   {
+    "name": "GINOJOLLOF",
+    "slug": "ginojollof",
+    "imageUrl": "/images/products/full/ginojollof-800.webp"
+  },
+  {
     "name": "GOLDEN MORN",
     "slug": "golden-morn-2",
     "imageUrl": "/images/products/full/golden-morn-2-800.webp"
@@ -660,6 +680,11 @@
     "imageUrl": "/images/products/full/golden-semovita-800.webp"
   },
   {
+    "name": "GOLDERN MORN 600G",
+    "slug": "goldern-morn-600g",
+    "imageUrl": "/images/products/full/goldern-morn-600g-800.webp"
+  },
+  {
     "name": "GRANDIOS PAP",
     "slug": "grandios-pap",
     "imageUrl": "/images/products/full/grandios-pap-800.webp"
@@ -671,8 +696,8 @@
   },
   {
     "name": "GROUND CRAYFISH",
-    "slug": "ground-crayfish-2",
-    "imageUrl": "/images/products/full/ground-crayfish-2-800.webp"
+    "slug": "ground-crayfish-4",
+    "imageUrl": "/images/products/full/ground-crayfish-4-800.webp"
   },
   {
     "name": "GROUND CRAYFISH",
@@ -681,13 +706,13 @@
   },
   {
     "name": "GROUND CRAYFISH",
-    "slug": "ground-crayfish-4",
-    "imageUrl": "/images/products/full/ground-crayfish-4-800.webp"
+    "slug": "ground-crayfish-3",
+    "imageUrl": "/images/products/full/ground-crayfish-3-800.webp"
   },
   {
     "name": "GROUND CRAYFISH",
-    "slug": "ground-crayfish-3",
-    "imageUrl": "/images/products/full/ground-crayfish-3-800.webp"
+    "slug": "ground-crayfish-2",
+    "imageUrl": "/images/products/full/ground-crayfish-2-800.webp"
   },
   {
     "name": "GROUND EGUSI",
@@ -741,13 +766,18 @@
   },
   {
     "name": "HECH&MAX FOODS CRAYFISH",
+    "slug": "hech-and-max-foods-crayfish-2",
+    "imageUrl": "/images/products/full/hech-and-max-foods-crayfish-2-800.webp"
+  },
+  {
+    "name": "HECH&MAX FOODS CRAYFISH",
     "slug": "hech-and-max-foods-crayfish",
     "imageUrl": "/images/products/full/hech-and-max-foods-crayfish-800.webp"
   },
   {
-    "name": "HECH&MAX FOODS CRAYFISH",
-    "slug": "hech-and-max-foods-crayfish-2",
-    "imageUrl": "/images/products/full/hech-and-max-foods-crayfish-2-800.webp"
+    "name": "HENKO LEG HCF",
+    "slug": "henko-leg-hcf",
+    "imageUrl": "/images/products/full/henko-leg-hcf-800.webp"
   },
   {
     "name": "HENKO WHOLE HARD CHICKEN",
@@ -850,6 +880,11 @@
     "imageUrl": "/images/products/full/ik-pepper-soup-spice-800.webp"
   },
   {
+    "name": "IS EASYCOOCK RICE 10KG",
+    "slug": "is-easycoock-rice-10kg",
+    "imageUrl": "/images/products/full/is-easycoock-rice-10kg-800.webp"
+  },
+  {
     "name": "IWISA MAIZE MEAL",
     "slug": "iwisa-maize-meal",
     "imageUrl": "/images/products/full/iwisa-maize-meal-800.webp"
@@ -863,6 +898,11 @@
     "name": "JOLLOF SEASONING",
     "slug": "jollof-seasoning",
     "imageUrl": "/images/products/full/jollof-seasoning-800.webp"
+  },
+  {
+    "name": "JS GROUND EGUSI",
+    "slug": "js-ground-egusi",
+    "imageUrl": "/images/products/full/js-ground-egusi-800.webp"
   },
   {
     "name": "JS WHOLE EGUSI",
@@ -903,6 +943,11 @@
     "name": "Just African Poundo Yam",
     "slug": "just-african-poundo-yam",
     "imageUrl": "/images/products/full/just-african-poundo-yam-800.webp"
+  },
+  {
+    "name": "KHADUS PEANUTS BIG",
+    "slug": "khadus-peanuts-big",
+    "imageUrl": "/images/products/full/khadus-peanuts-big-800.webp"
   },
   {
     "name": "KHADUS ROASTED PEANUT",
@@ -975,6 +1020,11 @@
     "imageUrl": "/images/products/full/lion-dried-thyme-800.webp"
   },
   {
+    "name": "LIVER",
+    "slug": "liver",
+    "imageUrl": "/images/products/full/liver-800.webp"
+  },
+  {
     "name": "Lady B Custard",
     "slug": "lady-b-custard",
     "imageUrl": "/images/products/full/lady-b-custard-800.webp"
@@ -1035,6 +1085,11 @@
     "imageUrl": "/images/products/full/maltina-can-800.webp"
   },
   {
+    "name": "MAMA FINEST GARI",
+    "slug": "mama-finest-gari",
+    "imageUrl": "/images/products/full/mama-finest-gari-800.webp"
+  },
+  {
     "name": "MILD CURRY",
     "slug": "mild-curry",
     "imageUrl": "/images/products/full/mild-curry-800.webp"
@@ -1048,6 +1103,21 @@
     "name": "MILO REFILL 800g",
     "slug": "milo-refill-800g",
     "imageUrl": "/images/products/full/milo-refill-800g-800.webp"
+  },
+  {
+    "name": "MORINGA",
+    "slug": "moringa-3",
+    "imageUrl": "/images/products/full/moringa-3-800.webp"
+  },
+  {
+    "name": "MORINGA",
+    "slug": "moringa",
+    "imageUrl": "/images/products/full/moringa-800.webp"
+  },
+  {
+    "name": "MORINGA",
+    "slug": "moringa-2",
+    "imageUrl": "/images/products/full/moringa-2-800.webp"
   },
   {
     "name": "MR CHEF FRIED RICE SEASONING",
@@ -1120,9 +1190,19 @@
     "imageUrl": "/images/products/full/oat-poundo-4kg-800.webp"
   },
   {
+    "name": "OKASI LEAF",
+    "slug": "okasi-leaf",
+    "imageUrl": "/images/products/full/okasi-leaf-800.webp"
+  },
+  {
     "name": "OKRA",
     "slug": "okra",
     "imageUrl": "/images/products/full/okra-800.webp"
+  },
+  {
+    "name": "OLAOLA 2.267KG",
+    "slug": "olaola-2-267kg",
+    "imageUrl": "/images/products/full/olaola-2-267kg-800.webp"
   },
   {
     "name": "OLU OLU PALM OIL",
@@ -1200,9 +1280,19 @@
     "imageUrl": "/images/products/full/palm-oil-800.webp"
   },
   {
+    "name": "PALMSOUP UNI FRESH",
+    "slug": "palmsoup-uni-fresh",
+    "imageUrl": "/images/products/full/palmsoup-uni-fresh-800.webp"
+  },
+  {
     "name": "PANGASIUS STEAKS",
     "slug": "pangasius-steaks",
     "imageUrl": "/images/products/full/pangasius-steaks-800.webp"
+  },
+  {
+    "name": "PEACOCK",
+    "slug": "peacock",
+    "imageUrl": "/images/products/full/peacock-800.webp"
   },
   {
     "name": "PEAK EVAPORATED MILK",
@@ -1223,6 +1313,11 @@
     "name": "PEAK POWDER 900G",
     "slug": "peak-powder-900g",
     "imageUrl": "/images/products/full/peak-powder-900g-800.webp"
+  },
+  {
+    "name": "PEANUT",
+    "slug": "peanut",
+    "imageUrl": "/images/products/full/peanut-800.webp"
   },
   {
     "name": "PEANUT BUTTER SMOTH",
@@ -1275,6 +1370,16 @@
     "imageUrl": "/images/products/full/poundo-yan-800.webp"
   },
   {
+    "name": "PRAWN",
+    "slug": "prawn",
+    "imageUrl": "/images/products/full/prawn-800.webp"
+  },
+  {
+    "name": "PRESIDENTGOLDEN SELLA",
+    "slug": "presidentgolden-sella",
+    "imageUrl": "/images/products/full/presidentgolden-sella-800.webp"
+  },
+  {
     "name": "PUNA YAM",
     "slug": "puna-yam",
     "imageUrl": "/images/products/full/puna-yam-800.webp"
@@ -1308,6 +1413,11 @@
     "name": "Ripped Plantain",
     "slug": "ripped-plantain",
     "imageUrl": "/images/products/full/ripped-plantain-800.webp"
+  },
+  {
+    "name": "Round About",
+    "slug": "round-about",
+    "imageUrl": "/images/products/full/round-about-800.webp"
   },
   {
     "name": "SARDINES",
@@ -1433,6 +1543,11 @@
     "name": "TETMOSOL MEDICATED SOAP",
     "slug": "tetmosol-medicated-soap",
     "imageUrl": "/images/products/full/tetmosol-medicated-soap-v2-800.webp"
+  },
+  {
+    "name": "THAI HOM MALI FRAGRANTRICE 5KG",
+    "slug": "thai-hom-mali-fragrantrice-5kg",
+    "imageUrl": "/images/products/full/thai-hom-mali-fragrantrice-5kg-800.webp"
   },
   {
     "name": "TILAPIA BIG",
@@ -1606,13 +1721,13 @@
   },
   {
     "name": "TS PALM OIL",
-    "slug": "ts-palm-oil",
-    "imageUrl": "/images/products/full/ts-palm-oil-800.webp"
+    "slug": "ts-palm-oil-2",
+    "imageUrl": "/images/products/full/ts-palm-oil-2-800.webp"
   },
   {
     "name": "TS PALM OIL",
-    "slug": "ts-palm-oil-2",
-    "imageUrl": "/images/products/full/ts-palm-oil-2-800.webp"
+    "slug": "ts-palm-oil",
+    "imageUrl": "/images/products/full/ts-palm-oil-800.webp"
   },
   {
     "name": "TS PLANTAIN CHIPS LIGHTLY SALTED",
@@ -1665,6 +1780,16 @@
     "imageUrl": "/images/products/full/tsun-bean-flour-15kg-800.webp"
   },
   {
+    "name": "TSUN COCONUT PEANUT5029788167441",
+    "slug": "tsun-coconut-peanut5029788167441",
+    "imageUrl": "/images/products/full/tsun-coconut-peanut5029788167441-800.webp"
+  },
+  {
+    "name": "TSUN JAMAICAN CURRY POWER",
+    "slug": "tsun-jamaican-curry-power",
+    "imageUrl": "/images/products/full/tsun-jamaican-curry-power-800.webp"
+  },
+  {
     "name": "TURA SOAP",
     "slug": "tura-soap",
     "imageUrl": "/images/products/full/tura-soap-800.webp"
@@ -1683,6 +1808,11 @@
     "name": "TURKEY WINGS",
     "slug": "turkey-wings",
     "imageUrl": "/images/products/full/turkey-wings-800.webp"
+  },
+  {
+    "name": "Tete vegetables",
+    "slug": "tete-vegetables",
+    "imageUrl": "/images/products/full/tete-vegetables-800.webp"
   },
   {
     "name": "Tilapia 2kg",
@@ -1710,6 +1840,16 @@
     "imageUrl": "/images/products/full/tropical-sun-milk-pounder-800.webp"
   },
   {
+    "name": "UBE PEAR",
+    "slug": "ube-pear",
+    "imageUrl": "/images/products/full/ube-pear-800.webp"
+  },
+  {
+    "name": "UGBA AFRICAN OIL BEAN SEED",
+    "slug": "ugba-african-oil-bean-seed",
+    "imageUrl": "/images/products/full/ugba-african-oil-bean-seed-800.webp"
+  },
+  {
     "name": "ULTRA BRAID EXPRESSION",
     "slug": "ultra-braid-expression",
     "imageUrl": "/images/products/full/ultra-braid-expression-800.webp"
@@ -1728,6 +1868,16 @@
     "name": "Uncut Turkey Wings 2.5kg",
     "slug": "uncut-turkey-wings-2-5kg",
     "imageUrl": "/images/products/full/uncut-turkey-wings-2-5kg-800.webp"
+  },
+  {
+    "name": "Utazi Leafs",
+    "slug": "utazi-leafs-2",
+    "imageUrl": "/images/products/full/utazi-leafs-2-800.webp"
+  },
+  {
+    "name": "Utazi Leafs",
+    "slug": "utazi-leafs",
+    "imageUrl": "/images/products/full/utazi-leafs-800.webp"
   },
   {
     "name": "VAMINO SOYMILK 300ML",
@@ -1770,6 +1920,11 @@
     "imageUrl": "/images/products/full/whole-wheat-800.webp"
   },
   {
+    "name": "WHOLEHOTPEPPER",
+    "slug": "wholehotpepper",
+    "imageUrl": "/images/products/full/wholehotpepper-800.webp"
+  },
+  {
     "name": "White Ogi",
     "slug": "white-ogi",
     "imageUrl": "/images/products/full/white-ogi-800.webp"
@@ -1803,6 +1958,11 @@
     "name": "Yellow Croaker steak",
     "slug": "yellow-croaker-steak",
     "imageUrl": "/images/products/full/yellow-croaker-steak-800.webp"
+  },
+  {
+    "name": "ZOBO",
+    "slug": "zobo",
+    "imageUrl": "/images/products/full/zobo-800.webp"
   },
   {
     "name": "ZOMI PALM OIL",
@@ -1850,6 +2010,11 @@
     "imageUrl": "/images/products/full/cocoyam-800.webp"
   },
   {
+    "name": "cocoyam box per box",
+    "slug": "cocoyam-box-per-box",
+    "imageUrl": "/images/products/full/cocoyam-box-per-box-800.webp"
+  },
+  {
     "name": "custard VANILLA",
     "slug": "custard-vanilla",
     "imageUrl": "/images/products/full/custard-vanilla-800.webp"
@@ -1865,6 +2030,11 @@
     "imageUrl": "/images/products/full/deogab-palm-oil-800.webp"
   },
   {
+    "name": "deric a",
+    "slug": "deric-a",
+    "imageUrl": "/images/products/full/deric-a-800.webp"
+  },
+  {
     "name": "dried thyme",
     "slug": "dried-thyme",
     "imageUrl": "/images/products/full/dried-thyme-800.webp"
@@ -1873,6 +2043,11 @@
     "name": "dry hake fish",
     "slug": "dry-hake-fish",
     "imageUrl": "/images/products/full/dry-hake-fish-800.webp"
+  },
+  {
+    "name": "ewedu",
+    "slug": "ewedu",
+    "imageUrl": "/images/products/full/ewedu-800.webp"
   },
   {
     "name": "fayrous box",
@@ -1893,6 +2068,11 @@
     "name": "goat head cut",
     "slug": "goat-head-cut",
     "imageUrl": "/images/products/full/goat-head-cut-800.webp"
+  },
+  {
+    "name": "good night sleap tee",
+    "slug": "good-night-sleap-tee",
+    "imageUrl": "/images/products/full/good-night-sleap-tee-800.webp"
   },
   {
     "name": "green tea",
@@ -1950,6 +2130,11 @@
     "imageUrl": "/images/products/full/kuli-kuli-100g-800.webp"
   },
   {
+    "name": "magi star BIG",
+    "slug": "magi-star-big",
+    "imageUrl": "/images/products/full/magi-star-big-800.webp"
+  },
+  {
     "name": "malt half",
     "slug": "malt-half",
     "imageUrl": "/images/products/full/malt-half-800.webp"
@@ -1978,6 +2163,11 @@
     "name": "oha leaf",
     "slug": "oha-leaf",
     "imageUrl": "/images/products/full/oha-leaf-800.webp"
+  },
+  {
+    "name": "ponmo cowskin",
+    "slug": "ponmo-cowskin",
+    "imageUrl": "/images/products/full/ponmo-cowskin-800.webp"
   },
   {
     "name": "red long pepper per box",
@@ -2030,6 +2220,11 @@
     "imageUrl": "/images/products/full/tasty-palm-oil-2ltre-800.webp"
   },
   {
+    "name": "ugwu leaf",
+    "slug": "ugwu-leaf",
+    "imageUrl": "/images/products/full/ugwu-leaf-800.webp"
+  },
+  {
     "name": "uziza leaf",
     "slug": "uziza-leaf",
     "imageUrl": "/images/products/full/uziza-leaf-800.webp"
@@ -2038,5 +2233,10 @@
     "name": "village pride easy cook 10kg",
     "slug": "village-pride-easy-cook-10kg",
     "imageUrl": "/images/products/full/village-pride-easy-cook-10kg-800.webp"
+  },
+  {
+    "name": "waterleaf vegetable",
+    "slug": "waterleaf-vegetable",
+    "imageUrl": "/images/products/full/waterleaf-vegetable-800.webp"
   }
 ]

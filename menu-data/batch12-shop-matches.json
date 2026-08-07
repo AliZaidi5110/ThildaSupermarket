@@ -1,82 +1,322 @@
 [
   {
-    "thildaId": "cmrz4qrfv009tmroculy3nvj3",
-    "thildaName": "Tilapia 2kg",
-    "remoteName": "Frozen Tilapia Fish (5Lb)",
+    "thildaId": "cmrz4qlhs001kmroc1drmw1v4",
+    "thildaName": "MAMA FINEST GARI",
+    "remoteName": "Yellow Garri",
     "source": "ileoja",
     "score": 96,
-    "imageUrl": "/images/products/full/tilapia-2kg-800.webp"
+    "imageUrl": "/images/products/full/mama-finest-gari-800.webp"
   },
   {
-    "thildaId": "cmrz4qknb0014mrocn24hp213",
-    "thildaName": "smoke dry catfish",
-    "remoteName": "Smoked Catfish",
+    "thildaId": "cmrz4qlht001pmrociqyz2ui8",
+    "thildaName": "OLAOLA 2.267KG",
+    "remoteName": "Ola-Ola Pounded Yam",
     "source": "ileoja",
     "score": 96,
-    "imageUrl": "/images/products/full/smoke-dry-catfish-800.webp"
+    "imageUrl": "/images/products/full/olaola-2-267kg-800.webp"
   },
   {
-    "thildaId": "cmrz4qlhu0022mroc5uqu63mx",
-    "thildaName": "khadus peanut",
-    "remoteName": "Khadus Peanuts 350g",
-    "source": "surulere",
-    "score": 94,
-    "imageUrl": "/images/products/full/khadus-peanut-800.webp"
+    "thildaId": "cmrz4qlhv002jmrocwn7ufk6z",
+    "thildaName": "UGBA AFRICAN OIL BEAN SEED",
+    "remoteName": "Frozen Ugba",
+    "source": "afrobasketuk",
+    "score": 96,
+    "imageUrl": "/images/products/full/ugba-african-oil-bean-seed-800.webp"
   },
   {
-    "thildaId": "cmrz4qo720067mroc1jslvivp",
-    "thildaName": "GROUND NUT 200G",
-    "remoteName": "Ground Nut",
+    "thildaId": "cmrz4qmai002zmroci9ow9fvy",
+    "thildaName": "PEACOCK",
+    "remoteName": "Peacock Easy Cook Long Grain Rice 5kg",
+    "source": "gemini",
+    "score": 96,
+    "imageUrl": "/images/products/full/peacock-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmai0039mrocie745pad",
+    "thildaName": "DR EVERYDAY SEASON",
+    "remoteName": "Dunn’s River Caribbean Everyday Seasoning 700g",
+    "source": "fourway",
+    "score": 96,
+    "imageUrl": "/images/products/full/dr-everyday-season-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmaj003lmrocw82hi3be",
+    "thildaName": "IS EASYCOOCK RICE 10KG",
+    "remoteName": "Laila Easy Cook Rice 5kg",
+    "source": "fourway",
+    "score": 96,
+    "imageUrl": "/images/products/full/is-easycoock-rice-10kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo70005qmrocne8bc7ru",
+    "thildaName": "WHOLEHOTPEPPER",
+    "remoteName": "Scotch Bonnet Peppers Box 3kg",
+    "source": "fourway",
+    "score": 96,
+    "imageUrl": "/images/products/full/wholehotpepper-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo71005umrocfo7d50ap",
+    "thildaName": "TSUN JAMAICAN CURRY POWER",
+    "remoteName": "Dunn’s River Caribbean Curry Powder Mild 500g x3 Pack",
+    "source": "fourway",
+    "score": 96,
+    "imageUrl": "/images/products/full/tsun-jamaican-curry-power-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qne1005hmroc281i1azh",
+    "thildaName": "Utazi Leafs",
+    "remoteName": "Utazi Leaf (dried)",
     "source": "ileoja",
-    "score": 94,
-    "imageUrl": "/images/products/full/ground-nut-200g-800.webp"
+    "score": 96,
+    "imageUrl": "/images/products/full/utazi-leafs-800.webp"
   },
   {
-    "thildaId": "cmrz4qrg300aimrocxipvpjzd",
-    "thildaName": "KHADUS ROASTED PEANUT",
+    "thildaId": "cmrz4qne1005gmrocifla0bbo",
+    "thildaName": "OKASI LEAF",
+    "remoteName": "Okro",
+    "source": "ileoja",
+    "score": 96,
+    "imageUrl": "/images/products/full/okasi-leaf-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo73006nmrocserjn8co",
+    "thildaName": "PEANUT",
+    "remoteName": "Peanut (Raw)",
+    "source": "ileoja",
+    "score": 96,
+    "imageUrl": "/images/products/full/peanut-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qo720064mroc9em8lzp7",
+    "thildaName": "GARI",
+    "remoteName": "Garri ijebu",
+    "source": "ileoja",
+    "score": 96,
+    "imageUrl": "/images/products/full/gari-2-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2q007omrocdr4gduuu",
+    "thildaName": "PRAWN",
+    "remoteName": "Home Taste Whole Smoked Prawns 40g",
+    "source": "fourway",
+    "score": 96,
+    "imageUrl": "/images/products/full/prawn-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2p0077mrocj9sq9kpn",
+    "thildaName": "ZOBO",
+    "remoteName": "Chaps Premium Zobo Soft Drink 330ml x3",
+    "source": "fourway",
+    "score": 96,
+    "imageUrl": "/images/products/full/zobo-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qqm9008fmroccaaqr0ho",
+    "thildaName": "GOLDERN MORN 600G",
+    "remoteName": "Golden Morn Cereal 900g (Maize and Soya Bean)",
+    "source": "fourway",
+    "score": 96,
+    "imageUrl": "/images/products/full/goldern-morn-600g-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qqm9008kmrocml047cng",
+    "thildaName": "PALMSOUP UNI FRESH",
+    "remoteName": "Nkulenus Palm Soup Base 780g",
+    "source": "gemini",
+    "score": 96,
+    "imageUrl": "/images/products/full/palmsoup-uni-fresh-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qp2q0080mroc6grzlqeg",
+    "thildaName": "JS GROUND EGUSI",
+    "remoteName": "Africa s Finest Ground Egusi 400g",
+    "source": "fourway",
+    "score": 96,
+    "imageUrl": "/images/products/full/js-ground-egusi-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qqma008vmroclwpr72md",
+    "thildaName": "magi star BIG",
+    "remoteName": "Maggi Star Seasoning",
+    "source": "ileoja",
+    "score": 96,
+    "imageUrl": "/images/products/full/magi-star-big-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qqma009fmrocqjpcmy2b",
+    "thildaName": "KHADUS PEANUTS BIG",
     "remoteName": "Khadus Roasted Peanuts 500g",
     "source": "surulere",
-    "score": 94,
-    "imageUrl": "/images/products/full/khadus-roasted-peanut-800.webp"
+    "score": 96,
+    "imageUrl": "/images/products/full/khadus-peanuts-big-800.webp"
   },
   {
-    "thildaId": "cmrz4qs8p00bkmrocp28ytuo4",
-    "thildaName": "Hot Peppers ( Dutch)",
-    "remoteName": "Hot Pepper",
-    "source": "ileoja",
-    "score": 94,
-    "imageUrl": "/images/products/full/hot-peppers-dutch-800.webp"
-  },
-  {
-    "thildaId": "cmrz4qs8q00c7mrocnym8asiy",
-    "thildaName": "Tomatoes box",
-    "remoteName": "Fresh Vine Tomatoes Box 5kg",
+    "thildaId": "cmrz4qqmb009lmrocthwlbmts",
+    "thildaName": "MORINGA",
+    "remoteName": "Dalgety Pure Moringa Tea   40g",
     "source": "fourway",
-    "score": 94,
-    "imageUrl": "/images/products/full/tomatoes-box-800.webp"
+    "score": 96,
+    "imageUrl": "/images/products/full/moringa-2-800.webp"
   },
   {
-    "thildaId": "cmrz4qrg400asmrocewwpa2b2",
-    "thildaName": "KITCHEN GLORY",
-    "remoteName": "Kitchen Glory Chicken Seasoning - 1 kg",
-    "source": "shopafricausa",
-    "score": 94,
-    "imageUrl": "/images/products/full/kitchen-glory-800.webp"
+    "thildaId": "cmrz4qqmb009pmrocpt9qyqny",
+    "thildaName": "good night sleap tee",
+    "remoteName": "Dalgety Goodnight Sleep Tea – 40g",
+    "source": "fourway",
+    "score": 96,
+    "imageUrl": "/images/products/full/good-night-sleap-tee-800.webp"
   },
   {
-    "thildaId": "cmrz4qs8p00blmrocqjoelm5f",
-    "thildaName": "shoko leaf",
-    "remoteName": "Efo Shoko Leaf",
-    "source": "shopafricausa",
-    "score": 94,
-    "imageUrl": "/images/products/full/shoko-leaf-800.webp"
+    "thildaId": "cmrz4qqmb009kmroctf122fyi",
+    "thildaName": "MORINGA",
+    "remoteName": "Dalgety Moringa with Peppermint Tea   40g",
+    "source": "fourway",
+    "score": 96,
+    "imageUrl": "/images/products/full/moringa-800.webp"
   },
   {
-    "thildaId": "cmrz4qkn60007mrocaanh1n2w",
-    "thildaName": "Khadus Cashew Nut",
-    "remoteName": "Khadus Cashew Nuts 450g",
-    "source": "surulere",
-    "score": 94,
-    "imageUrl": "/images/products/full/khadus-cashew-nut-800.webp"
+    "thildaId": "cmrz4qqmb009mmrocgo3900ms",
+    "thildaName": "MORINGA",
+    "remoteName": "Dalgety Moringa with Ginger Tea   40g",
+    "source": "fourway",
+    "score": 96,
+    "imageUrl": "/images/products/full/moringa-3-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qrfw00a6mrociuzfrjgw",
+    "thildaName": "deric a",
+    "remoteName": "Derica Tomatoes Paste",
+    "source": "ileoja",
+    "score": 96,
+    "imageUrl": "/images/products/full/deric-a-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qrfw00a2mroc9d50u4gh",
+    "thildaName": "BOURN VITA 500G",
+    "remoteName": "Bournvita",
+    "source": "ileoja",
+    "score": 96,
+    "imageUrl": "/images/products/full/bourn-vita-500g-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qrg200afmrocw93nhcf4",
+    "thildaName": "GINOJOLLOF",
+    "remoteName": "Gino Party Jollof Sachet (50g)",
+    "source": "africansuperca",
+    "score": 96,
+    "imageUrl": "/images/products/full/ginojollof-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qs8n00b5mroc210wzy9q",
+    "thildaName": "UBE PEAR",
+    "remoteName": "Fresh Avocado",
+    "source": "gemini",
+    "score": 96,
+    "imageUrl": "/images/products/full/ube-pear-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qs8q00bxmrocm9a1y58m",
+    "thildaName": "cocoyam box per box",
+    "remoteName": "Achicha (Dry ede/cocoyam)",
+    "source": "ileoja",
+    "score": 96,
+    "imageUrl": "/images/products/full/cocoyam-box-per-box-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qs8q00bwmroc988vhs9k",
+    "thildaName": "Utazi Leafs",
+    "remoteName": "Africa Sun Utazi Leaf 25g Bush Buck Leaves",
+    "source": "fourway",
+    "score": 96,
+    "imageUrl": "/images/products/full/utazi-leafs-2-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qs8q00c0mroc37nemh0z",
+    "thildaName": "ewedu",
+    "remoteName": "Jute Leaves (Ewedu)",
+    "source": "ileoja",
+    "score": 96,
+    "imageUrl": "/images/products/full/ewedu-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qs8q00cbmroc05y8zjin",
+    "thildaName": "Tete vegetables",
+    "remoteName": "Tete Vegetable   100g",
+    "source": "africansuperca",
+    "score": 96,
+    "imageUrl": "/images/products/full/tete-vegetables-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qt1800cimroc8rkjfjno",
+    "thildaName": "Round About",
+    "remoteName": "Frozen Cow Roundabout 500g — Cleaned & Ready to Cook",
+    "source": "niyis",
+    "score": 96,
+    "imageUrl": "/images/products/full/round-about-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qs8r00cfmroc4cgvlaxq",
+    "thildaName": "LIVER",
+    "remoteName": "Assorted Offals (Shaki, Liver, Heart, Lungs)",
+    "source": "africansuperca",
+    "score": 96,
+    "imageUrl": "/images/products/full/liver-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qt1900d2mrocufyf2mb1",
+    "thildaName": "ponmo cowskin",
+    "remoteName": "Cow Skin (Ponmo)",
+    "source": "ileoja",
+    "score": 96,
+    "imageUrl": "/images/products/full/ponmo-cowskin-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qmaj003jmroc0g07ilal",
+    "thildaName": "THAI HOM MALI FRAGRANTRICE 5KG",
+    "remoteName": "Tilda Jasmine Rice 5kg",
+    "source": "gemini",
+    "score": 96,
+    "imageUrl": "/images/products/full/thai-hom-mali-fragrantrice-5kg-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qne0004ymroc93af8dge",
+    "thildaName": "TSUN COCONUT PEANUT5029788167441",
+    "remoteName": "Tropical Sun – Coconut Peanuts",
+    "source": "afrobasketuk",
+    "score": 96,
+    "imageUrl": "/images/products/full/tsun-coconut-peanut5029788167441-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qs8q00bvmroc9gwc0xoe",
+    "thildaName": "ugwu leaf",
+    "remoteName": "Fresh Ugu Leaves",
+    "source": "afrobasketuk",
+    "score": 96,
+    "imageUrl": "/images/products/full/ugwu-leaf-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qrg500b0mrocsxa4nqra",
+    "thildaName": "PRESIDENTGOLDEN SELLA",
+    "remoteName": "Home Taste Golden Sella Basmati Rice 10kg 20kg",
+    "source": "fourway",
+    "score": 96,
+    "imageUrl": "/images/products/full/presidentgolden-sella-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qs8n00b6mrocoy0grs2p",
+    "thildaName": "waterleaf vegetable",
+    "remoteName": "Waterleaf 100g",
+    "source": "africansuperca",
+    "score": 96,
+    "imageUrl": "/images/products/full/waterleaf-vegetable-800.webp"
+  },
+  {
+    "thildaId": "cmrz4qs8r00cgmrocnx7c54nl",
+    "thildaName": "HENKO LEG HCF",
+    "remoteName": "Whole Henko Chicken",
+    "source": "gemini",
+    "score": 96,
+    "imageUrl": "/images/products/full/henko-leg-hcf-800.webp"
   }
 ]
