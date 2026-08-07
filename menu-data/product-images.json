@@ -86,13 +86,13 @@
   },
   {
     "name": "AF GROUND OGBONO",
-    "slug": "af-ground-ogbono-2",
-    "imageUrl": "/images/products/full/af-ground-ogbono-2-800.webp"
+    "slug": "af-ground-ogbono",
+    "imageUrl": "/images/products/full/af-ground-ogbono-800.webp"
   },
   {
     "name": "AF GROUND OGBONO",
-    "slug": "af-ground-ogbono",
-    "imageUrl": "/images/products/full/af-ground-ogbono-800.webp"
+    "slug": "af-ground-ogbono-2",
+    "imageUrl": "/images/products/full/af-ground-ogbono-2-800.webp"
   },
   {
     "name": "AF GROUND OGBONO 80G",
@@ -161,13 +161,13 @@
   },
   {
     "name": "ALL PURPOSE SEASONING",
-    "slug": "all-purpose-seasoning",
-    "imageUrl": "/images/products/full/all-purpose-seasoning-800.webp"
+    "slug": "all-purpose-seasoning-2",
+    "imageUrl": "/images/products/full/all-purpose-seasoning-2-800.webp"
   },
   {
     "name": "ALL PURPOSE SEASONING",
-    "slug": "all-purpose-seasoning-2",
-    "imageUrl": "/images/products/full/all-purpose-seasoning-2-800.webp"
+    "slug": "all-purpose-seasoning",
+    "imageUrl": "/images/products/full/all-purpose-seasoning-800.webp"
   },
   {
     "name": "AMSTEL MALT",
@@ -561,13 +561,13 @@
   },
   {
     "name": "EASY COOK RICE 5KG",
-    "slug": "easy-cook-rice-5kg-2",
-    "imageUrl": "/images/products/full/easy-cook-rice-5kg-2-800.webp"
+    "slug": "easy-cook-rice-5kg",
+    "imageUrl": "/images/products/full/easy-cook-rice-5kg-800.webp"
   },
   {
     "name": "EASY COOK RICE 5KG",
-    "slug": "easy-cook-rice-5kg",
-    "imageUrl": "/images/products/full/easy-cook-rice-5kg-800.webp"
+    "slug": "easy-cook-rice-5kg-2",
+    "imageUrl": "/images/products/full/easy-cook-rice-5kg-2-800.webp"
   },
   {
     "name": "EGGS",
@@ -608,6 +608,11 @@
     "name": "G EGUSI",
     "slug": "g-egusi",
     "imageUrl": "/images/products/full/g-egusi-800.webp"
+  },
+  {
+    "name": "G GARI",
+    "slug": "g-gari",
+    "imageUrl": "/images/products/full/g-gari-800.webp"
   },
   {
     "name": "GARI",
@@ -666,13 +671,13 @@
   },
   {
     "name": "GOLDEN MORN",
-    "slug": "golden-morn-2",
-    "imageUrl": "/images/products/full/golden-morn-2-800.webp"
+    "slug": "golden-morn",
+    "imageUrl": "/images/products/full/golden-morn-800.webp"
   },
   {
     "name": "GOLDEN MORN",
-    "slug": "golden-morn",
-    "imageUrl": "/images/products/full/golden-morn-800.webp"
+    "slug": "golden-morn-2",
+    "imageUrl": "/images/products/full/golden-morn-2-800.webp"
   },
   {
     "name": "GOLDEN SEMOVITA",
@@ -696,23 +701,23 @@
   },
   {
     "name": "GROUND CRAYFISH",
-    "slug": "ground-crayfish-4",
-    "imageUrl": "/images/products/full/ground-crayfish-4-800.webp"
-  },
-  {
-    "name": "GROUND CRAYFISH",
-    "slug": "ground-crayfish",
-    "imageUrl": "/images/products/full/ground-crayfish-800.webp"
-  },
-  {
-    "name": "GROUND CRAYFISH",
     "slug": "ground-crayfish-3",
     "imageUrl": "/images/products/full/ground-crayfish-3-800.webp"
   },
   {
     "name": "GROUND CRAYFISH",
+    "slug": "ground-crayfish-4",
+    "imageUrl": "/images/products/full/ground-crayfish-4-800.webp"
+  },
+  {
+    "name": "GROUND CRAYFISH",
     "slug": "ground-crayfish-2",
     "imageUrl": "/images/products/full/ground-crayfish-2-800.webp"
+  },
+  {
+    "name": "GROUND CRAYFISH",
+    "slug": "ground-crayfish",
+    "imageUrl": "/images/products/full/ground-crayfish-800.webp"
   },
   {
     "name": "GROUND EGUSI",
@@ -1055,6 +1060,11 @@
     "imageUrl": "/images/products/full/mackerel-fish-pack-of-3-800.webp"
   },
   {
+    "name": "MACKEREL PACK OF 5",
+    "slug": "mackerel-pack-of-5",
+    "imageUrl": "/images/products/full/mackerel-pack-of-5-800.webp"
+  },
+  {
     "name": "MAGGI LIQUID MILD",
     "slug": "maggi-liquid-mild",
     "imageUrl": "/images/products/full/maggi-liquid-mild-800.webp"
@@ -1106,8 +1116,8 @@
   },
   {
     "name": "MORINGA",
-    "slug": "moringa-3",
-    "imageUrl": "/images/products/full/moringa-3-800.webp"
+    "slug": "moringa-2",
+    "imageUrl": "/images/products/full/moringa-2-800.webp"
   },
   {
     "name": "MORINGA",
@@ -1116,8 +1126,8 @@
   },
   {
     "name": "MORINGA",
-    "slug": "moringa-2",
-    "imageUrl": "/images/products/full/moringa-2-800.webp"
+    "slug": "moringa-3",
+    "imageUrl": "/images/products/full/moringa-3-800.webp"
   },
   {
     "name": "MR CHEF FRIED RICE SEASONING",
@@ -1190,6 +1200,11 @@
     "imageUrl": "/images/products/full/oat-poundo-4kg-800.webp"
   },
   {
+    "name": "OGI YELL MAIZE POWDER",
+    "slug": "ogi-yell-maize-powder",
+    "imageUrl": "/images/products/full/ogi-yell-maize-powder-800.webp"
+  },
+  {
     "name": "OKASI LEAF",
     "slug": "okasi-leaf",
     "imageUrl": "/images/products/full/okasi-leaf-800.webp"
@@ -1255,6 +1270,11 @@
     "imageUrl": "/images/products/full/onion-chicken-noodles-half-800.webp"
   },
   {
+    "name": "ONIONS",
+    "slug": "onions",
+    "imageUrl": "/images/products/full/onions-800.webp"
+  },
+  {
     "name": "OSOMBEST BROWN BEANS",
     "slug": "osombest-brown-beans",
     "imageUrl": "/images/products/full/osombest-brown-beans-800.webp"
@@ -1271,13 +1291,13 @@
   },
   {
     "name": "PALM OIL",
-    "slug": "palm-oil-2",
-    "imageUrl": "/images/products/full/palm-oil-2-800.webp"
+    "slug": "palm-oil",
+    "imageUrl": "/images/products/full/palm-oil-800.webp"
   },
   {
     "name": "PALM OIL",
-    "slug": "palm-oil",
-    "imageUrl": "/images/products/full/palm-oil-800.webp"
+    "slug": "palm-oil-2",
+    "imageUrl": "/images/products/full/palm-oil-2-800.webp"
   },
   {
     "name": "PALMSOUP UNI FRESH",
@@ -1563,6 +1583,11 @@
     "name": "TILDA RICE 10KG",
     "slug": "tilda-rice-10kg",
     "imageUrl": "/images/products/full/tilda-rice-10kg-800.webp"
+  },
+  {
+    "name": "TILDA RICE 20KG",
+    "slug": "tilda-rice-20kg",
+    "imageUrl": "/images/products/full/tilda-rice-20kg-800.webp"
   },
   {
     "name": "TILDA RICE 5KG",
@@ -1901,13 +1926,13 @@
   },
   {
     "name": "WHOLE EGUSI",
-    "slug": "whole-egusi-2",
-    "imageUrl": "/images/products/full/whole-egusi-2-800.webp"
+    "slug": "whole-egusi",
+    "imageUrl": "/images/products/full/whole-egusi-800.webp"
   },
   {
     "name": "WHOLE EGUSI",
-    "slug": "whole-egusi",
-    "imageUrl": "/images/products/full/whole-egusi-800.webp"
+    "slug": "whole-egusi-2",
+    "imageUrl": "/images/products/full/whole-egusi-2-800.webp"
   },
   {
     "name": "WHOLE TURKEY FULL WINGS",
@@ -1966,18 +1991,23 @@
   },
   {
     "name": "ZOMI PALM OIL",
-    "slug": "zomi-palm-oil-2",
-    "imageUrl": "/images/products/full/zomi-palm-oil-2-800.webp"
+    "slug": "zomi-palm-oil",
+    "imageUrl": "/images/products/full/zomi-palm-oil-800.webp"
   },
   {
     "name": "ZOMI PALM OIL",
-    "slug": "zomi-palm-oil",
-    "imageUrl": "/images/products/full/zomi-palm-oil-800.webp"
+    "slug": "zomi-palm-oil-2",
+    "imageUrl": "/images/products/full/zomi-palm-oil-2-800.webp"
   },
   {
     "name": "aani bay leaves",
     "slug": "aani-bay-leaves",
     "imageUrl": "/images/products/full/aani-bay-leaves-800.webp"
+  },
+  {
+    "name": "bayleaf",
+    "slug": "bayleaf",
+    "imageUrl": "/images/products/full/bayleaf-800.webp"
   },
   {
     "name": "bitter kola",
@@ -2168,6 +2198,11 @@
     "name": "ponmo cowskin",
     "slug": "ponmo-cowskin",
     "imageUrl": "/images/products/full/ponmo-cowskin-800.webp"
+  },
+  {
+    "name": "prestine bread",
+    "slug": "prestine-bread",
+    "imageUrl": "/images/products/full/prestine-bread-800.webp"
   },
   {
     "name": "red long pepper per box",
