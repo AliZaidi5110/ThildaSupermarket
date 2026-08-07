@@ -166,13 +166,13 @@
   },
   {
     "name": "ALL PURPOSE SEASONING",
-    "slug": "all-purpose-seasoning",
-    "imageUrl": "/images/products/full/all-purpose-seasoning-800.webp"
+    "slug": "all-purpose-seasoning-2",
+    "imageUrl": "/images/products/full/all-purpose-seasoning-2-800.webp"
   },
   {
     "name": "ALL PURPOSE SEASONING",
-    "slug": "all-purpose-seasoning-2",
-    "imageUrl": "/images/products/full/all-purpose-seasoning-2-800.webp"
+    "slug": "all-purpose-seasoning",
+    "imageUrl": "/images/products/full/all-purpose-seasoning-800.webp"
   },
   {
     "name": "AMSTEL MALT",
@@ -233,6 +233,11 @@
     "name": "Abacha",
     "slug": "abacha",
     "imageUrl": "/images/products/full/abacha-800.webp"
+  },
+  {
+    "name": "Accentric Peanuts",
+    "slug": "accentric-peanuts",
+    "imageUrl": "/images/products/full/accentric-peanuts-800.webp"
   },
   {
     "name": "Assorted Meats",
@@ -386,13 +391,13 @@
   },
   {
     "name": "CAT FISH",
-    "slug": "cat-fish-2",
-    "imageUrl": "/images/products/full/cat-fish-2-800.webp"
+    "slug": "cat-fish",
+    "imageUrl": "/images/products/full/cat-fish-800.webp"
   },
   {
     "name": "CAT FISH",
-    "slug": "cat-fish",
-    "imageUrl": "/images/products/full/cat-fish-800.webp"
+    "slug": "cat-fish-2",
+    "imageUrl": "/images/products/full/cat-fish-2-800.webp"
   },
   {
     "name": "CHECKER CUSTERD VANNILA",
@@ -441,13 +446,13 @@
   },
   {
     "name": "CORN DOUGH",
-    "slug": "corn-dough-2",
-    "imageUrl": "/images/products/full/corn-dough-2-800.webp"
+    "slug": "corn-dough",
+    "imageUrl": "/images/products/full/corn-dough-800.webp"
   },
   {
     "name": "CORN DOUGH",
-    "slug": "corn-dough",
-    "imageUrl": "/images/products/full/corn-dough-800.webp"
+    "slug": "corn-dough-2",
+    "imageUrl": "/images/products/full/corn-dough-2-800.webp"
   },
   {
     "name": "CORNED BEEF",
@@ -636,13 +641,13 @@
   },
   {
     "name": "GARI",
-    "slug": "gari-2",
-    "imageUrl": "/images/products/full/gari-2-800.webp"
+    "slug": "gari",
+    "imageUrl": "/images/products/full/gari-800.webp"
   },
   {
     "name": "GARI",
-    "slug": "gari",
-    "imageUrl": "/images/products/full/gari-800.webp"
+    "slug": "gari-2",
+    "imageUrl": "/images/products/full/gari-2-800.webp"
   },
   {
     "name": "GEISHA MACKERAL TOMATO 425G",
@@ -691,13 +696,13 @@
   },
   {
     "name": "GOLDEN MORN",
-    "slug": "golden-morn",
-    "imageUrl": "/images/products/full/golden-morn-800.webp"
+    "slug": "golden-morn-2",
+    "imageUrl": "/images/products/full/golden-morn-2-800.webp"
   },
   {
     "name": "GOLDEN MORN",
-    "slug": "golden-morn-2",
-    "imageUrl": "/images/products/full/golden-morn-2-800.webp"
+    "slug": "golden-morn",
+    "imageUrl": "/images/products/full/golden-morn-800.webp"
   },
   {
     "name": "GOLDEN SEMOVITA",
@@ -726,8 +731,8 @@
   },
   {
     "name": "GROUND CRAYFISH",
-    "slug": "ground-crayfish-2",
-    "imageUrl": "/images/products/full/ground-crayfish-2-800.webp"
+    "slug": "ground-crayfish-4",
+    "imageUrl": "/images/products/full/ground-crayfish-4-800.webp"
   },
   {
     "name": "GROUND CRAYFISH",
@@ -736,8 +741,8 @@
   },
   {
     "name": "GROUND CRAYFISH",
-    "slug": "ground-crayfish-4",
-    "imageUrl": "/images/products/full/ground-crayfish-4-800.webp"
+    "slug": "ground-crayfish-2",
+    "imageUrl": "/images/products/full/ground-crayfish-2-800.webp"
   },
   {
     "name": "GROUND EGUSI",
@@ -758,6 +763,11 @@
     "name": "Garlic",
     "slug": "garlic",
     "imageUrl": "/images/products/full/garlic-800.webp"
+  },
+  {
+    "name": "Ginger (Uganda",
+    "slug": "ginger-uganda",
+    "imageUrl": "/images/products/full/ginger-uganda-800.webp"
   },
   {
     "name": "Goat bone Cube",
@@ -790,14 +800,19 @@
     "imageUrl": "/images/products/full/half-plantain-800.webp"
   },
   {
-    "name": "HECH&MAX FOODS CRAYFISH",
-    "slug": "hech-and-max-foods-crayfish",
-    "imageUrl": "/images/products/full/hech-and-max-foods-crayfish-800.webp"
+    "name": "HALF TOMATO",
+    "slug": "half-tomato",
+    "imageUrl": "/images/products/full/half-tomato-800.webp"
   },
   {
     "name": "HECH&MAX FOODS CRAYFISH",
     "slug": "hech-and-max-foods-crayfish-2",
     "imageUrl": "/images/products/full/hech-and-max-foods-crayfish-2-800.webp"
+  },
+  {
+    "name": "HECH&MAX FOODS CRAYFISH",
+    "slug": "hech-and-max-foods-crayfish",
+    "imageUrl": "/images/products/full/hech-and-max-foods-crayfish-800.webp"
   },
   {
     "name": "HENKO LEG HCF",
@@ -806,13 +821,13 @@
   },
   {
     "name": "HENKO WHOLE HARD CHICKEN",
-    "slug": "henko-whole-hard-chicken-2",
-    "imageUrl": "/images/products/full/henko-whole-hard-chicken-2-800.webp"
+    "slug": "henko-whole-hard-chicken",
+    "imageUrl": "/images/products/full/henko-whole-hard-chicken-800.webp"
   },
   {
     "name": "HENKO WHOLE HARD CHICKEN",
-    "slug": "henko-whole-hard-chicken",
-    "imageUrl": "/images/products/full/henko-whole-hard-chicken-800.webp"
+    "slug": "henko-whole-hard-chicken-2",
+    "imageUrl": "/images/products/full/henko-whole-hard-chicken-2-800.webp"
   },
   {
     "name": "HONEY BEANS",
@@ -853,6 +868,11 @@
     "name": "Hake Fish",
     "slug": "hake-fish",
     "imageUrl": "/images/products/full/hake-fish-800.webp"
+  },
+  {
+    "name": "Half egg",
+    "slug": "half-egg",
+    "imageUrl": "/images/products/full/half-egg-800.webp"
   },
   {
     "name": "Hamkaze Ijebu Garri 2.5kg",
@@ -1120,6 +1140,11 @@
     "imageUrl": "/images/products/full/mama-finest-gari-800.webp"
   },
   {
+    "name": "MIL PEALED COOKED PRAWN",
+    "slug": "mil-pealed-cooked-prawn",
+    "imageUrl": "/images/products/full/mil-pealed-cooked-prawn-800.webp"
+  },
+  {
     "name": "MILD CURRY",
     "slug": "mild-curry",
     "imageUrl": "/images/products/full/mild-curry-800.webp"
@@ -1135,9 +1160,9 @@
     "imageUrl": "/images/products/full/milo-refill-800g-800.webp"
   },
   {
-    "name": "MORINGA",
-    "slug": "moringa-3",
-    "imageUrl": "/images/products/full/moringa-3-800.webp"
+    "name": "MOIMOI LEAF",
+    "slug": "moimoi-leaf",
+    "imageUrl": "/images/products/full/moimoi-leaf-800.webp"
   },
   {
     "name": "MORINGA",
@@ -1148,6 +1173,11 @@
     "name": "MORINGA",
     "slug": "moringa-2",
     "imageUrl": "/images/products/full/moringa-2-800.webp"
+  },
+  {
+    "name": "MORINGA",
+    "slug": "moringa-3",
+    "imageUrl": "/images/products/full/moringa-3-800.webp"
   },
   {
     "name": "MR CHEF FRIED RICE SEASONING",
@@ -1210,6 +1240,11 @@
     "imageUrl": "/images/products/full/nkulenus-palm-soup-base-800.webp"
   },
   {
+    "name": "O.F BREAD",
+    "slug": "o-f-bread",
+    "imageUrl": "/images/products/full/o-f-bread-800.webp"
+  },
+  {
     "name": "OAT POUNDO 1.5kg",
     "slug": "oat-poundo-1-5kg",
     "imageUrl": "/images/products/full/oat-poundo-1-5kg-800.webp"
@@ -1218,6 +1253,11 @@
     "name": "OAT POUNDO 4kg",
     "slug": "oat-poundo-4kg",
     "imageUrl": "/images/products/full/oat-poundo-4kg-800.webp"
+  },
+  {
+    "name": "OCEANXPRESS PRAWN",
+    "slug": "oceanxpress-prawn",
+    "imageUrl": "/images/products/full/oceanxpress-prawn-800.webp"
   },
   {
     "name": "OGI YELL MAIZE POWDER",
@@ -1293,6 +1333,11 @@
     "name": "ONIONS",
     "slug": "onions",
     "imageUrl": "/images/products/full/onions-800.webp"
+  },
+  {
+    "name": "ONIONS PER KG",
+    "slug": "onions-per-kg",
+    "imageUrl": "/images/products/full/onions-per-kg-800.webp"
   },
   {
     "name": "OSOMBEST BROWN BEANS",
@@ -1445,6 +1490,11 @@
     "imageUrl": "/images/products/full/relaxer-800.webp"
   },
   {
+    "name": "RS TOMATO PUREE",
+    "slug": "rs-tomato-puree",
+    "imageUrl": "/images/products/full/rs-tomato-puree-800.webp"
+  },
+  {
     "name": "Red Long Peppers",
     "slug": "red-long-peppers",
     "imageUrl": "/images/products/full/red-long-peppers-800.webp"
@@ -1540,6 +1590,11 @@
     "imageUrl": "/images/products/full/small-tilapia-500-800.webp"
   },
   {
+    "name": "Smoke Hen Wings",
+    "slug": "smoke-hen-wings",
+    "imageUrl": "/images/products/full/smoke-hen-wings-800.webp"
+  },
+  {
     "name": "Spicity Stew Jollof",
     "slug": "spicity-stew-jollof",
     "imageUrl": "/images/products/full/spicity-stew-jollof-800.webp"
@@ -1578,6 +1633,11 @@
     "name": "T.P VEGETABLE OIL",
     "slug": "t-p-vegetable-oil",
     "imageUrl": "/images/products/full/t-p-vegetable-oil-800.webp"
+  },
+  {
+    "name": "TASTY CHICKEN FLAVOR",
+    "slug": "tasty-chicken-flavor",
+    "imageUrl": "/images/products/full/tasty-chicken-flavor-800.webp"
   },
   {
     "name": "TETMOSOL MEDICATED SOAP",
@@ -1630,6 +1690,11 @@
     "imageUrl": "/images/products/full/titus-sardine-in-vegi-oil-800.webp"
   },
   {
+    "name": "TL SUGAR",
+    "slug": "tl-sugar",
+    "imageUrl": "/images/products/full/tl-sugar-800.webp"
+  },
+  {
     "name": "TOLLY BOY RICE",
     "slug": "tolly-boy-rice",
     "imageUrl": "/images/products/full/tolly-boy-rice-800.webp"
@@ -1643,6 +1708,11 @@
     "name": "TOM TOM",
     "slug": "tom-tom",
     "imageUrl": "/images/products/full/tom-tom-800.webp"
+  },
+  {
+    "name": "TOMO PLUM",
+    "slug": "tomo-plum",
+    "imageUrl": "/images/products/full/tomo-plum-800.webp"
   },
   {
     "name": "TROPICAL SUN BLACKEYE BEANS 2KG",
@@ -2026,18 +2096,23 @@
   },
   {
     "name": "ZOMI PALM OIL",
-    "slug": "zomi-palm-oil-2",
-    "imageUrl": "/images/products/full/zomi-palm-oil-2-800.webp"
+    "slug": "zomi-palm-oil",
+    "imageUrl": "/images/products/full/zomi-palm-oil-800.webp"
   },
   {
     "name": "ZOMI PALM OIL",
-    "slug": "zomi-palm-oil",
-    "imageUrl": "/images/products/full/zomi-palm-oil-800.webp"
+    "slug": "zomi-palm-oil-2",
+    "imageUrl": "/images/products/full/zomi-palm-oil-2-800.webp"
   },
   {
     "name": "aani bay leaves",
     "slug": "aani-bay-leaves",
     "imageUrl": "/images/products/full/aani-bay-leaves-800.webp"
+  },
+  {
+    "name": "avocado fruit",
+    "slug": "avocado-fruit",
+    "imageUrl": "/images/products/full/avocado-fruit-800.webp"
   },
   {
     "name": "bayleaf",
@@ -2080,6 +2155,11 @@
     "imageUrl": "/images/products/full/cocoyam-box-per-box-800.webp"
   },
   {
+    "name": "corn per one",
+    "slug": "corn-per-one",
+    "imageUrl": "/images/products/full/corn-per-one-800.webp"
+  },
+  {
     "name": "custard VANILLA",
     "slug": "custard-vanilla",
     "imageUrl": "/images/products/full/custard-vanilla-800.webp"
@@ -2108,6 +2188,11 @@
     "name": "dry hake fish",
     "slug": "dry-hake-fish",
     "imageUrl": "/images/products/full/dry-hake-fish-800.webp"
+  },
+  {
+    "name": "dutch pepper box",
+    "slug": "dutch-pepper-box",
+    "imageUrl": "/images/products/full/dutch-pepper-box-800.webp"
   },
   {
     "name": "ewedu",
@@ -2288,6 +2373,11 @@
     "name": "tasty palm oil 2ltre",
     "slug": "tasty-palm-oil-2ltre",
     "imageUrl": "/images/products/full/tasty-palm-oil-2ltre-800.webp"
+  },
+  {
+    "name": "ts chips",
+    "slug": "ts-chips",
+    "imageUrl": "/images/products/full/ts-chips-800.webp"
   },
   {
     "name": "ugwu leaf",
