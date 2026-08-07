@@ -86,13 +86,13 @@
   },
   {
     "name": "AF GROUND OGBONO",
-    "slug": "af-ground-ogbono",
-    "imageUrl": "/images/products/full/af-ground-ogbono-800.webp"
+    "slug": "af-ground-ogbono-2",
+    "imageUrl": "/images/products/full/af-ground-ogbono-2-800.webp"
   },
   {
     "name": "AF GROUND OGBONO",
-    "slug": "af-ground-ogbono-2",
-    "imageUrl": "/images/products/full/af-ground-ogbono-2-800.webp"
+    "slug": "af-ground-ogbono",
+    "imageUrl": "/images/products/full/af-ground-ogbono-800.webp"
   },
   {
     "name": "AF GROUND OGBONO 80G",
@@ -371,13 +371,13 @@
   },
   {
     "name": "CAT FISH",
-    "slug": "cat-fish-2",
-    "imageUrl": "/images/products/full/cat-fish-2-800.webp"
+    "slug": "cat-fish",
+    "imageUrl": "/images/products/full/cat-fish-800.webp"
   },
   {
     "name": "CAT FISH",
-    "slug": "cat-fish",
-    "imageUrl": "/images/products/full/cat-fish-800.webp"
+    "slug": "cat-fish-2",
+    "imageUrl": "/images/products/full/cat-fish-2-800.webp"
   },
   {
     "name": "CHECKER CUSTERD VANNILA",
@@ -421,13 +421,13 @@
   },
   {
     "name": "CORN DOUGH",
-    "slug": "corn-dough",
-    "imageUrl": "/images/products/full/corn-dough-800.webp"
+    "slug": "corn-dough-2",
+    "imageUrl": "/images/products/full/corn-dough-2-800.webp"
   },
   {
     "name": "CORN DOUGH",
-    "slug": "corn-dough-2",
-    "imageUrl": "/images/products/full/corn-dough-2-800.webp"
+    "slug": "corn-dough",
+    "imageUrl": "/images/products/full/corn-dough-800.webp"
   },
   {
     "name": "CORNED BEEF",
@@ -551,13 +551,13 @@
   },
   {
     "name": "EASY COOK RICE 5KG",
-    "slug": "easy-cook-rice-5kg",
-    "imageUrl": "/images/products/full/easy-cook-rice-5kg-800.webp"
+    "slug": "easy-cook-rice-5kg-2",
+    "imageUrl": "/images/products/full/easy-cook-rice-5kg-2-800.webp"
   },
   {
     "name": "EASY COOK RICE 5KG",
-    "slug": "easy-cook-rice-5kg-2",
-    "imageUrl": "/images/products/full/easy-cook-rice-5kg-2-800.webp"
+    "slug": "easy-cook-rice-5kg",
+    "imageUrl": "/images/products/full/easy-cook-rice-5kg-800.webp"
   },
   {
     "name": "EGGS",
@@ -671,6 +671,11 @@
   },
   {
     "name": "GROUND CRAYFISH",
+    "slug": "ground-crayfish-2",
+    "imageUrl": "/images/products/full/ground-crayfish-2-800.webp"
+  },
+  {
+    "name": "GROUND CRAYFISH",
     "slug": "ground-crayfish",
     "imageUrl": "/images/products/full/ground-crayfish-800.webp"
   },
@@ -681,11 +686,6 @@
   },
   {
     "name": "GROUND CRAYFISH",
-    "slug": "ground-crayfish-2",
-    "imageUrl": "/images/products/full/ground-crayfish-2-800.webp"
-  },
-  {
-    "name": "GROUND CRAYFISH",
     "slug": "ground-crayfish-3",
     "imageUrl": "/images/products/full/ground-crayfish-3-800.webp"
   },
@@ -693,6 +693,11 @@
     "name": "GROUND EGUSI",
     "slug": "ground-egusi",
     "imageUrl": "/images/products/full/ground-egusi-800.webp"
+  },
+  {
+    "name": "GROUND NUT 200G",
+    "slug": "ground-nut-200g",
+    "imageUrl": "/images/products/full/ground-nut-200g-800.webp"
   },
   {
     "name": "GROUND OKRA",
@@ -776,13 +781,13 @@
   },
   {
     "name": "HONEYWELL SEMOLINA",
-    "slug": "honeywell-semolina",
-    "imageUrl": "/images/products/full/honeywell-semolina-800.webp"
+    "slug": "honeywell-semolina-2",
+    "imageUrl": "/images/products/full/honeywell-semolina-2-800.webp"
   },
   {
     "name": "HONEYWELL SEMOLINA",
-    "slug": "honeywell-semolina-2",
-    "imageUrl": "/images/products/full/honeywell-semolina-2-800.webp"
+    "slug": "honeywell-semolina",
+    "imageUrl": "/images/products/full/honeywell-semolina-800.webp"
   },
   {
     "name": "HOT AND SPICY SEASONING",
@@ -823,6 +828,11 @@
     "name": "Hamkaze white Garri 3kg",
     "slug": "hamkaze-white-garri-3kg",
     "imageUrl": "/images/products/full/hamkaze-white-garri-3kg-800.webp"
+  },
+  {
+    "name": "Hot Peppers ( Dutch)",
+    "slug": "hot-peppers-dutch",
+    "imageUrl": "/images/products/full/hot-peppers-dutch-800.webp"
   },
   {
     "name": "IJEBU GARI",
@@ -895,9 +905,19 @@
     "imageUrl": "/images/products/full/just-african-poundo-yam-800.webp"
   },
   {
+    "name": "KHADUS ROASTED PEANUT",
+    "slug": "khadus-roasted-peanut",
+    "imageUrl": "/images/products/full/khadus-roasted-peanut-800.webp"
+  },
+  {
     "name": "KILISHI",
     "slug": "kilishi",
     "imageUrl": "/images/products/full/kilishi-800.webp"
+  },
+  {
+    "name": "KITCHEN GLORY",
+    "slug": "kitchen-glory",
+    "imageUrl": "/images/products/full/kitchen-glory-800.webp"
   },
   {
     "name": "KNOW AROMAT SEASONING",
@@ -928,6 +948,11 @@
     "name": "KTC VEG OIL",
     "slug": "ktc-veg-oil",
     "imageUrl": "/images/products/full/ktc-veg-oil-800.webp"
+  },
+  {
+    "name": "Khadus Cashew Nut",
+    "slug": "khadus-cashew-nut",
+    "imageUrl": "/images/products/full/khadus-cashew-nut-800.webp"
   },
   {
     "name": "LADY B CUSTARD POWDER",
@@ -1660,6 +1685,11 @@
     "imageUrl": "/images/products/full/turkey-wings-800.webp"
   },
   {
+    "name": "Tilapia 2kg",
+    "slug": "tilapia-2kg",
+    "imageUrl": "/images/products/full/tilapia-2kg-800.webp"
+  },
+  {
     "name": "Tilapia steak fish",
     "slug": "tilapia-steak-fish",
     "imageUrl": "/images/products/full/tilapia-steak-fish-800.webp"
@@ -1668,6 +1698,11 @@
     "name": "Tomatoes",
     "slug": "tomatoes",
     "imageUrl": "/images/products/full/tomatoes-800.webp"
+  },
+  {
+    "name": "Tomatoes box",
+    "slug": "tomatoes-box",
+    "imageUrl": "/images/products/full/tomatoes-box-800.webp"
   },
   {
     "name": "Tropical Sun Milk Pounder",
@@ -1716,13 +1751,13 @@
   },
   {
     "name": "WHOLE EGUSI",
-    "slug": "whole-egusi",
-    "imageUrl": "/images/products/full/whole-egusi-800.webp"
+    "slug": "whole-egusi-2",
+    "imageUrl": "/images/products/full/whole-egusi-2-800.webp"
   },
   {
     "name": "WHOLE EGUSI",
-    "slug": "whole-egusi-2",
-    "imageUrl": "/images/products/full/whole-egusi-2-800.webp"
+    "slug": "whole-egusi",
+    "imageUrl": "/images/products/full/whole-egusi-800.webp"
   },
   {
     "name": "WHOLE TURKEY FULL WINGS",
@@ -1771,13 +1806,13 @@
   },
   {
     "name": "ZOMI PALM OIL",
-    "slug": "zomi-palm-oil",
-    "imageUrl": "/images/products/full/zomi-palm-oil-800.webp"
+    "slug": "zomi-palm-oil-2",
+    "imageUrl": "/images/products/full/zomi-palm-oil-2-800.webp"
   },
   {
     "name": "ZOMI PALM OIL",
-    "slug": "zomi-palm-oil-2",
-    "imageUrl": "/images/products/full/zomi-palm-oil-2-800.webp"
+    "slug": "zomi-palm-oil",
+    "imageUrl": "/images/products/full/zomi-palm-oil-800.webp"
   },
   {
     "name": "aani bay leaves",
@@ -1895,6 +1930,11 @@
     "imageUrl": "/images/products/full/ijebu-garri-jako-10kg-800.webp"
   },
   {
+    "name": "khadus peanut",
+    "slug": "khadus-peanut",
+    "imageUrl": "/images/products/full/khadus-peanut-800.webp"
+  },
+  {
     "name": "knorr",
     "slug": "knorr",
     "imageUrl": "/images/products/full/knorr-800.webp"
@@ -1958,6 +1998,16 @@
     "name": "setara Golden Sella Rice",
     "slug": "setara-golden-sella-rice",
     "imageUrl": "/images/products/full/setara-golden-sella-rice-800.webp"
+  },
+  {
+    "name": "shoko leaf",
+    "slug": "shoko-leaf",
+    "imageUrl": "/images/products/full/shoko-leaf-800.webp"
+  },
+  {
+    "name": "smoke dry catfish",
+    "slug": "smoke-dry-catfish",
+    "imageUrl": "/images/products/full/smoke-dry-catfish-800.webp"
   },
   {
     "name": "spicity Fried",
